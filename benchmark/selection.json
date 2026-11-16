@@ -1,0 +1,3262 @@
+{
+  "schema": "scenario.benchmark.selection",
+  "benchmark": "SCENARIO-Bench",
+  "sample_count": 180,
+  "physical_interval_seconds": [
+    0,
+    4
+  ],
+  "native_gt": {
+    "width": 1280,
+    "height": 720,
+    "frames": 97,
+    "fps": 24
+  },
+  "model_input_grid": {
+    "width": 832,
+    "height": 480
+  },
+  "seed": 20261008,
+  "entries": [
+    {
+      "case_id": "001_1obj_base",
+      "slot": 1,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000918_arc_projectile_long_arc_physassets_17381_basketball_lab_bench__base",
+      "base_scene_id": "scenario1scene_001327_arc_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.163842,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "001_1obj_low",
+      "slot": 1,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000918_arc_projectile_long_arc_physassets_17381_basketball_lab_bench__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_001327_arc_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "001_1obj_high",
+      "slot": 1,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000918_arc_projectile_long_arc_physassets_17381_basketball_lab_bench__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_001327_arc_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "002_1obj_base",
+      "slot": 2,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001753_arc_projectile_high_arc_physassets_18691_book_open_hardscape__base",
+      "base_scene_id": "scenario1scene_002494_arc_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.06,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "002_1obj_low",
+      "slot": 2,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001753_arc_projectile_high_arc_physassets_18691_book_open_hardscape__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_002494_arc_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "002_1obj_high",
+      "slot": 2,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001753_arc_projectile_high_arc_physassets_18691_book_open_hardscape__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_002494_arc_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "003_1obj_base",
+      "slot": 3,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000107_bounce_forward_bounce_physassets_13291_cigar_box_open_hardscape__base",
+      "base_scene_id": "scenario1scene_000159_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.70828,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "003_1obj_low",
+      "slot": 3,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000107_bounce_forward_bounce_physassets_13291_cigar_box_open_hardscape__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_000159_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "003_1obj_high",
+      "slot": 3,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000107_bounce_forward_bounce_physassets_13291_cigar_box_open_hardscape__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_000159_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "004_1obj_base",
+      "slot": 4,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001426_bounce_low_bounce_physassets_8925_soccer_ball_long_kitchen_counter__base",
+      "base_scene_id": "scenario1scene_002036_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.741771,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "004_1obj_low",
+      "slot": 4,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001426_bounce_low_bounce_physassets_8925_soccer_ball_long_kitchen_counter__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_002036_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "004_1obj_high",
+      "slot": 4,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001426_bounce_low_bounce_physassets_8925_soccer_ball_long_kitchen_counter__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_002036_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "005_1obj_base",
+      "slot": 5,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001909_bounce_low_bounce_physassets_16599_book_wood_tabletop__base",
+      "base_scene_id": "scenario1scene_002722_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.620359,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "005_1obj_low",
+      "slot": 5,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001909_bounce_low_bounce_physassets_16599_book_wood_tabletop__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_002722_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "005_1obj_high",
+      "slot": 5,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001909_bounce_low_bounce_physassets_16599_book_wood_tabletop__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_002722_bounce_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "006_1obj_base",
+      "slot": 6,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000740_edge_fall_1obj_curated_support_asset_001_edge_exit_cardboard_box__base",
+      "base_scene_id": "scenario1scene_000740_edge_fall_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.1,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "006_1obj_low",
+      "slot": 6,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000740_edge_fall_1obj_curated_support_asset_001_edge_exit_cardboard_box__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_000740_edge_fall_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "006_1obj_high",
+      "slot": 6,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000740_edge_fall_1obj_curated_support_asset_001_edge_exit_cardboard_box__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_000740_edge_fall_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "007_1obj_base",
+      "slot": 7,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001315_edge_fall_1obj_curated_support_asset_001_edge_exit_plastic_cup__base",
+      "base_scene_id": "scenario1scene_001315_edge_fall_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.15,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "007_1obj_low",
+      "slot": 7,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001315_edge_fall_1obj_curated_support_asset_001_edge_exit_plastic_cup__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_001315_edge_fall_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "007_1obj_high",
+      "slot": 7,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001315_edge_fall_1obj_curated_support_asset_001_edge_exit_plastic_cup__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_001315_edge_fall_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "008_1obj_base",
+      "slot": 8,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001919_projectile_low_fast_horizontal_physassets_8294_barrel_kitchen_counter__base",
+      "base_scene_id": "scenario1scene_002736_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.129026,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "008_1obj_low",
+      "slot": 8,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001919_projectile_low_fast_horizontal_physassets_8294_barrel_kitchen_counter__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_002736_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "008_1obj_high",
+      "slot": 8,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001919_projectile_low_fast_horizontal_physassets_8294_barrel_kitchen_counter__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_002736_projectile_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "009_1obj_base",
+      "slot": 9,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000957_roll_or_slide_slide_dominant_physassets_5429_soda_can_rubber_floor__base",
+      "base_scene_id": "scenario1scene_001384_roll_or_slide_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.089478,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "009_1obj_low",
+      "slot": 9,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000957_roll_or_slide_slide_dominant_physassets_5429_soda_can_rubber_floor__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_001384_roll_or_slide_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.02237,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "009_1obj_high",
+      "slot": 9,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000957_roll_or_slide_slide_dominant_physassets_5429_soda_can_rubber_floor__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_001384_roll_or_slide_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.233014,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "010_1obj_base",
+      "slot": 10,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000964_roll_or_slide_1obj_curated_support_asset_001_resting_push_decorated_dinner_plate__base",
+      "base_scene_id": "scenario1scene_000964_roll_or_slide_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.44,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "010_1obj_low",
+      "slot": 10,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000964_roll_or_slide_1obj_curated_support_asset_001_resting_push_decorated_dinner_plate__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_000964_roll_or_slide_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.11,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "010_1obj_high",
+      "slot": 10,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000964_roll_or_slide_1obj_curated_support_asset_001_resting_push_decorated_dinner_plate__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_000964_roll_or_slide_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "011_1obj_base",
+      "slot": 11,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001835_roll_or_slide_1obj_curated_support_with_prop_001_resting_push_glass_bottle__base",
+      "base_scene_id": "scenario1scene_001835_roll_or_slide_1obj_curated_support_with_prop",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.3,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "011_1obj_low",
+      "slot": 11,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001835_roll_or_slide_1obj_curated_support_with_prop_001_resting_push_glass_bottle__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_001835_roll_or_slide_1obj_curated_support_with_prop",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.075,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "011_1obj_high",
+      "slot": 11,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001835_roll_or_slide_1obj_curated_support_with_prop_001_resting_push_glass_bottle__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_001835_roll_or_slide_1obj_curated_support_with_prop",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "012_1obj_base",
+      "slot": 12,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000673_slide_push_1obj_curated_support_asset_001_diagonal_push_ceramic_bowl__base",
+      "base_scene_id": "scenario1scene_000673_slide_push_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.44,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "012_1obj_low",
+      "slot": 12,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000673_slide_push_1obj_curated_support_asset_001_diagonal_push_ceramic_bowl__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_000673_slide_push_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.11,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "012_1obj_high",
+      "slot": 12,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000673_slide_push_1obj_curated_support_asset_001_diagonal_push_ceramic_bowl__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_000673_slide_push_1obj_curated_support_asset",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "013_1obj_base",
+      "slot": 13,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000996_slide_push_1obj_curated_support_with_prop_001_resting_push_plastic_cup__base",
+      "base_scene_id": "scenario1scene_000996_slide_push_1obj_curated_support_with_prop",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.32,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "013_1obj_low",
+      "slot": 13,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000996_slide_push_1obj_curated_support_with_prop_001_resting_push_plastic_cup__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_000996_slide_push_1obj_curated_support_with_prop",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.08,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "013_1obj_high",
+      "slot": 13,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000996_slide_push_1obj_curated_support_with_prop_001_resting_push_plastic_cup__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_000996_slide_push_1obj_curated_support_with_prop",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "014_1obj_base",
+      "slot": 14,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000471_slope_slide_down_medium_down_physassets_13383_book_raised_ramp_standard__base",
+      "base_scene_id": "scenario1scene_000669_slope_slide_down_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.18,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "014_1obj_low",
+      "slot": 14,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000471_slope_slide_down_medium_down_physassets_13383_book_raised_ramp_standard__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_000669_slope_slide_down_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.045,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "014_1obj_high",
+      "slot": 14,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000471_slope_slide_down_medium_down_physassets_13383_book_raised_ramp_standard__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_000669_slope_slide_down_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.316817,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "015_1obj_base",
+      "slot": 15,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001389_slope_slide_down_medium_down_physassets_1439_barrel_raised_channel_ramp__base",
+      "base_scene_id": "scenario1scene_001991_slope_slide_down_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.064645,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "015_1obj_low",
+      "slot": 15,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001389_slope_slide_down_medium_down_physassets_1439_barrel_raised_channel_ramp__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_001991_slope_slide_down_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "015_1obj_high",
+      "slot": 15,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001389_slope_slide_down_medium_down_physassets_1439_barrel_raised_channel_ramp__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_001991_slope_slide_down_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "016_1obj_base",
+      "slot": 16,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000805_slope_slide_up_medium_up_physassets_15389_box_raised_ramp_standard__base",
+      "base_scene_id": "scenario1scene_001164_slope_slide_up_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.18,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "016_1obj_low",
+      "slot": 16,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000805_slope_slide_up_medium_up_physassets_15389_box_raised_ramp_standard__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_001164_slope_slide_up_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.045,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "016_1obj_high",
+      "slot": 16,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000805_slope_slide_up_medium_up_physassets_15389_box_raised_ramp_standard__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_001164_slope_slide_up_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.63,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "017_1obj_base",
+      "slot": 17,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001484_slope_slide_up_controlled_up_physassets_13094_box_raised_ramp_standard__base",
+      "base_scene_id": "scenario1scene_002119_slope_slide_up_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.08,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "017_1obj_low",
+      "slot": 17,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001484_slope_slide_up_controlled_up_physassets_13094_box_raised_ramp_standard__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_002119_slope_slide_up_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "017_1obj_high",
+      "slot": 17,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001484_slope_slide_up_controlled_up_physassets_13094_box_raised_ramp_standard__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_002119_slope_slide_up_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "018_1obj_base",
+      "slot": 18,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_000651_wall_impact_long_wall_approach_physassets_13207_can_wood_floor__base",
+      "base_scene_id": "scenario1scene_000929_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.24,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "018_1obj_low",
+      "slot": 18,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000651_wall_impact_long_wall_approach_physassets_13207_can_wood_floor__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_000929_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.06,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "018_1obj_high",
+      "slot": 18,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_000651_wall_impact_long_wall_approach_physassets_13207_can_wood_floor__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_000929_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.584131,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "019_1obj_base",
+      "slot": 19,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001266_wall_impact_gentle_wall_impact_physassets_1439_barrel_long_kitchen_counter__base",
+      "base_scene_id": "scenario1scene_001811_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.24,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "019_1obj_low",
+      "slot": 19,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001266_wall_impact_gentle_wall_impact_physassets_1439_barrel_long_kitchen_counter__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario1scene_001811_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.06,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "019_1obj_high",
+      "slot": 19,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001266_wall_impact_gentle_wall_impact_physassets_1439_barrel_long_kitchen_counter__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario1scene_001811_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.555649,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "020_1obj_base",
+      "slot": 20,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario1scene_001441_wall_impact_medium_wall_impact_physassets_11899_basketball_concrete_floor_mat__base",
+      "base_scene_id": "scenario1scene_002056_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.62,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "020_1obj_low",
+      "slot": 20,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001441_wall_impact_medium_wall_impact_physassets_11899_basketball_concrete_floor_mat__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario1scene_002056_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "020_1obj_high",
+      "slot": 20,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario1scene_001441_wall_impact_medium_wall_impact_physassets_11899_basketball_concrete_floor_mat__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario1scene_002056_wall_impact_1obj_generic_matrix",
+      "object_count": 1,
+      "object_ids": [
+        "object_a"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "021_2obj_base",
+      "slot": 21,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_001429_sphere_to_sphere_medium_to_small_ground_long_flat_minimal__air_air_collision_2obj__base",
+      "base_scene_id": "scenario2scene_001429_sphere_to_sphere_medium_to_small_ground_long_flat_minimal__air_air_collision_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "021_2obj_low",
+      "slot": 21,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001429_sphere_to_sphere_medium_to_small_ground_long_flat_minimal__air_air_collision_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_001429_sphere_to_sphere_medium_to_small_ground_long_flat_minimal__air_air_collision_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "021_2obj_high",
+      "slot": 21,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001429_sphere_to_sphere_medium_to_small_ground_long_flat_minimal__air_air_collision_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_001429_sphere_to_sphere_medium_to_small_ground_long_flat_minimal__air_air_collision_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "022_2obj_base",
+      "slot": 22,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000457_sphere_to_cylinder_medium_to_large_ground_patch_flat_lab_studio__air_drop_hit_supported_2obj__base",
+      "base_scene_id": "scenario2scene_000457_sphere_to_cylinder_medium_to_large_ground_patch_flat_lab_studio__air_drop_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "022_2obj_low",
+      "slot": 22,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000457_sphere_to_cylinder_medium_to_large_ground_patch_flat_lab_studio__air_drop_hit_supported_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_000457_sphere_to_cylinder_medium_to_large_ground_patch_flat_lab_studio__air_drop_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "022_2obj_high",
+      "slot": 22,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000457_sphere_to_cylinder_medium_to_large_ground_patch_flat_lab_studio__air_drop_hit_supported_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_000457_sphere_to_cylinder_medium_to_large_ground_patch_flat_lab_studio__air_drop_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "023_2obj_base",
+      "slot": 23,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000503_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_projectile_hit_supported_2obj__base",
+      "base_scene_id": "scenario2scene_000503_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_projectile_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "023_2obj_low",
+      "slot": 23,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000503_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_projectile_hit_supported_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_000503_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_projectile_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "023_2obj_high",
+      "slot": 23,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000503_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_projectile_hit_supported_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_000503_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_projectile_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "024_2obj_base",
+      "slot": 24,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_001665_sphere_to_sphere_medium_to_medium_raised_long_flat_lab_studio__air_projectile_hit_supported_2obj__base",
+      "base_scene_id": "scenario2scene_001665_sphere_to_sphere_medium_to_medium_raised_long_flat_lab_studio__air_projectile_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "024_2obj_low",
+      "slot": 24,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001665_sphere_to_sphere_medium_to_medium_raised_long_flat_lab_studio__air_projectile_hit_supported_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_001665_sphere_to_sphere_medium_to_medium_raised_long_flat_lab_studio__air_projectile_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "024_2obj_high",
+      "slot": 24,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001665_sphere_to_sphere_medium_to_medium_raised_long_flat_lab_studio__air_projectile_hit_supported_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_001665_sphere_to_sphere_medium_to_medium_raised_long_flat_lab_studio__air_projectile_hit_supported_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "025_2obj_base",
+      "slot": 25,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_001179_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_supported_independent_2obj__base",
+      "base_scene_id": "scenario2scene_001179_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_supported_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "025_2obj_low",
+      "slot": 25,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001179_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_supported_independent_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_001179_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_supported_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "025_2obj_high",
+      "slot": 25,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001179_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_supported_independent_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_001179_sphere_to_sphere_medium_to_large_raised_long_flat_minimal__air_supported_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "026_2obj_base",
+      "slot": 26,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000115_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_home_office__surface_catch_up_2obj__base",
+      "base_scene_id": "scenario2scene_000115_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_home_office__surface_catch_up_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.04,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "026_2obj_low",
+      "slot": 26,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000115_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_home_office__surface_catch_up_2obj__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario2scene_000115_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_home_office__surface_catch_up_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.02,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "026_2obj_high",
+      "slot": 26,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000115_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_home_office__surface_catch_up_2obj__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario2scene_000115_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_home_office__surface_catch_up_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.14,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "027_2obj_base",
+      "slot": 27,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_002296_cylinder_to_sphere_large_to_medium_raised_wide_flat_home_office__surface_catch_up_2obj__base",
+      "base_scene_id": "scenario2scene_002296_cylinder_to_sphere_large_to_medium_raised_wide_flat_home_office__surface_catch_up_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "027_2obj_low",
+      "slot": 27,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_002296_cylinder_to_sphere_large_to_medium_raised_wide_flat_home_office__surface_catch_up_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_002296_cylinder_to_sphere_large_to_medium_raised_wide_flat_home_office__surface_catch_up_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "027_2obj_high",
+      "slot": 27,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_002296_cylinder_to_sphere_large_to_medium_raised_wide_flat_home_office__surface_catch_up_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_002296_cylinder_to_sphere_large_to_medium_raised_wide_flat_home_office__surface_catch_up_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "028_2obj_base",
+      "slot": 28,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_001295_sphere_to_cylinder_medium_to_medium_raised_wide_flat_home_office__surface_crossing_2obj__base",
+      "base_scene_id": "scenario2scene_001295_sphere_to_cylinder_medium_to_medium_raised_wide_flat_home_office__surface_crossing_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "028_2obj_low",
+      "slot": 28,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001295_sphere_to_cylinder_medium_to_medium_raised_wide_flat_home_office__surface_crossing_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_001295_sphere_to_cylinder_medium_to_medium_raised_wide_flat_home_office__surface_crossing_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "028_2obj_high",
+      "slot": 28,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001295_sphere_to_cylinder_medium_to_medium_raised_wide_flat_home_office__surface_crossing_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_001295_sphere_to_cylinder_medium_to_medium_raised_wide_flat_home_office__surface_crossing_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "029_2obj_base",
+      "slot": 29,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_002718_cuboid_to_sphere_large_to_small_raised_wide_flat_minimal__surface_crossing_2obj__base",
+      "base_scene_id": "scenario2scene_002718_cuboid_to_sphere_large_to_small_raised_wide_flat_minimal__surface_crossing_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.04,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "029_2obj_low",
+      "slot": 29,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_002718_cuboid_to_sphere_large_to_small_raised_wide_flat_minimal__surface_crossing_2obj__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario2scene_002718_cuboid_to_sphere_large_to_small_raised_wide_flat_minimal__surface_crossing_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.02,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "029_2obj_high",
+      "slot": 29,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_002718_cuboid_to_sphere_large_to_small_raised_wide_flat_minimal__surface_crossing_2obj__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario2scene_002718_cuboid_to_sphere_large_to_small_raised_wide_flat_minimal__surface_crossing_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.14,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "030_2obj_base",
+      "slot": 30,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_001895_cylinder_to_cylinder_large_to_small_raised_long_flat_lab_studio__surface_dual_independent_2obj__base",
+      "base_scene_id": "scenario2scene_001895_cylinder_to_cylinder_large_to_small_raised_long_flat_lab_studio__surface_dual_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.04,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "030_2obj_low",
+      "slot": 30,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001895_cylinder_to_cylinder_large_to_small_raised_long_flat_lab_studio__surface_dual_independent_2obj__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario2scene_001895_cylinder_to_cylinder_large_to_small_raised_long_flat_lab_studio__surface_dual_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.02,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "030_2obj_high",
+      "slot": 30,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001895_cylinder_to_cylinder_large_to_small_raised_long_flat_lab_studio__surface_dual_independent_2obj__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario2scene_001895_cylinder_to_cylinder_large_to_small_raised_long_flat_lab_studio__surface_dual_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.14,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "031_2obj_base",
+      "slot": 31,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_001062_sphere_to_cuboid_large_to_large_raised_wide_flat_lab_studio__surface_glancing_hit_rest_2obj__base",
+      "base_scene_id": "scenario2scene_001062_sphere_to_cuboid_large_to_large_raised_wide_flat_lab_studio__surface_glancing_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.294979,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "031_2obj_low",
+      "slot": 31,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001062_sphere_to_cuboid_large_to_large_raised_wide_flat_lab_studio__surface_glancing_hit_rest_2obj__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario2scene_001062_sphere_to_cuboid_large_to_large_raised_wide_flat_lab_studio__surface_glancing_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.073745,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "031_2obj_high",
+      "slot": 31,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001062_sphere_to_cuboid_large_to_large_raised_wide_flat_lab_studio__surface_glancing_hit_rest_2obj__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario2scene_001062_sphere_to_cuboid_large_to_large_raised_wide_flat_lab_studio__surface_glancing_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.179916,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "032_2obj_base",
+      "slot": 32,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_001897_cylinder_to_sphere_large_to_large_raised_wide_flat_garage_workshop__surface_glancing_hit_rest_2obj__base",
+      "base_scene_id": "scenario2scene_001897_cylinder_to_sphere_large_to_large_raised_wide_flat_garage_workshop__surface_glancing_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.65,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "032_2obj_low",
+      "slot": 32,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001897_cylinder_to_sphere_large_to_large_raised_wide_flat_garage_workshop__surface_glancing_hit_rest_2obj__sweep_object_a_contact_restitution_00",
+      "base_scene_id": "scenario2scene_001897_cylinder_to_sphere_large_to_large_raised_wide_flat_garage_workshop__surface_glancing_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "032_2obj_high",
+      "slot": 32,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_001897_cylinder_to_sphere_large_to_large_raised_wide_flat_garage_workshop__surface_glancing_hit_rest_2obj__sweep_object_a_contact_restitution_04",
+      "base_scene_id": "scenario2scene_001897_cylinder_to_sphere_large_to_large_raised_wide_flat_garage_workshop__surface_glancing_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_restitution",
+      "value": 0.8,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "033_2obj_base",
+      "slot": 33,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000782_cuboid_to_cylinder_medium_to_medium_ground_patch_flat_garage_workshop__surface_glancing_opposed_2obj__base",
+      "base_scene_id": "scenario2scene_000782_cuboid_to_cylinder_medium_to_medium_ground_patch_flat_garage_workshop__surface_glancing_opposed_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.04,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "033_2obj_low",
+      "slot": 33,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000782_cuboid_to_cylinder_medium_to_medium_ground_patch_flat_garage_workshop__surface_glancing_opposed_2obj__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario2scene_000782_cuboid_to_cylinder_medium_to_medium_ground_patch_flat_garage_workshop__surface_glancing_opposed_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.02,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "033_2obj_high",
+      "slot": 33,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000782_cuboid_to_cylinder_medium_to_medium_ground_patch_flat_garage_workshop__surface_glancing_opposed_2obj__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario2scene_000782_cuboid_to_cylinder_medium_to_medium_ground_patch_flat_garage_workshop__surface_glancing_opposed_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.14,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "034_2obj_base",
+      "slot": 34,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000951_sphere_to_cylinder_small_to_medium_raised_long_flat_minimal__surface_glancing_opposed_2obj__base",
+      "base_scene_id": "scenario2scene_000951_sphere_to_cylinder_small_to_medium_raised_long_flat_minimal__surface_glancing_opposed_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.171568,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "034_2obj_low",
+      "slot": 34,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000951_sphere_to_cylinder_small_to_medium_raised_long_flat_minimal__surface_glancing_opposed_2obj__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario2scene_000951_sphere_to_cylinder_small_to_medium_raised_long_flat_minimal__surface_glancing_opposed_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.042892,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "034_2obj_high",
+      "slot": 34,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000951_sphere_to_cylinder_small_to_medium_raised_long_flat_minimal__surface_glancing_opposed_2obj__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario2scene_000951_sphere_to_cylinder_small_to_medium_raised_long_flat_minimal__surface_glancing_opposed_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.686272,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "035_2obj_base",
+      "slot": 35,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000540_sphere_to_sphere_medium_to_small_raised_wide_flat_garage_workshop__surface_head_on_2obj__base",
+      "base_scene_id": "scenario2scene_000540_sphere_to_sphere_medium_to_small_raised_wide_flat_garage_workshop__surface_head_on_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.243416,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "035_2obj_low",
+      "slot": 35,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000540_sphere_to_sphere_medium_to_small_raised_wide_flat_garage_workshop__surface_head_on_2obj__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario2scene_000540_sphere_to_sphere_medium_to_small_raised_wide_flat_garage_workshop__surface_head_on_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.060854,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "035_2obj_high",
+      "slot": 35,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000540_sphere_to_sphere_medium_to_small_raised_wide_flat_garage_workshop__surface_head_on_2obj__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario2scene_000540_sphere_to_sphere_medium_to_small_raised_wide_flat_garage_workshop__surface_head_on_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.973664,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "036_2obj_base",
+      "slot": 36,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000095_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_garage_workshop__surface_hit_rest_2obj__base",
+      "base_scene_id": "scenario2scene_000095_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_garage_workshop__surface_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.486332,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "036_2obj_low",
+      "slot": 36,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000095_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_garage_workshop__surface_hit_rest_2obj__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario2scene_000095_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_garage_workshop__surface_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.121583,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "036_2obj_high",
+      "slot": 36,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000095_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_garage_workshop__surface_hit_rest_2obj__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario2scene_000095_cuboid_to_cuboid_medium_to_medium_inclined_flat_slab_garage_workshop__surface_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.945328,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "037_2obj_base",
+      "slot": 37,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_000922_cuboid_to_cuboid_medium_to_small_ground_patch_flat_garage_workshop__surface_hit_rest_2obj__base",
+      "base_scene_id": "scenario2scene_000922_cuboid_to_cuboid_medium_to_small_ground_patch_flat_garage_workshop__surface_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.168024,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "037_2obj_low",
+      "slot": 37,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000922_cuboid_to_cuboid_medium_to_small_ground_patch_flat_garage_workshop__surface_hit_rest_2obj__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario2scene_000922_cuboid_to_cuboid_medium_to_small_ground_patch_flat_garage_workshop__surface_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.042006,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "037_2obj_high",
+      "slot": 37,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_000922_cuboid_to_cuboid_medium_to_small_ground_patch_flat_garage_workshop__surface_hit_rest_2obj__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario2scene_000922_cuboid_to_cuboid_medium_to_small_ground_patch_flat_garage_workshop__surface_hit_rest_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.672096,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "038_2obj_base",
+      "slot": 38,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_002504_cylinder_to_cylinder_small_to_large_raised_wide_flat_minimal__surface_single_independent_2obj__base",
+      "base_scene_id": "scenario2scene_002504_cylinder_to_cylinder_small_to_large_raised_wide_flat_minimal__surface_single_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.04,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "038_2obj_low",
+      "slot": 38,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_002504_cylinder_to_cylinder_small_to_large_raised_wide_flat_minimal__surface_single_independent_2obj__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario2scene_002504_cylinder_to_cylinder_small_to_large_raised_wide_flat_minimal__surface_single_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.02,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "038_2obj_high",
+      "slot": 38,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_002504_cylinder_to_cylinder_small_to_large_raised_wide_flat_minimal__surface_single_independent_2obj__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario2scene_002504_cylinder_to_cylinder_small_to_large_raised_wide_flat_minimal__surface_single_independent_2obj",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.14,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "039_2obj_base",
+      "slot": 39,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_two_ball_opposed_collision_014_559f8b1ebadf__base",
+      "base_scene_id": "scenario2scene_two_ball_opposed_collision_014_559f8b1ebadf",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.17,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "039_2obj_low",
+      "slot": 39,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_two_ball_opposed_collision_014_559f8b1ebadf__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario2scene_two_ball_opposed_collision_014_559f8b1ebadf",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.0425,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "039_2obj_high",
+      "slot": 39,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_two_ball_opposed_collision_014_559f8b1ebadf__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario2scene_two_ball_opposed_collision_014_559f8b1ebadf",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.68,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "040_2obj_base",
+      "slot": 40,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario2scene_two_marble_counterflow_collision_019_8bc6506eb6f3__base",
+      "base_scene_id": "scenario2scene_two_marble_counterflow_collision_019_8bc6506eb6f3",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.17,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "040_2obj_low",
+      "slot": 40,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_two_marble_counterflow_collision_019_8bc6506eb6f3__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario2scene_two_marble_counterflow_collision_019_8bc6506eb6f3",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.0425,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "040_2obj_high",
+      "slot": 40,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario2scene_two_marble_counterflow_collision_019_8bc6506eb6f3__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario2scene_two_marble_counterflow_collision_019_8bc6506eb6f3",
+      "object_count": 2,
+      "object_ids": [
+        "object_a",
+        "object_b"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.68,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "041_3obj_base",
+      "slot": 41,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_exact_efadc87853ad19a2__base",
+      "base_scene_id": "scenario3scene_exact_efadc87853ad19a2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.297202,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "041_3obj_low",
+      "slot": 41,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_exact_efadc87853ad19a2__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_exact_efadc87853ad19a2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.074301,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "041_3obj_high",
+      "slot": 41,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_exact_efadc87853ad19a2__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_exact_efadc87853ad19a2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.188808,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "042_3obj_base",
+      "slot": 42,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_inclined_s000412__base",
+      "base_scene_id": "scenario3scene_inclined_s000412",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.32,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "042_3obj_low",
+      "slot": 42,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_inclined_s000412__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario3scene_inclined_s000412",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.08,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "042_3obj_high",
+      "slot": 42,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_inclined_s000412__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario3scene_inclined_s000412",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "043_3obj_base",
+      "slot": 43,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_inclined_s000494__base",
+      "base_scene_id": "scenario3scene_inclined_s000494",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.730189,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "043_3obj_low",
+      "slot": 43,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_inclined_s000494__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario3scene_inclined_s000494",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.182547,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "043_3obj_high",
+      "slot": 43,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_inclined_s000494__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario3scene_inclined_s000494",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "044_3obj_base",
+      "slot": 44,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_mixed_b592289c174cde7c__base",
+      "base_scene_id": "scenario3scene_mixed_b592289c174cde7c",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.518189,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "044_3obj_low",
+      "slot": 44,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_mixed_b592289c174cde7c__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario3scene_mixed_b592289c174cde7c",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.129547,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "044_3obj_high",
+      "slot": 44,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_mixed_b592289c174cde7c__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario3scene_mixed_b592289c174cde7c",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "045_3obj_base",
+      "slot": 45,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_mixed_d0b72559b51e0879__base",
+      "base_scene_id": "scenario3scene_mixed_d0b72559b51e0879",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.430321,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "045_3obj_low",
+      "slot": 45,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_mixed_d0b72559b51e0879__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario3scene_mixed_d0b72559b51e0879",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.10758,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "045_3obj_high",
+      "slot": 45,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_mixed_d0b72559b51e0879__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario3scene_mixed_d0b72559b51e0879",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "046_3obj_base",
+      "slot": 46,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_mixed_d3c767ec7b9e63b2__base",
+      "base_scene_id": "scenario3scene_mixed_d3c767ec7b9e63b2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.238619,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "046_3obj_low",
+      "slot": 46,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_mixed_d3c767ec7b9e63b2__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_mixed_d3c767ec7b9e63b2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.059655,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "046_3obj_high",
+      "slot": 46,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_mixed_d3c767ec7b9e63b2__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_mixed_d3c767ec7b9e63b2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.954476,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "047_3obj_base",
+      "slot": 47,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_motion_7d7ac0778998e816__base",
+      "base_scene_id": "scenario3scene_motion_7d7ac0778998e816",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.444033,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "047_3obj_low",
+      "slot": 47,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_7d7ac0778998e816__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_motion_7d7ac0778998e816",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.111008,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "047_3obj_high",
+      "slot": 47,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_7d7ac0778998e816__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_motion_7d7ac0778998e816",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.776132,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "048_3obj_base",
+      "slot": 48,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_motion_ca344384f9980710__base",
+      "base_scene_id": "scenario3scene_motion_ca344384f9980710",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.250226,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "048_3obj_low",
+      "slot": 48,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_ca344384f9980710__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_motion_ca344384f9980710",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.062557,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "048_3obj_high",
+      "slot": 48,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_ca344384f9980710__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_motion_ca344384f9980710",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.000904,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "049_3obj_base",
+      "slot": 49,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_motion_e2ba047bbc0d9c2d__base",
+      "base_scene_id": "scenario3scene_motion_e2ba047bbc0d9c2d",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.400739,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "049_3obj_low",
+      "slot": 49,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_e2ba047bbc0d9c2d__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_motion_e2ba047bbc0d9c2d",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.100185,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "049_3obj_high",
+      "slot": 49,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_e2ba047bbc0d9c2d__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_motion_e2ba047bbc0d9c2d",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.602956,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "050_3obj_base",
+      "slot": 50,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_motion_s000780__base",
+      "base_scene_id": "scenario3scene_motion_s000780",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.350637,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "050_3obj_low",
+      "slot": 50,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_s000780__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_motion_s000780",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.087659,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "050_3obj_high",
+      "slot": 50,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_s000780__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_motion_s000780",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.402548,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "051_3obj_base",
+      "slot": 51,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_motion_s000784__base",
+      "base_scene_id": "scenario3scene_motion_s000784",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.404073,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "051_3obj_low",
+      "slot": 51,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_s000784__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_motion_s000784",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.101018,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "051_3obj_high",
+      "slot": 51,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_s000784__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_motion_s000784",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.616292,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "052_3obj_base",
+      "slot": 52,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_motion_s000787__base",
+      "base_scene_id": "scenario3scene_motion_s000787",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.517113,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "052_3obj_low",
+      "slot": 52,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_s000787__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_motion_s000787",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.129278,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "052_3obj_high",
+      "slot": 52,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_motion_s000787__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_motion_s000787",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 2.068452,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "053_3obj_base",
+      "slot": 53,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_multi_1b26caf357016208__base",
+      "base_scene_id": "scenario3scene_multi_1b26caf357016208",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.118126,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "053_3obj_low",
+      "slot": 53,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_multi_1b26caf357016208__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_multi_1b26caf357016208",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.029531,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "053_3obj_high",
+      "slot": 53,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_multi_1b26caf357016208__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_multi_1b26caf357016208",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.472504,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "054_3obj_base",
+      "slot": 54,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_multi_s000039__base",
+      "base_scene_id": "scenario3scene_multi_s000039",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.051683,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "054_3obj_low",
+      "slot": 54,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_multi_s000039__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_multi_s000039",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.012921,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "054_3obj_high",
+      "slot": 54,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_multi_s000039__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_multi_s000039",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.206732,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "055_3obj_base",
+      "slot": 55,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_sphere_s001212__base",
+      "base_scene_id": "scenario3scene_sphere_s001212",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.216688,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "055_3obj_low",
+      "slot": 55,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_s001212__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_sphere_s001212",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.054172,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "055_3obj_high",
+      "slot": 55,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_s001212__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_sphere_s001212",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.866752,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "056_3obj_base",
+      "slot": 56,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_multi_s000243__base",
+      "base_scene_id": "scenario3scene_multi_s000243",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.420858,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "056_3obj_low",
+      "slot": 56,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_multi_s000243__sweep_object_a_contact_friction_00",
+      "base_scene_id": "scenario3scene_multi_s000243",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 0.105215,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "056_3obj_high",
+      "slot": 56,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_multi_s000243__sweep_object_a_contact_friction_04",
+      "base_scene_id": "scenario3scene_multi_s000243",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "contact_friction",
+      "value": 1.0,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "057_3obj_base",
+      "slot": 57,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_sphere_6293ba552256d52d__base",
+      "base_scene_id": "scenario3scene_sphere_6293ba552256d52d",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.653732,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "057_3obj_low",
+      "slot": 57,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_6293ba552256d52d__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_sphere_6293ba552256d52d",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.163433,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "057_3obj_high",
+      "slot": 57,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_6293ba552256d52d__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_sphere_6293ba552256d52d",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 2.614928,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "058_3obj_base",
+      "slot": 58,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_sphere_e1b77f0b6319f7a8__base",
+      "base_scene_id": "scenario3scene_sphere_e1b77f0b6319f7a8",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.55697,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "058_3obj_low",
+      "slot": 58,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_e1b77f0b6319f7a8__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_sphere_e1b77f0b6319f7a8",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.139242,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "058_3obj_high",
+      "slot": 58,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_e1b77f0b6319f7a8__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_sphere_e1b77f0b6319f7a8",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 2.22788,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "059_3obj_base",
+      "slot": 59,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_sphere_f73a2af74f4904d2__base",
+      "base_scene_id": "scenario3scene_sphere_f73a2af74f4904d2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.203148,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "059_3obj_low",
+      "slot": 59,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_f73a2af74f4904d2__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_sphere_f73a2af74f4904d2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.050787,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "059_3obj_high",
+      "slot": 59,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_f73a2af74f4904d2__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_sphere_f73a2af74f4904d2",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.812592,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "060_3obj_base",
+      "slot": 60,
+      "role": "base",
+      "variant": "base",
+      "sample_id": "scenario3scene_sphere_s001220__base",
+      "base_scene_id": "scenario3scene_sphere_s001220",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.251977,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "060_3obj_low",
+      "slot": 60,
+      "role": "low",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_s001220__sweep_object_a_mass_kg_00",
+      "base_scene_id": "scenario3scene_sphere_s001220",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 0.062994,
+      "split": "test",
+      "seed": 20261008
+    },
+    {
+      "case_id": "060_3obj_high",
+      "slot": 60,
+      "role": "high",
+      "variant": "sweep",
+      "sample_id": "scenario3scene_sphere_s001220__sweep_object_a_mass_kg_04",
+      "base_scene_id": "scenario3scene_sphere_s001220",
+      "object_count": 3,
+      "object_ids": [
+        "object_a",
+        "object_b",
+        "object_c"
+      ],
+      "target_object_id": "object_a",
+      "parameter": "mass_kg",
+      "value": 1.007908,
+      "split": "test",
+      "seed": 20261008
+    }
+  ]
+}

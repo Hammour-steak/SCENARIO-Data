@@ -1,0 +1,17 @@
+{
+  "version": "scenario_one_object_sampling_bundle",
+  "base_rules": "configs/one_object_sampling_rules.json",
+  "object_profiles": "configs/physassets_core_object_profiles.json",
+  "scene_kits": "configs/scene_kits.json",
+  "scene_visual_profiles": "configs/scene_visual_profiles.json",
+  "scene_mesh_profiles": "configs/scene_mesh_profiles.json",
+  "environment_composition": "configs/visual_environment_composition.json",
+  "support_mesh_profiles": "configs/support_mesh_profiles.json",
+  "asset_proxy_registry": "configs/asset_proxy_registry.json",
+  "physical_proxy_catalog": "assets/proxies/catalog.json",
+  "compatibility": "configs/compatibility.json",
+  "visual_sampling": "configs/visual_sampling.json",
+  "backend": "configs/pybullet_backend.json",
+  "material_manifest": "assets/manifests/polyhaven_render_library.json",
+  "hdri_manifest": "assets/manifests/hdri_admission.json"
+}

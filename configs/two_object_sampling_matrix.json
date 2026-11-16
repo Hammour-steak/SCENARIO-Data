@@ -1,0 +1,408 @@
+{
+  "schema_version": "scenario_two_object_sampling_matrix",
+  "objects": {
+    "schema_version": "scenario_object_collection",
+    "roles": [
+      {"object_id": "object_a"},
+      {"object_id": "object_b"}
+    ]
+  },
+  "shape_families": {
+    "schema_version": "scenario_two_object_shape_families",
+    "families": [
+      {
+        "id": "sphere",
+        "geometry_type": "sphere",
+        "stable_pose_profile": "support_normal",
+        "supported_motion_mode": "rolling"
+      },
+      {
+        "id": "cuboid",
+        "geometry_type": "cuboid",
+        "stable_pose_profile": "support_normal",
+        "supported_motion_mode": "sliding_upright"
+      },
+      {
+        "id": "cylinder",
+        "geometry_type": "cylinder",
+        "stable_pose_profile": "support_normal",
+        "supported_motion_mode": "sliding_upright"
+      }
+    ]
+  },
+  "shape_motion_compatibility": {
+    "schema_version": "scenario_two_object_shape_motion_compatibility",
+    "pair_sets": {
+      "all_shape_pairs": ["sphere_to_sphere", "sphere_to_cuboid", "sphere_to_cylinder", "cuboid_to_sphere", "cuboid_to_cuboid", "cuboid_to_cylinder", "cylinder_to_sphere", "cylinder_to_cuboid", "cylinder_to_cylinder"],
+      "supported_head_on": ["sphere_to_sphere", "cuboid_to_sphere", "cylinder_to_sphere"],
+      "sphere_airborne_object_a": ["sphere_to_sphere", "sphere_to_cuboid", "sphere_to_cylinder"],
+      "sphere_airborne_pair": ["sphere_to_sphere"],
+      "independent_control_pairs": ["sphere_to_sphere", "cuboid_to_cuboid", "cylinder_to_cylinder"]
+    },
+    "rules": [
+      {
+        "motion_id": "surface_hit_rest_2obj",
+        "shape_pair_set_id": "all_shape_pairs"
+      },
+      {
+        "motion_id": "surface_glancing_hit_rest_2obj",
+        "shape_pair_set_id": "all_shape_pairs"
+      },
+      {
+        "motion_id": "surface_head_on_2obj",
+        "shape_pair_set_id": "supported_head_on"
+      },
+      {
+        "motion_id": "surface_glancing_opposed_2obj",
+        "shape_pair_set_id": "all_shape_pairs"
+      },
+      {
+        "motion_id": "surface_crossing_2obj",
+        "shape_pair_set_id": "all_shape_pairs"
+      },
+      {
+        "motion_id": "surface_catch_up_2obj",
+        "shape_pair_set_id": "all_shape_pairs"
+      },
+      {
+        "motion_id": "air_drop_hit_supported_2obj",
+        "shape_pair_set_id": "sphere_airborne_object_a"
+      },
+      {
+        "motion_id": "air_projectile_hit_supported_2obj",
+        "shape_pair_set_id": "sphere_airborne_object_a"
+      },
+      {
+        "motion_id": "air_air_collision_2obj",
+        "shape_pair_set_id": "sphere_airborne_pair"
+      },
+      {
+        "motion_id": "surface_single_independent_2obj",
+        "shape_pair_set_id": "independent_control_pairs"
+      },
+      {
+        "motion_id": "surface_dual_independent_2obj",
+        "shape_pair_set_id": "independent_control_pairs"
+      },
+      {
+        "motion_id": "air_supported_independent_2obj",
+        "shape_pair_set_id": "independent_control_pairs"
+      }
+    ]
+  },
+  "candidate_pool": {
+    "schema_version": "scenario_two_object_candidate_pool",
+    "object_source_families": [
+      {
+        "id": "generic",
+        "generation_metadata_schema_version": "scenario_pybullet_rigid_metadata"
+      },
+      {
+        "id": "asset",
+        "generation_metadata_schema_version": "scenario_asset_proxy_scene"
+      }
+    ],
+    "object_eligibility": {
+      "body_model": "rigid_body",
+      "required_pose_profile": "support_normal",
+      "asset_proxy_maximum_aabb_center_offset_m": 0.001,
+      "asset_scale_bin_maximum_extent_m": {
+        "small": 0.18,
+        "medium": 0.23,
+        "large": null
+      }
+    },
+    "pair_eligibility": {
+      "maximum_interacting_mass_ratio": 50.0,
+      "maximum_interacting_geometry_aspect_ratio": 6.0
+    }
+  },
+  "coverage_plan": {
+    "schema_version": "scenario_two_object_coverage_plan",
+    "seed": 20260829,
+    "role_ordered_scale_pairs": [
+      {"id": "small_to_small", "object_a": "small", "object_b": "small"},
+      {"id": "small_to_medium", "object_a": "small", "object_b": "medium"},
+      {"id": "small_to_large", "object_a": "small", "object_b": "large"},
+      {"id": "medium_to_small", "object_a": "medium", "object_b": "small"},
+      {"id": "medium_to_medium", "object_a": "medium", "object_b": "medium"},
+      {"id": "medium_to_large", "object_a": "medium", "object_b": "large"},
+      {"id": "large_to_small", "object_a": "large", "object_b": "small"},
+      {"id": "large_to_medium", "object_a": "large", "object_b": "medium"},
+      {"id": "large_to_large", "object_a": "large", "object_b": "large"}
+    ],
+    "scene_motion_scale_compatibility": [
+      {
+        "scene_class": "ground_feature",
+        "motion_ids": [
+          "surface_hit_rest_2obj",
+          "surface_head_on_2obj",
+          "surface_catch_up_2obj"
+        ],
+        "allowed_scale_pair_ids": [
+          "medium_to_medium",
+          "medium_to_large",
+          "large_to_medium",
+          "large_to_large"
+        ]
+      }
+    ],
+    "role_ordered_shape_pairs": [
+      {"id": "sphere_to_sphere", "object_a": "sphere", "object_b": "sphere"},
+      {"id": "sphere_to_cuboid", "object_a": "sphere", "object_b": "cuboid"},
+      {"id": "sphere_to_cylinder", "object_a": "sphere", "object_b": "cylinder"},
+      {"id": "cuboid_to_sphere", "object_a": "cuboid", "object_b": "sphere"},
+      {"id": "cuboid_to_cuboid", "object_a": "cuboid", "object_b": "cuboid"},
+      {"id": "cuboid_to_cylinder", "object_a": "cuboid", "object_b": "cylinder"},
+      {"id": "cylinder_to_sphere", "object_a": "cylinder", "object_b": "sphere"},
+      {"id": "cylinder_to_cuboid", "object_a": "cylinder", "object_b": "cuboid"},
+      {"id": "cylinder_to_cylinder", "object_a": "cylinder", "object_b": "cylinder"}
+    ],
+    "camera_view_families": [
+      {
+        "id": "side_left_mid",
+        "relative_azimuth_degrees": 90.0,
+        "preferred_elevation_degrees": 28.0,
+        "minimum_elevation_degrees": 22.0,
+        "maximum_elevation_degrees": 34.0
+      },
+      {
+        "id": "side_right_mid",
+        "relative_azimuth_degrees": -90.0,
+        "preferred_elevation_degrees": 28.0,
+        "minimum_elevation_degrees": 22.0,
+        "maximum_elevation_degrees": 34.0
+      },
+      {
+        "id": "front_left_low",
+        "relative_azimuth_degrees": 55.0,
+        "preferred_elevation_degrees": 22.0,
+        "minimum_elevation_degrees": 18.0,
+        "maximum_elevation_degrees": 28.0
+      },
+      {
+        "id": "front_right_low",
+        "relative_azimuth_degrees": -55.0,
+        "preferred_elevation_degrees": 22.0,
+        "minimum_elevation_degrees": 18.0,
+        "maximum_elevation_degrees": 28.0
+      },
+      {
+        "id": "rear_left_high",
+        "relative_azimuth_degrees": 125.0,
+        "preferred_elevation_degrees": 38.0,
+        "minimum_elevation_degrees": 32.0,
+        "maximum_elevation_degrees": 42.0
+      },
+      {
+        "id": "rear_right_high",
+        "relative_azimuth_degrees": -125.0,
+        "preferred_elevation_degrees": 38.0,
+        "minimum_elevation_degrees": 32.0,
+        "maximum_elevation_degrees": 42.0
+      }
+    ],
+    "role_ordered_source_family_pairs": [
+      {"id": "generic_to_generic", "object_a": "generic", "object_b": "generic"},
+      {"id": "generic_to_asset", "object_a": "generic", "object_b": "asset"},
+      {"id": "asset_to_generic", "object_a": "asset", "object_b": "generic"},
+      {"id": "asset_to_asset", "object_a": "asset", "object_b": "asset"}
+    ],
+    "replicates_per_cell": 1,
+    "selection_policy": {
+      "maximum_object_source_reuse": 2,
+      "maximum_host_source_reuse": 2
+    }
+  },
+  "shared_physics": {
+    "schema_version": "scenario_two_object_shared_physics",
+    "contact_friction": 0.04,
+    "contact_restitution": 0.65,
+    "initial_support_clearance_m": 0.003,
+    "minimum_support_contact_fraction": 0.60,
+    "interaction_audit": {
+      "minimum_initial_clearance_m": 0.08,
+      "minimum_pre_contact_closing_speed_m_s": 0.18,
+      "maximum_first_contact_time_s": 1.25,
+      "maximum_independent_rest_path_length_m": 0.02,
+      "minimum_pre_contact_arc_vertical_ascent_m": 0.08
+    }
+  },
+  "pair_observation": {
+    "schema_version": "scenario_two_object_camera_observation",
+    "solver_profile_template_id": "front_left_oblique",
+    "focal_length_mm": 44.0,
+    "maximum_camera_view_azimuth_deviation_degrees": 8.0,
+    "minimum_camera_distance_m": 1.0,
+    "maximum_camera_distance_m": 6.0,
+    "maximum_camera_distance_above_minimum_m": 5.0,
+    "full_motion_envelope_margin_ndc": 0.03,
+    "preferred_full_motion_envelope_span_ndc": 0.55,
+    "minimum_full_motion_center_visible_fraction": 1.0,
+    "minimum_initial_aabb_visible_fraction": 1.0,
+    "minimum_full_motion_aabb_visible_fraction": 0.90,
+    "minimum_pair_keyframe_aabb_visible_fraction": 1.0,
+    "minimum_per_object_median_span_ndc": 0.065,
+    "minimum_per_object_unoccluded_fraction": 0.70,
+    "minimum_pair_keyframe_projected_center_separation_to_radius_sum_ratio": 0.75,
+    "minimum_support_context_visible_fraction": 0.5,
+    "minimum_support_anchor_visible_fraction": 1.0,
+    "minimum_support_anchor_unoccluded_fraction": 0.75,
+    "fallback_view_families": [
+      {
+        "id": "rear_axial_right_low", "relative_azimuth_degrees": -150.0,
+        "preferred_elevation_degrees": 24.0,
+        "minimum_elevation_degrees": 18.0, "maximum_elevation_degrees": 34.0
+      },
+      {
+        "id": "rear_axial_left_low", "relative_azimuth_degrees": 150.0,
+        "preferred_elevation_degrees": 24.0,
+        "minimum_elevation_degrees": 18.0, "maximum_elevation_degrees": 34.0
+      },
+      {
+        "id": "front_axial_right_low", "relative_azimuth_degrees": -30.0,
+        "preferred_elevation_degrees": 24.0,
+        "minimum_elevation_degrees": 18.0, "maximum_elevation_degrees": 34.0
+      },
+      {
+        "id": "front_axial_left_low", "relative_azimuth_degrees": 30.0,
+        "preferred_elevation_degrees": 24.0,
+        "minimum_elevation_degrees": 18.0, "maximum_elevation_degrees": 34.0
+      }
+    ]
+  },
+  "motion_intents": [
+    {
+      "id": "surface_hit_rest_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "supported_supported",
+      "layout": "planned_supported_contact",
+      "object_motions": ["roll_or_slide_1obj", "rest"],
+      "linear_velocity_m_s": [[0.864, 0.0, 0.0], [0.0, 0.0, 0.0]],
+      "minimum_displacement_m": [0.18, 0.0],
+      "contact_time_s": 0.72,
+      "impact_offset_ratio": 0.0
+    },
+    {
+      "id": "surface_glancing_hit_rest_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "supported_supported",
+      "layout": "planned_supported_contact",
+      "object_motions": ["roll_or_slide_1obj", "rest"],
+      "linear_velocity_m_s": [[0.816, 0.288, 0.0], [0.0, 0.0, 0.0]],
+      "minimum_displacement_m": [0.17, 0.0],
+      "contact_time_s": 0.58,
+      "impact_offset_ratio": 0.28
+    },
+    {
+      "id": "surface_head_on_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "supported_supported",
+      "layout": "planned_supported_contact",
+      "object_motions": ["roll_or_slide_1obj", "roll_or_slide_1obj"],
+      "linear_velocity_m_s": [[0.72, 0.0, 0.0], [-0.288, 0.0, 0.0]],
+      "minimum_displacement_m": [0.18, 0.06],
+      "contact_time_s": 0.619048,
+      "impact_offset_ratio": 0.0
+    },
+    {
+      "id": "surface_glancing_opposed_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "supported_supported",
+      "layout": "planned_supported_contact",
+      "object_motions": ["roll_or_slide_1obj", "roll_or_slide_1obj"],
+      "linear_velocity_m_s": [[0.744, 0.0, 0.0], [-0.432, -0.432, 0.0]],
+      "minimum_displacement_m": [0.16, 0.13],
+      "contact_time_s": 0.46,
+      "impact_offset_ratio": 0.22
+    },
+    {
+      "id": "surface_crossing_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "supported_supported",
+      "layout": "planned_supported_contact",
+      "object_motions": ["roll_or_slide_1obj", "roll_or_slide_1obj"],
+      "linear_velocity_m_s": [[0.72, 0.0, 0.0], [0.0, -0.66, 0.0]],
+      "minimum_displacement_m": [0.16, 0.14],
+      "contact_time_s": 0.50,
+      "impact_offset_ratio": 0.10
+    },
+    {
+      "id": "surface_catch_up_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "supported_supported",
+      "layout": "planned_supported_contact",
+      "object_motions": ["roll_or_slide_1obj", "roll_or_slide_1obj"],
+      "linear_velocity_m_s": [[1.164, 0.0, 0.0], [0.468, 0.0, 0.0]],
+      "minimum_displacement_m": [0.20, 0.10],
+      "contact_time_s": 0.35,
+      "impact_offset_ratio": 0.0
+    },
+    {
+      "id": "air_drop_hit_supported_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "airborne_supported",
+      "layout": "ballistic_airborne_contact",
+      "object_motions": ["drop_fall_1obj", "rest"],
+      "linear_velocity_m_s": [[0.12, 0.0, 0.0], [0.0, 0.0, 0.0]],
+      "minimum_displacement_m": [0.40, 0.0],
+      "contact_time_s": 0.3834057902536162,
+      "contact_elevation_degrees": 85.0
+    },
+    {
+      "id": "air_projectile_hit_supported_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "airborne_supported",
+      "layout": "ballistic_airborne_contact",
+      "object_motions": ["arc_projectile_1obj", "rest"],
+      "linear_velocity_m_s": [[0.96, 0.0, 1.40], [0.0, 0.0, 0.0]],
+      "minimum_displacement_m": [0.15, 0.0],
+      "contact_time_s": 0.32,
+      "contact_elevation_degrees": 30.0
+    },
+    {
+      "id": "air_air_collision_2obj",
+      "interaction_class": "interacting",
+      "kinematic_regime": "airborne_airborne",
+      "layout": "ballistic_airborne_pair_contact",
+      "object_motions": ["arc_projectile_1obj", "arc_projectile_1obj"],
+      "linear_velocity_m_s": [[0.84, 0.0, 1.60], [-0.504, 0.0, 1.60]],
+      "minimum_displacement_m": [0.30, 0.30],
+      "contact_time_s": 0.42,
+      "contact_center_height_above_support_m": 0.65
+    },
+    {
+      "id": "surface_single_independent_2obj",
+      "interaction_class": "independent",
+      "kinematic_regime": "supported_supported",
+      "layout": "parallel_supported_independent",
+      "object_motions": ["roll_or_slide_1obj", "rest"],
+      "linear_velocity_m_s": [[0.744, 0.0, 0.0], [0.0, 0.0, 0.0]],
+      "minimum_displacement_m": [0.25, 0.0],
+      "initial_x_offset_m": [-0.35, 0.15],
+      "lateral_clearance_m": 0.32
+    },
+    {
+      "id": "surface_dual_independent_2obj",
+      "interaction_class": "independent",
+      "kinematic_regime": "supported_supported",
+      "layout": "parallel_supported_independent",
+      "object_motions": ["roll_or_slide_1obj", "roll_or_slide_1obj"],
+      "linear_velocity_m_s": [[0.696, 0.0, 0.0], [-0.576, 0.0, 0.0]],
+      "minimum_displacement_m": [0.22, 0.18],
+      "initial_x_offset_m": [-0.35, 0.35],
+      "lateral_clearance_m": 0.32
+    },
+    {
+      "id": "air_supported_independent_2obj",
+      "interaction_class": "independent",
+      "kinematic_regime": "airborne_supported",
+      "layout": "separated_airborne_supported_independent",
+      "object_motions": ["drop_fall_1obj", "rest"],
+      "linear_velocity_m_s": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]],
+      "minimum_displacement_m": [0.35, 0.0],
+      "airborne_surface_gap_m": 0.576,
+      "lateral_clearance_m": 0.30
+    }
+  ]
+}

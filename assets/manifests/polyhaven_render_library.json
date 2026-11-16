@@ -1,0 +1,349 @@
+{
+  "version": "scenario_polyhaven_render_library",
+  "assets": [
+    {
+      "asset_id": "beige_wall_001_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/beige_wall_001_4k"
+    },
+    {
+      "asset_id": "blue_floor_tiles_01_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "C_surface_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/blue_floor_tiles_01_4k"
+    },
+    {
+      "asset_id": "brick_4_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/brick_4_4k"
+    },
+    {
+      "asset_id": "brick_wall_005_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "C_wall_background",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/brick_wall_005_4k"
+    },
+    {
+      "asset_id": "brick_wall_006_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "C_wall_background",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/brick_wall_006_4k"
+    },
+    {
+      "asset_id": "castle_brick_02_red_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/castle_brick_02_red_4k"
+    },
+    {
+      "asset_id": "concrete_floor_worn_001_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/concrete_floor_worn_001_4k"
+    },
+    {
+      "asset_id": "damaged_concrete_floor_02_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/damaged_concrete_floor_02_4k"
+    },
+    {
+      "asset_id": "dark_wood_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/dark_wood_4k"
+    },
+    {
+      "asset_id": "diagonal_parquet_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "C_surface_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/diagonal_parquet_4k"
+    },
+    {
+      "asset_id": "fine_grained_wood_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "A_near_object",
+      "map_count": 4,
+      "maps": "ANRA",
+      "path": "assets/library/polyhaven/materials/fine_grained_wood_4k"
+    },
+    {
+      "asset_id": "floor_pavement_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/floor_pavement_4k"
+    },
+    {
+      "asset_id": "garage_floor_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/garage_floor_4k"
+    },
+    {
+      "asset_id": "gravel_embedded_concrete_4k",
+      "surface_grade": "C_context_surface",
+      "object_grade": "C_context_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/gravel_embedded_concrete_4k"
+    },
+    {
+      "asset_id": "herringbone_parquet_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "C_surface_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/herringbone_parquet_4k"
+    },
+    {
+      "asset_id": "laminate_floor_03_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "C_surface_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/laminate_floor_03_4k"
+    },
+    {
+      "asset_id": "laminate_floor_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "C_surface_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/laminate_floor_4k"
+    },
+    {
+      "asset_id": "medieval_blocks_03_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/medieval_blocks_03_4k"
+    },
+    {
+      "asset_id": "oak_veneer_01_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/oak_veneer_01_4k"
+    },
+    {
+      "asset_id": "painted_plaster_wall_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/painted_plaster_wall_4k"
+    },
+    {
+      "asset_id": "pavement_03_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/pavement_03_4k"
+    },
+    {
+      "asset_id": "pavement_04_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/pavement_04_4k"
+    },
+    {
+      "asset_id": "plaster_brick_pattern_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "C_wall_background",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/plaster_brick_pattern_4k"
+    },
+    {
+      "asset_id": "plastered_wall_03_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/plastered_wall_03_4k"
+    },
+    {
+      "asset_id": "plastered_wall_04_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/plastered_wall_04_4k"
+    },
+    {
+      "asset_id": "plywood_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/plywood_4k"
+    },
+    {
+      "asset_id": "random_bricks_thick_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "C_wall_background",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/random_bricks_thick_4k"
+    },
+    {
+      "asset_id": "rectangular_parquet_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "C_surface_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/rectangular_parquet_4k"
+    },
+    {
+      "asset_id": "red_brick_03_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/red_brick_03_4k"
+    },
+    {
+      "asset_id": "red_brick_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/red_brick_4k"
+    },
+    {
+      "asset_id": "rosewood_veneer1_4k",
+      "surface_grade": "B_mid_far_surface",
+      "object_grade": "C_surface_only",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/rosewood_veneer1_4k"
+    },
+    {
+      "asset_id": "rubber_tiles_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/rubber_tiles_4k"
+    },
+    {
+      "asset_id": "sandstone_blocks_05_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/sandstone_blocks_05_4k"
+    },
+    {
+      "asset_id": "stone_wall_03_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/stone_wall_03_4k"
+    },
+    {
+      "asset_id": "wall_bricks_plaster_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/wall_bricks_plaster_4k"
+    },
+    {
+      "asset_id": "white_plaster_02_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/white_plaster_02_4k"
+    },
+    {
+      "asset_id": "white_plaster_rough_02_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "A_near_object",
+      "map_count": 4,
+      "maps": "ANRD",
+      "path": "assets/library/polyhaven/materials/white_plaster_rough_02_4k"
+    },
+    {
+      "asset_id": "white_sandstone_blocks_02_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "C_wall_background",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/white_sandstone_blocks_02_4k"
+    },
+    {
+      "asset_id": "white_sandstone_bricks_03_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "C_wall_background",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/white_sandstone_bricks_03_4k"
+    },
+    {
+      "asset_id": "wood_floor_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/wood_floor_4k"
+    },
+    {
+      "asset_id": "wood_table_001_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/wood_table_001_4k"
+    },
+    {
+      "asset_id": "wood_table_worn_4k",
+      "surface_grade": "A_near_surface",
+      "object_grade": "A_near_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/wood_table_worn_4k"
+    },
+    {
+      "asset_id": "yellow_bricks_4k",
+      "surface_grade": "C_wall_background",
+      "object_grade": "B_mid_far_object",
+      "map_count": 5,
+      "maps": "ANRDA",
+      "path": "assets/library/polyhaven/materials/yellow_bricks_4k"
+    }
+  ]
+}

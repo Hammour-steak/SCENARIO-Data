@@ -1,0 +1,7 @@
+{
+  "schema_version": "scenario_runtime_resource_archive",
+  "filename": "scenario-runtime-resources.tar.gz",
+  "source_descriptor": "assets/provenance/runtime_archive.json",
+  "sha256": "351e9e42d2cbb805486d32c7cbc52f3c109e9af18fbac7510b439467e8fbc215",
+  "size_bytes": 69237150
+}

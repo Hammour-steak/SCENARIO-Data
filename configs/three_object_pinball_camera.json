@@ -1,0 +1,25 @@
+{
+  "schema_version": "scenario_pinball_camera",
+  "reference": "world_XYZ_front_positive_Y_up_positive_Z",
+  "view_families": [
+    {
+      "id": "pinfield_front",
+      "azimuth_degrees": 90.0,
+      "elevation_degrees": 12.0
+    },
+    {
+      "id": "pinfield_left",
+      "azimuth_degrees": 82.0,
+      "elevation_degrees": 8.0
+    },
+    {
+      "id": "pinfield_right",
+      "azimuth_degrees": 98.0,
+      "elevation_degrees": 8.0
+    }
+  ],
+  "focal_length_mm": [
+    120.0,
+    85.0
+  ]
+}

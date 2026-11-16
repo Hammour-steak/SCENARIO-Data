@@ -1,0 +1,1147 @@
+{
+  "version": "scenario_third_party_assets",
+  "objaverse": {
+    "description": "Dynamic object meshes from Objaverse, downloaded from the Objaverse Hugging Face dataset.",
+    "records": [
+      {
+        "asset_id": "physassets_1439",
+        "uid": "ef7be8efe82947c29290a18ef94a8c35",
+        "name": "Sci-Fi Barrel Unit1234",
+        "author": "Tyler_Short",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/sci-fi-barrel-unit1234-ef7be8efe82947c29290a18ef94a8c35"
+      },
+      {
+        "asset_id": "physassets_16906",
+        "uid": "f184d645df9f428b9fe8aa8e74262b4f",
+        "name": "Oil Barrel",
+        "author": "Daniyal Malik",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/oil-barrel-f184d645df9f428b9fe8aa8e74262b4f"
+      },
+      {
+        "asset_id": "physassets_14797",
+        "uid": "44962bf5f51242a790551dc6ba423ef1",
+        "name": "Metal Oil Barrel",
+        "author": "sallaazar",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/metal-oil-barrel-44962bf5f51242a790551dc6ba423ef1"
+      },
+      {
+        "asset_id": "physassets_9463",
+        "uid": "a02a7d2d428849a08becd358a5687613",
+        "name": "Red Barrel",
+        "author": "Sean Thomas",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/red-barrel-a02a7d2d428849a08becd358a5687613"
+      },
+      {
+        "asset_id": "physassets_17826",
+        "uid": "98f275039abc41d885068838df78e74f",
+        "name": "Low Poly Barrel 13",
+        "author": "Arthur.Zim",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/low-poly-barrel-13-98f275039abc41d885068838df78e74f"
+      },
+      {
+        "asset_id": "physassets_8294",
+        "uid": "2f2aaa1420ac435ba7c2b9bcd658beb8",
+        "name": "Low Poly Barrel 21",
+        "author": "Arthur.Zim",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/low-poly-barrel-21-2f2aaa1420ac435ba7c2b9bcd658beb8"
+      },
+      {
+        "asset_id": "physassets_16089",
+        "uid": "6b80d946a3024479aaeb6d0e41e534b4",
+        "name": "Rusty Barrel",
+        "author": "Niffin",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/rusty-barrel-6b80d946a3024479aaeb6d0e41e534b4"
+      },
+      {
+        "asset_id": "physassets_14083",
+        "uid": "e526e7e23e7d43b5bff5b579ad939e5d",
+        "name": "Barrel",
+        "author": "James.Moore",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/barrel-e526e7e23e7d43b5bff5b579ad939e5d"
+      },
+      {
+        "asset_id": "physassets_8777",
+        "uid": "8e53d633dc1d459e94c7d041d5f05223",
+        "name": "Barrel",
+        "author": "Jar3D",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/barrel-8e53d633dc1d459e94c7d041d5f05223"
+      },
+      {
+        "asset_id": "physassets_12670",
+        "uid": "4cd2aeb3ebd747a4aa33c2782510e15d",
+        "name": "Sci-Fi Barrel",
+        "author": "Monkey.Jones",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/sci-fi-barrel-4cd2aeb3ebd747a4aa33c2782510e15d"
+      },
+      {
+        "asset_id": "physassets_12411",
+        "uid": "7e8d8f533dc944c6a212d5f20997c69b",
+        "name": "Whiskey barrel",
+        "author": "szymon.burek",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/whiskey-barrel-7e8d8f533dc944c6a212d5f20997c69b"
+      },
+      {
+        "asset_id": "physassets_16047",
+        "uid": "15d280f41a034434bf01d6955ff093a7",
+        "name": "Barrel  - Low Poly",
+        "author": "Badders",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/barrel-low-poly-15d280f41a034434bf01d6955ff093a7"
+      },
+      {
+        "asset_id": "physassets_14593",
+        "uid": "b669de5025d84c8ba920c34e2f8691c2",
+        "name": "Dado Gioco A001",
+        "author": "Francesco Coldesina",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/dado-gioco-a001-b669de5025d84c8ba920c34e2f8691c2"
+      },
+      {
+        "asset_id": "physassets_6527",
+        "uid": "38347ea815fc4cb4a88ae3d0a3225efa",
+        "name": "Week6b",
+        "author": "Jack Efe Ozalp",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/week6b-38347ea815fc4cb4a88ae3d0a3225efa"
+      },
+      {
+        "asset_id": "physassets_18691",
+        "uid": "f4f7e42405274eaab3f65a0e342940cd",
+        "name": "High poly book with hard cover",
+        "author": "RubaQewar",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/high-poly-book-with-hard-cover-f4f7e42405274eaab3f65a0e342940cd"
+      },
+      {
+        "asset_id": "physassets_1619",
+        "uid": "54d77ed2b16e48848425a9f36b69bb8a",
+        "name": "Stolas Grimoire",
+        "author": "Frostywuff",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/stolas-grimoire-54d77ed2b16e48848425a9f36b69bb8a"
+      },
+      {
+        "asset_id": "physassets_16210",
+        "uid": "5109d5c4fab04719bfcf37ae153e14e8",
+        "name": "Book Texture Practice",
+        "author": "Alexander Walker",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/book-texture-practice-5109d5c4fab04719bfcf37ae153e14e8"
+      },
+      {
+        "asset_id": "physassets_11905",
+        "uid": "4d8dd06b107841f685a1f345dc385170",
+        "name": "Bound Books",
+        "author": "kaleah",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/bound-books-4d8dd06b107841f685a1f345dc385170"
+      },
+      {
+        "asset_id": "physassets_13740",
+        "uid": "4705d3b006694c2da3a6662f34060bfe",
+        "name": "Bound Books",
+        "author": "hrjtz",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/bound-books-4705d3b006694c2da3a6662f34060bfe"
+      },
+      {
+        "asset_id": "physassets_38",
+        "uid": "00642d469eaa4b8f9a86abd68e1cc769",
+        "name": "Sketchbook",
+        "author": "lirend",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/sketchbook-00642d469eaa4b8f9a86abd68e1cc769"
+      },
+      {
+        "asset_id": "physassets_16599",
+        "uid": "55c4bc9678da4f7e817e9b10220715ec",
+        "name": "Bound Books Substance Painter Practice",
+        "author": "SophdogUVU",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/bound-books-substance-painter-practice-55c4bc9678da4f7e817e9b10220715ec"
+      },
+      {
+        "asset_id": "physassets_19683",
+        "uid": "bb15db3af44f49108442bd6af9954822",
+        "name": "Textured Books",
+        "author": "sydniekay",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/textured-books-bb15db3af44f49108442bd6af9954822"
+      },
+      {
+        "asset_id": "physassets_13383",
+        "uid": "5b46a4763f88446b98b43f63549f8e8d",
+        "name": "books",
+        "author": "edenpage",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/books-5b46a4763f88446b98b43f63549f8e8d"
+      },
+      {
+        "asset_id": "physassets_11709",
+        "uid": "d84e5a3e4d9a48d8aaed93b7183235e2",
+        "name": "Cartoon Book",
+        "author": "Pelin",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/cartoon-book-d84e5a3e4d9a48d8aaed93b7183235e2"
+      },
+      {
+        "asset_id": "physassets_3431",
+        "uid": "691a48c370b2415fbe4fcaadd2a17c32",
+        "name": "Book",
+        "author": "jwclark",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/book-691a48c370b2415fbe4fcaadd2a17c32"
+      },
+      {
+        "asset_id": "physassets_961",
+        "uid": "c594cb43f36140c8a422b069d6d9714d",
+        "name": "Techniques d\u2019Optimisation des R\u00e9seaux d\u2019Anten...",
+        "author": "zaki_reg",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/techniques-doptimisation-des-reseaux-danten-c594cb43f36140c8a422b069d6d9714d"
+      },
+      {
+        "asset_id": "physassets_2592",
+        "uid": "097842d4ae11445f872d883cafa46b7a",
+        "name": "200ML Cocktail",
+        "author": "eyes360vr",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/200ml-cocktail-097842d4ae11445f872d883cafa46b7a"
+      },
+      {
+        "asset_id": "physassets_15389",
+        "uid": "e1eae1ee03a146abb703fffd3c2cf4ec",
+        "name": "200ML Orange",
+        "author": "eyes360vr",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/200ml-orange-e1eae1ee03a146abb703fffd3c2cf4ec"
+      },
+      {
+        "asset_id": "physassets_16301",
+        "uid": "f5b6d7e24df74963ac0af09c1f435143",
+        "name": "200ML Pineapple",
+        "author": "eyes360vr",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/200ml-pineapple-f5b6d7e24df74963ac0af09c1f435143"
+      },
+      {
+        "asset_id": "physassets_14934",
+        "uid": "52b792f591ce418a9ac2685329f4bc4a",
+        "name": "Chocolate  Milk 200 ml_Faragello",
+        "author": "eyes360vr",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/chocolate-milk-200-ml-faragello-52b792f591ce418a9ac2685329f4bc4a"
+      },
+      {
+        "asset_id": "physassets_17617",
+        "uid": "dfbb335a32c74d9e979a868baeda2ef4",
+        "name": "ESCAL Aperitif Italienne",
+        "author": "Fran\u00e7ois Signoret",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/escal-aperitif-italienne-dfbb335a32c74d9e979a868baeda2ef4"
+      },
+      {
+        "asset_id": "physassets_8032",
+        "uid": "6494e79c39554da1a4ed68d5e1d10cb5",
+        "name": "1L Orange",
+        "author": "eyes360vr",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/1l-orange-6494e79c39554da1a4ed68d5e1d10cb5"
+      },
+      {
+        "asset_id": "physassets_20426",
+        "uid": "31aaafe7d95e4b548bb86a9445754192",
+        "name": "1L orange",
+        "author": "eyes360vr",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/1l-orange-31aaafe7d95e4b548bb86a9445754192"
+      },
+      {
+        "asset_id": "physassets_7009",
+        "uid": "b8cba8b5a69543ce9875c40028261490",
+        "name": "Tepak Sirih (EMP TKN (PRK) 1B)",
+        "author": "eeelabvisual",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/tepak-sirih-emp-tkn-prk-1b-b8cba8b5a69543ce9875c40028261490"
+      },
+      {
+        "asset_id": "physassets_1559",
+        "uid": "dd7183e276b3406c930e18e79a7b8c6c",
+        "name": "Easy Mouzooo TPK 200ml Pineapple",
+        "author": "eyes360vr",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/easy-mouzooo-tpk-200ml-pineapple-dd7183e276b3406c930e18e79a7b8c6c"
+      },
+      {
+        "asset_id": "physassets_13094",
+        "uid": "58b83bbd84e14b6aaba941a00ac76413",
+        "name": "SupBro Box",
+        "author": "psychrome",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/supbro-box-58b83bbd84e14b6aaba941a00ac76413"
+      },
+      {
+        "asset_id": "physassets_13291",
+        "uid": "bf5152c1f1fc44f4a81dbca1d502304c",
+        "name": "Red Dot Cigar Box",
+        "author": "Connections XR",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/red-dot-cigar-box-bf5152c1f1fc44f4a81dbca1d502304c"
+      },
+      {
+        "asset_id": "physassets_10348",
+        "uid": "55c427ab7c554a13bf17f26dba37d439",
+        "name": "Simple casket.",
+        "author": "Nik Vega",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/simple-casket-55c427ab7c554a13bf17f26dba37d439"
+      },
+      {
+        "asset_id": "physassets_12633",
+        "uid": "11672af57b8c4aaf9f49193a6134dc52",
+        "name": "Medikit",
+        "author": "KaitlinKelly",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/medikit-11672af57b8c4aaf9f49193a6134dc52"
+      },
+      {
+        "asset_id": "physassets_3415",
+        "uid": "43b88b2c6fa6462aa4c9d2d3c5e062a0",
+        "name": "\u041f\u0430\u043a\u0435\u0442 \u043c\u043e\u043b\u043e\u043a\u0430 \"\u0421\u0430\u0432\u0443\u0448\u043a\u0438\u043d \u043f\u0440\u043e\u0434\u0443\u043a\u0442\"",
+        "author": "Yury Misiyuk",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/43b88b2c6fa6462aa4c9d2d3c5e062a0"
+      },
+      {
+        "asset_id": "physassets_7218",
+        "uid": "677ac24bd6ef43029856711f76122375",
+        "name": "WoodCrate",
+        "author": "William Chang",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/woodcrate-677ac24bd6ef43029856711f76122375"
+      },
+      {
+        "asset_id": "physassets_3013",
+        "uid": "52ecfc53e47541dabf49cac11b6e04bc",
+        "name": "Empaque De Leche Final",
+        "author": "yulean.alvarez",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/empaque-de-leche-final-52ecfc53e47541dabf49cac11b6e04bc"
+      },
+      {
+        "asset_id": "physassets_20799",
+        "uid": "12129ccec914482dad760607dfb8583a",
+        "name": "Card Holder",
+        "author": "eeelabvisual",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/card-holder-12129ccec914482dad760607dfb8583a"
+      },
+      {
+        "asset_id": "physassets_15897",
+        "uid": "05ada823740f461c94456a68f1146ee2",
+        "name": "aruni0-0",
+        "author": "taigas0048",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/aruni0-0-05ada823740f461c94456a68f1146ee2"
+      },
+      {
+        "asset_id": "physassets_5429",
+        "uid": "25b65c5b7abd4cf78e58dff08fe58602",
+        "name": "Soda",
+        "author": "NoblecatSoft",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/soda-25b65c5b7abd4cf78e58dff08fe58602"
+      },
+      {
+        "asset_id": "physassets_18020",
+        "uid": "30bfa06a68a94728ba17ca3f9c99dea8",
+        "name": "Cola",
+        "author": "moddlabs",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/cola-30bfa06a68a94728ba17ca3f9c99dea8"
+      },
+      {
+        "asset_id": "physassets_487",
+        "uid": "4ace4fbc91124683976db7e9530f98ae",
+        "name": "(High Poly) Soda Can",
+        "author": "Saif El-Deen",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/high-poly-soda-can-4ace4fbc91124683976db7e9530f98ae"
+      },
+      {
+        "asset_id": "physassets_3756",
+        "uid": "e73064e272d6432cb6f1101de7f03b79",
+        "name": "Soda Can",
+        "author": "sunich",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/soda-can-e73064e272d6432cb6f1101de7f03b79"
+      },
+      {
+        "asset_id": "physassets_13102",
+        "uid": "663b5edc92a543668c1b602981e724a4",
+        "name": "Canned Fecies (Poo Tin)",
+        "author": "unfa",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/canned-fecies-poo-tin-663b5edc92a543668c1b602981e724a4"
+      },
+      {
+        "asset_id": "physassets_15118",
+        "uid": "d0be4f93e59e4d4c970c9f4e37c03fd0",
+        "name": "Can - canette",
+        "author": "ImaGeniusMan",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/can-canette-d0be4f93e59e4d4c970c9f4e37c03fd0"
+      },
+      {
+        "asset_id": "physassets_13207",
+        "uid": "32c47e171fc54617aef4c5696f27a7a5",
+        "name": "Cola Can",
+        "author": "klaxoneer",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/cola-can-32c47e171fc54617aef4c5696f27a7a5"
+      },
+      {
+        "asset_id": "physassets_7249",
+        "uid": "990c08d7445743d8897841f82466e80a",
+        "name": "Coca Cola Can",
+        "author": "Mihai",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/coca-cola-can-990c08d7445743d8897841f82466e80a"
+      },
+      {
+        "asset_id": "physassets_2026",
+        "uid": "79bc3c7436214c39ad32e03e1b164738",
+        "name": "Cola can",
+        "author": "Batuhan13",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/cola-can-79bc3c7436214c39ad32e03e1b164738"
+      },
+      {
+        "asset_id": "physassets_13003",
+        "uid": "b621c64d0ed74283873c8c2b9a949bd3",
+        "name": "Canned fish 2-Freepoly.org",
+        "author": "blackrray",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/canned-fish-2-freepolyorg-b621c64d0ed74283873c8c2b9a949bd3"
+      },
+      {
+        "asset_id": "physassets_8079",
+        "uid": "b668d4e063fa4ca8831297fb8a31c811",
+        "name": "Shocka_Cola",
+        "author": "supersuffer1",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/shocka-cola-b668d4e063fa4ca8831297fb8a31c811"
+      },
+      {
+        "asset_id": "physassets_10754",
+        "uid": "78627050a0e54896b6e37285951de3fc",
+        "name": "HD CJ_BIN1 (Garbage Bin)",
+        "author": "Zeneric",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/hd-cj-bin1-garbage-bin-78627050a0e54896b6e37285951de3fc"
+      },
+      {
+        "asset_id": "physassets_19920",
+        "uid": "9338612e9fb54a79a42f9561fc22b697",
+        "name": "\u0422\u0438\u0444\u043b\u043e\u0444\u043b\u0435\u0448\u043f\u043b\u0435\u0435\u0440 \u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u044b\u0439 Smart Bee",
+        "author": "rirportal",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/smart-bee-9338612e9fb54a79a42f9561fc22b697"
+      },
+      {
+        "asset_id": "physassets_12676",
+        "uid": "576daeaa281840cfb3ece4850cc42469",
+        "name": "Old Flashlight",
+        "author": "Blender3D",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/old-flashlight-576daeaa281840cfb3ece4850cc42469"
+      },
+      {
+        "asset_id": "physassets_15157",
+        "uid": "160d712e0098495086b6d798ceaeb24e",
+        "name": "Basket Ball",
+        "author": "oscarherry3d",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basket-ball-160d712e0098495086b6d798ceaeb24e"
+      },
+      {
+        "asset_id": "physassets_732",
+        "uid": "ffcd5b21fb21411d828c4f8a09453c4f",
+        "name": "Leather01",
+        "author": "Publicdomaintextures",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/leather01-ffcd5b21fb21411d828c4f8a09453c4f"
+      },
+      {
+        "asset_id": "physassets_21246",
+        "uid": "f8a64f4c4cdd46488e3beb823d0dce37",
+        "name": "Balon Futbol Paises",
+        "author": "atukeproductions",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/balon-futbol-paises-f8a64f4c4cdd46488e3beb823d0dce37"
+      },
+      {
+        "asset_id": "physassets_12070",
+        "uid": "b5c5b759e12148e78ddbc9b014f07690",
+        "name": "Football Design Blue",
+        "author": "NAEEMSADIQ",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/football-design-blue-b5c5b759e12148e78ddbc9b014f07690"
+      },
+      {
+        "asset_id": "physassets_10282",
+        "uid": "c94d08a3c24349bbbbd7213532cd05ee",
+        "name": "Basketball",
+        "author": "Arman.Abgaryan",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basketball-c94d08a3c24349bbbbd7213532cd05ee"
+      },
+      {
+        "asset_id": "physassets_17381",
+        "uid": "1e7d0d1fce524233aa01b5b5d879a6a1",
+        "name": "Basketball",
+        "author": "Bepo",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basketball-1e7d0d1fce524233aa01b5b5d879a6a1"
+      },
+      {
+        "asset_id": "physassets_5822",
+        "uid": "f408ef68c38444ddb9dd2d3ba45e5227",
+        "name": "Basketball low",
+        "author": "shmelevartem",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basketball-low-f408ef68c38444ddb9dd2d3ba45e5227"
+      },
+      {
+        "asset_id": "physassets_12656",
+        "uid": "3967341c1c7e4c1b8bc9346553157a73",
+        "name": "PELOTA AL PISO",
+        "author": "CanarioLaborde",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/pelota-al-piso-3967341c1c7e4c1b8bc9346553157a73"
+      },
+      {
+        "asset_id": "physassets_11899",
+        "uid": "44e652f9f89e42b2b40fece12aefd303",
+        "name": "bouleBall",
+        "author": "DINmatin",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/bouleball-44e652f9f89e42b2b40fece12aefd303"
+      },
+      {
+        "asset_id": "physassets_9549",
+        "uid": "43d50116a2af46c9b391a8549212681a",
+        "name": "wood07",
+        "author": "Publicdomaintextures",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/wood07-43d50116a2af46c9b391a8549212681a"
+      },
+      {
+        "asset_id": "physassets_1297",
+        "uid": "d93b3a3bd05a4278a1c5e5d2ba9b70d9",
+        "name": "Substance Designer practice - Checker Mosaic",
+        "author": "Nikita Mikhniuk",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/substance-designer-practice-checker-mosaic-d93b3a3bd05a4278a1c5e5d2ba9b70d9"
+      },
+      {
+        "asset_id": "physassets_6107",
+        "uid": "19f76a0df81747369acf46406b36afa6",
+        "name": "Basketball",
+        "author": "Mateus Schwaab",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basketball-19f76a0df81747369acf46406b36afa6"
+      },
+      {
+        "asset_id": "physassets_15974",
+        "uid": "9085d6e964a64880a6af9c73af6d1777",
+        "name": "Football Ball",
+        "author": "MarioBarbosa",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/football-ball-9085d6e964a64880a6af9c73af6d1777"
+      },
+      {
+        "asset_id": "physassets_9429",
+        "uid": "61b41ccf0c514614a9aef40358bd50c6",
+        "name": "Terre 100-Fuseau Horaires v2",
+        "author": "sn.montesquieu",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/terre-100-fuseau-horaires-v2-61b41ccf0c514614a9aef40358bd50c6"
+      },
+      {
+        "asset_id": "physassets_10311",
+        "uid": "0c5a458e7b754fc88afdc93b79a43b96",
+        "name": "ONA Insights Beach Ball",
+        "author": "Ben Kreimer",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/ona-insights-beach-ball-0c5a458e7b754fc88afdc93b79a43b96"
+      },
+      {
+        "asset_id": "physassets_873",
+        "uid": "20d2cd4a0ec3455aa821aa2f76ddb521",
+        "name": "Oculus Gopher Ball",
+        "author": "tg",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/oculus-gopher-ball-20d2cd4a0ec3455aa821aa2f76ddb521"
+      },
+      {
+        "asset_id": "physassets_4357",
+        "uid": "80f10af6cb604d7cbbd141050d093b2b",
+        "name": "Basketball",
+        "author": "FIELDFLY3R",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basketball-80f10af6cb604d7cbbd141050d093b2b"
+      },
+      {
+        "asset_id": "physassets_8393",
+        "uid": "ccfec74015ce407487891074e8d65a50",
+        "name": "Basket Ball Smile Yellow",
+        "author": "ElOsitoAzul",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basket-ball-smile-yellow-ccfec74015ce407487891074e8d65a50"
+      },
+      {
+        "asset_id": "physassets_10575",
+        "uid": "05eb4a68e56249c5b3db4ea937a57b6e",
+        "name": "Tennisball",
+        "author": "Rodrigo.Alarcao",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/tennisball-05eb4a68e56249c5b3db4ea937a57b6e"
+      },
+      {
+        "asset_id": "physassets_2957",
+        "uid": "e3c719662981472f8479031a074bc727",
+        "name": "Basketball",
+        "author": "Scott VanArsdale",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/basketball-e3c719662981472f8479031a074bc727"
+      },
+      {
+        "asset_id": "physassets_5837",
+        "uid": "10965a1ebcd64aa8b5dbafce0c7926a2",
+        "name": "Old Book (Game Ready / 2K PBR)",
+        "author": "Meerschaum Digital",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/old-book-game-ready-2k-pbr-10965a1ebcd64aa8b5dbafce0c7926a2"
+      },
+      {
+        "asset_id": "physassets_15412",
+        "uid": "1ebaeb7bd3c84808b43d7f06c7570edf",
+        "name": "Stylized Can",
+        "author": "robinrebiere",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/stylized-can-1ebaeb7bd3c84808b43d7f06c7570edf"
+      },
+      {
+        "asset_id": "physassets_18415",
+        "uid": "fdc6b2fd40974708a07f1717a433e7c1",
+        "name": "Diet Soda",
+        "author": "Blender3D",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/diet-soda-fdc6b2fd40974708a07f1717a433e7c1"
+      },
+      {
+        "asset_id": "physassets_7375",
+        "uid": "8ff20045aea4402bbd864e75f4099cec",
+        "name": "10_3_PipeLine",
+        "author": "jk_dmitry",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/10-3-pipeline-8ff20045aea4402bbd864e75f4099cec"
+      },
+      {
+        "asset_id": "physassets_8335",
+        "uid": "7079a5fc5bd74143b36d3f1a123a4f03",
+        "name": "Beach Ball 01",
+        "author": "Misam Ali Rizvi",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/beach-ball-01-7079a5fc5bd74143b36d3f1a123a4f03"
+      },
+      {
+        "asset_id": "physassets_8925",
+        "uid": "9a682652f7c848049e77a9d87c8dd999",
+        "name": "Game-ready shabby classic soccer ball",
+        "author": "Parik",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/game-ready-shabby-classic-soccer-ball-9a682652f7c848049e77a9d87c8dd999"
+      }
+    ]
+  },
+  "sketchfab": {
+    "description": "Objects, supports, tables and rooms downloaded from Sketchfab. The runtime archive holds collision meshes derived from the support and room models.",
+    "records": [
+      {
+        "asset_id": "env_bathroom_modern_9ba7e0a0",
+        "family": "environment",
+        "name": "Modern Bathroom",
+        "author": "dylanheyes",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/9ba7e0a094694335bd8f4656611c0676"
+      },
+      {
+        "asset_id": "env_cafe_cozy_fb7c75da",
+        "family": "environment",
+        "name": "Cosy Coffee Interior - Warm & Stylized Scene",
+        "author": "ARTEL_3D",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/fb7c75dae56a43d5aa75d23e17c63d03"
+      },
+      {
+        "asset_id": "env_classroom_bright_f61f4b6a",
+        "family": "environment",
+        "name": "classroom",
+        "author": "local.yany",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/f61f4b6aef7248a4947b56a726b4553f"
+      },
+      {
+        "asset_id": "env_dining_modern_df3f3c9f",
+        "family": "environment",
+        "name": "Modern Dining Room",
+        "author": "dylanheyes",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/df3f3c9f6233447eb8b7ee129f3bace5"
+      },
+      {
+        "asset_id": "env_graffiti_lab_7e764b49",
+        "family": "environment",
+        "name": "Moon Ape Lab St Scene",
+        "author": "GraffitiKids on wax (GKiD)",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/7e764b495119439ba91174d0b8fa3965"
+      },
+      {
+        "asset_id": "env_kitchen_modern_9843a830",
+        "family": "environment",
+        "name": "Modern Kitchen",
+        "author": "dylanheyes",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/9843a830b96142a9a53f45f25304d93c"
+      },
+      {
+        "asset_id": "env_kitchen_small_2cc658a9",
+        "family": "environment",
+        "name": "Small Modern Kitchen",
+        "author": "dylanheyes",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/2cc658a96e304a6d9db1813233ed90d1"
+      },
+      {
+        "asset_id": "env_office_small_393a8fec",
+        "family": "environment",
+        "name": "Small Office",
+        "author": "dylanheyes",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/393a8fec31bf41a99a49a57bbcf02ac8"
+      },
+      {
+        "asset_id": "sketchfab_046b94a7775e496aac26ad8c699496e6",
+        "family": "foreground",
+        "name": "Ceramic Bowl",
+        "author": "mickeymoose1204",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/046b94a7775e496aac26ad8c699496e6"
+      },
+      {
+        "asset_id": "sketchfab_1551616939cc4da7a9d731dfddd4090f",
+        "family": "foreground",
+        "name": "Plastic Cup",
+        "author": "c_irby_paint",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/1551616939cc4da7a9d731dfddd4090f"
+      },
+      {
+        "asset_id": "sketchfab_3be00aa2664f4bc0b5be8b8630c2d540",
+        "family": "foreground",
+        "name": "Gas Cylinder",
+        "author": "Sneege",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/3be00aa2664f4bc0b5be8b8630c2d540"
+      },
+      {
+        "asset_id": "sketchfab_4ae035ea89ea40bbaa82403b9c36afab",
+        "family": "foreground",
+        "name": "A Wooden Crate",
+        "author": "Krystian Zem",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/4ae035ea89ea40bbaa82403b9c36afab"
+      },
+      {
+        "asset_id": "sketchfab_640b0c8287274629a7f4ff3ce74a5999",
+        "family": "foreground",
+        "name": "Tin Can",
+        "author": "JrMadMan",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/640b0c8287274629a7f4ff3ce74a5999"
+      },
+      {
+        "asset_id": "sketchfab_76a3f7bf75d049458dfaa48aa342e0b8",
+        "family": "foreground",
+        "name": "Baluster vase, from a five-piece garniture",
+        "author": "The Smithsonian Institution",
+        "license": "CC0-1.0",
+        "source": "https://sketchfab.com/3d-models/76a3f7bf75d049458dfaa48aa342e0b8"
+      },
+      {
+        "asset_id": "sketchfab_76fa80950b1f48a8ad6a8441fe443241",
+        "family": "foreground",
+        "name": "Cardboard box",
+        "author": "macriciox",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/76fa80950b1f48a8ad6a8441fe443241"
+      },
+      {
+        "asset_id": "sketchfab_81578532781542c590668ab67d1121e9",
+        "family": "foreground",
+        "name": "Tools / 4 Way Lug Wrench",
+        "author": "ROY",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/81578532781542c590668ab67d1121e9"
+      },
+      {
+        "asset_id": "sketchfab_b0902ff83cf946c984f9f7e0197ddb7f",
+        "family": "foreground",
+        "name": "Remote Control",
+        "author": "mehmetkiran",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/b0902ff83cf946c984f9f7e0197ddb7f"
+      },
+      {
+        "asset_id": "sketchfab_beb69bc08a8f487ab8c5207fb155cbf2",
+        "family": "foreground",
+        "name": "Glass Bottle",
+        "author": "Francesco Coldesina",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/beb69bc08a8f487ab8c5207fb155cbf2"
+      },
+      {
+        "asset_id": "sketchfab_bg_0dc1c7d6cbab4d74bef7c4f82abf2caf",
+        "family": "background",
+        "name": "Wooden Table",
+        "author": "FlukierJupiter",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/0dc1c7d6cbab4d74bef7c4f82abf2caf"
+      },
+      {
+        "asset_id": "sketchfab_bg_0f2ae181a2dd4b00a6ec25073692037f",
+        "family": "background",
+        "name": "Pool Table (Animation)",
+        "author": "Yanez Designs",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/0f2ae181a2dd4b00a6ec25073692037f"
+      },
+      {
+        "asset_id": "sketchfab_bg_2039a113435b47d585b2c51e4f3a096d",
+        "family": "background",
+        "name": "Office Desk - 18MB",
+        "author": "Mehdi Shahsavan",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/2039a113435b47d585b2c51e4f3a096d"
+      },
+      {
+        "asset_id": "sketchfab_bg_28c97506d4fd475ab017c102b670ba12",
+        "family": "background",
+        "name": "Wooden tray",
+        "author": "Aullwen",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/28c97506d4fd475ab017c102b670ba12"
+      },
+      {
+        "asset_id": "sketchfab_bg_459ebb7c75a14feb8ad690d00a085b9f",
+        "family": "background",
+        "name": "Office Desk _ 6MB",
+        "author": "Mehdi Shahsavan",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/459ebb7c75a14feb8ad690d00a085b9f"
+      },
+      {
+        "asset_id": "sketchfab_bg_561787127c7f4f31a553171a48be87d9",
+        "family": "background",
+        "name": "wooden tray",
+        "author": "moonomori",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/561787127c7f4f31a553171a48be87d9"
+      },
+      {
+        "asset_id": "sketchfab_bg_5f00c9981f6a4de99f91b0a34bf88fcb",
+        "family": "background",
+        "name": "Wooden_Tray",
+        "author": "KOREA HERITAGE SERVICE [KHS]",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/5f00c9981f6a4de99f91b0a34bf88fcb"
+      },
+      {
+        "asset_id": "sketchfab_bg_693529b6817a4632bc812394a48f06b0",
+        "family": "background",
+        "name": "Old Desk Lamp",
+        "author": "Maxence Rouillet",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/693529b6817a4632bc812394a48f06b0"
+      },
+      {
+        "asset_id": "sketchfab_bg_6d059ad35b194bc589223d7c172666ed",
+        "family": "background",
+        "name": "Ceramic Plate Set",
+        "author": "CertifiedDoc",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/6d059ad35b194bc589223d7c172666ed"
+      },
+      {
+        "asset_id": "sketchfab_bg_7377ec591df04445a1aae370017aaa13",
+        "family": "background",
+        "name": "Desk lamp",
+        "author": "KaramellGlass",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/7377ec591df04445a1aae370017aaa13"
+      },
+      {
+        "asset_id": "sketchfab_bg_8a5b41d6445c4f1fbefb2e4abfeebb0d",
+        "family": "background",
+        "name": "Wooden Table",
+        "author": "Prateek.Sharma",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/8a5b41d6445c4f1fbefb2e4abfeebb0d"
+      },
+      {
+        "asset_id": "sketchfab_bg_93bf119e2bb443b49006c6b12efe06ae",
+        "family": "background",
+        "name": "Workbench",
+        "author": "Happypareek",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/93bf119e2bb443b49006c6b12efe06ae"
+      },
+      {
+        "asset_id": "sketchfab_bg_975887dad9a2474bacb9fec3850c48c5",
+        "family": "background",
+        "name": "Stack of Books 3D scan",
+        "author": "grafi",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/975887dad9a2474bacb9fec3850c48c5"
+      },
+      {
+        "asset_id": "sketchfab_bg_a776babee9144e71ba90b473a4a5cfaa",
+        "family": "background",
+        "name": "Wooden Table_8MB",
+        "author": "Mehdi Shahsavan",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/a776babee9144e71ba90b473a4a5cfaa"
+      },
+      {
+        "asset_id": "sketchfab_bg_b9458e04d30e4b6284d46d35880a9b95",
+        "family": "background",
+        "name": "Desk lamp",
+        "author": "HASSAN",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/b9458e04d30e4b6284d46d35880a9b95"
+      },
+      {
+        "asset_id": "sketchfab_bg_bb73599044cf49e186b75842d63a280e",
+        "family": "background",
+        "name": "Bench Table Kit",
+        "author": "AMDK",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/bb73599044cf49e186b75842d63a280e"
+      },
+      {
+        "asset_id": "sketchfab_bg_c6ca6667fd7d4381bd184874dcf44075",
+        "family": "background",
+        "name": "Stack Of Old Books",
+        "author": "Arjun Perayil",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/c6ca6667fd7d4381bd184874dcf44075"
+      },
+      {
+        "asset_id": "sketchfab_bg_e46deaab889548948a31e4264de61e5a",
+        "family": "background",
+        "name": "Kitchen Counter",
+        "author": "FordVFX",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/e46deaab889548948a31e4264de61e5a"
+      },
+      {
+        "asset_id": "sketchfab_bg_ec2aafa153214d2aa59d5860caeb8942",
+        "family": "background",
+        "name": "Ceramic Plate",
+        "author": "kusa192",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/ec2aafa153214d2aa59d5860caeb8942"
+      },
+      {
+        "asset_id": "sketchfab_cb444316e5cd4b9498c98804e6daaafc",
+        "family": "foreground",
+        "name": "Toy car",
+        "author": "asleshka",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/cb444316e5cd4b9498c98804e6daaafc"
+      },
+      {
+        "asset_id": "sketchfab_d1e446a8f9df4df3923cf230bceef54f",
+        "family": "foreground",
+        "name": "Ceramic Mug",
+        "author": "Marancj01",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/d1e446a8f9df4df3923cf230bceef54f"
+      },
+      {
+        "asset_id": "sketchfab_dae37cc4869a4155b6999efe26df710c",
+        "family": "foreground",
+        "name": "Closed Magazine",
+        "author": "abdillaamy",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/dae37cc4869a4155b6999efe26df710c"
+      },
+      {
+        "asset_id": "sketchfab_ebb7c4102dc94ef7ba14d9c5df43c448",
+        "family": "foreground",
+        "name": "Decorated Dinner Plate",
+        "author": "EmilSan08",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/ebb7c4102dc94ef7ba14d9c5df43c448"
+      },
+      {
+        "asset_id": "sketchfab_f33ed1f09bef4d9bb757c25c1304ec96",
+        "family": "foreground",
+        "name": "Rubber Band Ball",
+        "author": "xavierdh",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/f33ed1f09bef4d9bb757c25c1304ec96"
+      },
+      {
+        "asset_id": "sketchfab_f4d11e48cc52479c802ec2cf0d629f68",
+        "family": "foreground",
+        "name": "Modern Generic Smartphone",
+        "author": "Ottto3d",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/f4d11e48cc52479c802ec2cf0d629f68"
+      },
+      {
+        "asset_id": "support_concrete_desk_ce2eb8c2",
+        "family": "support_surface",
+        "name": "Industrial Concrete and Metal Desk",
+        "author": "berilbasak",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/ce2eb8c2d32248008b778c66944d089e"
+      },
+      {
+        "asset_id": "support_dining_table_ed94c79a",
+        "family": "support_surface",
+        "name": "Large Dining Table",
+        "author": "lagesnpiet",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/ed94c79ad6b349d99c74f37399d0eda7"
+      },
+      {
+        "asset_id": "support_old_table_e53a5ef2",
+        "family": "support_surface",
+        "name": "Old Wooden Table",
+        "author": "Coozy",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/e53a5ef2faf84edcaddf49d4d27f366c"
+      },
+      {
+        "asset_id": "support_pub_table_9e540ae2",
+        "family": "support_surface",
+        "name": "Tall Pub Table",
+        "author": "Stainless Reality Ltd",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/9e540ae2820244e9ba87a68c4d06fe93"
+      },
+      {
+        "asset_id": "support_rattan_coffee_c434f22e",
+        "family": "support_surface",
+        "name": "Rattan Coffee Table",
+        "author": "Pascal Garten",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/c434f22ec51846cc8142e95f7f2495eb"
+      },
+      {
+        "asset_id": "support_school_desk_4044a253",
+        "family": "support_surface",
+        "name": "School Desk",
+        "author": "Stormageddon, dark Queen of all",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/4044a2536a6f4e5c8d8a4682841ea501"
+      },
+      {
+        "asset_id": "support_school_picnic_8e2a51a4",
+        "family": "support_surface",
+        "name": "School Picnic Table",
+        "author": "bralunit",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/8e2a51a403ca48df9e21e7ad958f0ca1"
+      },
+      {
+        "asset_id": "support_weathered_round_6cd4d250",
+        "family": "support_surface",
+        "name": "Weathered Round Table",
+        "author": "Nikoleta.Zhecheva",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/6cd4d2509f2b4e4ea97d8f6a93c94c43"
+      },
+      {
+        "asset_id": "support_wood_table_4618e562",
+        "family": "support_surface",
+        "name": "Wooden Table Game Ready",
+        "author": "Aparicio Silva 3D",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/4618e56258e54e259a617f38be5b094a"
+      },
+      {
+        "asset_id": "support_work_table_239b18eb",
+        "family": "support_surface",
+        "name": "Work Table",
+        "author": "rickmaolly",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/239b18ebdca546b89476ee3ddaece688"
+      },
+      {
+        "asset_id": "support_workbench_01c0b599",
+        "family": "support_surface",
+        "name": "Workbench Low-poly",
+        "author": "MaX3Dd",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/01c0b5991ad448ed917845df202867c2"
+      },
+      {
+        "asset_id": "support_writing_desk_f411b33b",
+        "family": "support_surface",
+        "name": "Writing Desk",
+        "author": "Vanessa Ara\u00fajo",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/f411b33be5a04d589913a140f7b08129"
+      }
+    ]
+  },
+  "poly_haven": {
+    "description": "Textures and HDRIs downloaded from Poly Haven.",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/",
+    "materials": 43,
+    "hdri": 509
+  },
+  "github": {
+    "records": [
+      {
+        "asset_id": "jhpieper_marble_run",
+        "name": "marble-run straight track (stl/straight-110.stl)",
+        "author": "Jan Pieper",
+        "license": "CC-BY-4.0",
+        "source": "https://github.com/jhpieper/marble-run",
+        "commit": "64b8f62091775c56ffcdbe276b6a8cbad95581f7",
+        "derived_files": [
+          "straight-110.obj, the collision mesh of the marble-run track"
+        ]
+      }
+    ]
+  }
+}

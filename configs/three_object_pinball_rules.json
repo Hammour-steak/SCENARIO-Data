@@ -1,0 +1,177 @@
+{
+  "schema_version": "scenario_three_object_pinball_rules",
+  "family": "passive_pinball",
+  "motion_rules": {
+    "path": "configs/three_object_motion_rules.json"
+  },
+  "scene_rules": {
+    "path": "configs/three_object_scene_rules.json"
+  },
+  "visual_sources": {
+    "scene_profiles": {
+      "path": "configs/scene_visual_profiles.json"
+    },
+    "visual_sampling": {
+      "path": "configs/visual_sampling.json"
+    },
+    "hdri_manifest": {
+      "path": "assets/manifests/hdri_admission.json"
+    }
+  },
+  "background_contract": {
+    "profile_ids": [
+      "industrial_bay",
+      "workshop_grid",
+      "lab_storage"
+    ],
+    "minimum_back_wall_distance_m": 2.4
+  },
+  "initial_limits": {
+    "parameter_cases": [
+      {
+        "side": -1,
+        "Q_x_abs_m": 0.135,
+        "gap_m": 0.04,
+        "speed_m_s": 0.4
+      },
+      {
+        "side": -1,
+        "Q_x_abs_m": 0.135,
+        "gap_m": 0.06,
+        "speed_m_s": 0.5
+      },
+      {
+        "side": -1,
+        "Q_x_abs_m": 0.225,
+        "gap_m": 0.04,
+        "speed_m_s": 0.4
+      },
+      {
+        "side": -1,
+        "Q_x_abs_m": 0.225,
+        "gap_m": 0.06,
+        "speed_m_s": 0.5
+      },
+      {
+        "side": -1,
+        "Q_x_abs_m": 0.315,
+        "gap_m": 0.04,
+        "speed_m_s": 0.4
+      },
+      {
+        "side": -1,
+        "Q_x_abs_m": 0.315,
+        "gap_m": 0.06,
+        "speed_m_s": 0.5
+      },
+      {
+        "side": 1,
+        "Q_x_abs_m": 0.135,
+        "gap_m": 0.04,
+        "speed_m_s": 0.4
+      },
+      {
+        "side": 1,
+        "Q_x_abs_m": 0.135,
+        "gap_m": 0.06,
+        "speed_m_s": 0.5
+      },
+      {
+        "side": 1,
+        "Q_x_abs_m": 0.225,
+        "gap_m": 0.04,
+        "speed_m_s": 0.4
+      },
+      {
+        "side": 1,
+        "Q_x_abs_m": 0.225,
+        "gap_m": 0.06,
+        "speed_m_s": 0.5
+      },
+      {
+        "side": 1,
+        "Q_x_abs_m": 0.315,
+        "gap_m": 0.04,
+        "speed_m_s": 0.4
+      },
+      {
+        "side": 1,
+        "Q_x_abs_m": 0.315,
+        "gap_m": 0.06,
+        "speed_m_s": 0.5
+      }
+    ],
+    "R_x_abs_m": 0.6,
+    "initial_down_m": 0.015,
+    "R_initial_down_speed_m_s": 0.05,
+    "normal_surface_gap_m": 0.0005,
+    "edge_margin_m": 0.04,
+    "minimum_initial_surface_gap_m": 0.001
+  },
+  "first_event_min_s": 0.08,
+  "appearance_palette": {
+    "amber": [
+      0.98,
+      0.62,
+      0.08,
+      1.0
+    ],
+    "blue": [
+      0.16,
+      0.58,
+      0.93,
+      1.0
+    ],
+    "green": [
+      0.35,
+      0.72,
+      0.28,
+      1.0
+    ]
+  },
+  "camera_rules": {
+    "model": "perspective_pinhole",
+    "policy": "base_only_fixed_group",
+    "reference": "initial_P_direction_and_support_normal",
+    "view_families": [
+      {
+        "id": "pinfield_front",
+        "azimuth_degrees": 90.0,
+        "elevation_degrees": 12.0
+      },
+      {
+        "id": "pinfield_left",
+        "azimuth_degrees": 65.0,
+        "elevation_degrees": 18.0
+      },
+      {
+        "id": "pinfield_right",
+        "azimuth_degrees": 115.0,
+        "elevation_degrees": 18.0
+      }
+    ],
+    "focal_length_mm": [
+      35.0,
+      50.0
+    ],
+    "minimum_object_extent_px": 24.0,
+    "frame_margin_fraction": 0.04,
+    "audit_policy": "per_object_projection_and_geometric_occlusion",
+    "maximum_occluded_fraction": 0.25,
+    "maximum_candidate_count": 24,
+    "whole_fixture_required": true
+  },
+  "media": {
+    "duration_s": 4.0,
+    "output_fps": 24,
+    "frame_count": 97,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "render_engine": "BLENDER_EEVEE",
+    "motion_blur": false,
+    "masks": false
+  }
+}

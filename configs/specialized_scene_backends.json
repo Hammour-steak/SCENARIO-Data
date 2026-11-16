@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "pipeline": "marble_run_three_object",
+      "dynamic_object_counts": [
+        3
+      ],
+      "source_schema_version": "scenario_marble_run_three_object_scene",
+      "sweep_branch": "marble_run_three_object",
+      "renderer_id": "marble_run_three_object",
+      "renderer_script": "tools/rendering/render_three_object_marble_scene.py"
+    },
+    {
+      "pipeline": "passive_pinball_three_object",
+      "dynamic_object_counts": [
+        3
+      ],
+      "source_schema_version": "scenario_passive_pinball_three_object_scene",
+      "sweep_branch": "passive_pinball_three_object",
+      "renderer_id": "passive_pinball_three_object",
+      "renderer_script": "tools/rendering/render_three_object_pinball_scene.py"
+    },
+    {
+      "pipeline": "billiards_three_object",
+      "dynamic_object_counts": [
+        3
+      ],
+      "source_schema_version": "scenario_billiards_three_object_scene",
+      "sweep_branch": "billiards_three_object",
+      "renderer_id": "billiards_three_object",
+      "renderer_script": "tools/rendering/render_three_object_billiards_scene.py"
+    },
+    {
+      "pipeline": "asset_proxy",
+      "source_schema_version": "scenario_asset_proxy_scene",
+      "sweep_branch": "asset",
+      "renderer_id": "asset",
+      "renderer_script": "tools/rendering/render_asset_proxy_scene.py"
+    },
+    {
+      "pipeline": "billiards",
+      "source_schema_version": "scenario_billiards_scene",
+      "sweep_branch": "billiards",
+      "renderer_id": "billiards",
+      "renderer_script": "tools/rendering/render_billiards_scene.py"
+    },
+    {
+      "pipeline": "passive_pinball",
+      "source_schema_version": "scenario_passive_pinball_scene",
+      "sweep_branch": "passive_pinball",
+      "renderer_id": "passive_pinball",
+      "renderer_script": "tools/rendering/render_passive_pinball_scene.py"
+    },
+    {
+      "pipeline": "marble_run",
+      "source_schema_version": "scenario_marble_run_scene",
+      "sweep_branch": "marble_run",
+      "renderer_id": "marble_run",
+      "renderer_script": "tools/rendering/render_marble_run_scene.py"
+    }
+  ]
+}

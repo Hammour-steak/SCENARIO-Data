@@ -1,0 +1,8 @@
+SCENARIO-Data
+Copyright 2026 SCENARIO-Data contributors
+
+The MIT license of SCENARIO-Data does not cover third-party assets. The
+Objaverse and Sketchfab models, the Poly Haven textures and HDRIs and the
+marble-run track keep their own licenses (CC BY 4.0 or CC0), listed with their
+authors in assets/THIRD_PARTY_ASSETS.json. Meshes derived from these models
+carry the same credits.

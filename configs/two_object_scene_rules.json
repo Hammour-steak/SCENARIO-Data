@@ -1,0 +1,178 @@
+{
+  "schema_version": "scenario_two_object_scene_rules",
+  "host_eligibility": {
+    "required_collider_roles": ["primary_support"],
+    "allowed_collider_roles": [
+      "primary_support",
+      "support_structure",
+      "environment_floor"
+    ],
+    "allowed_visual_types": ["procedural_room"]
+  },
+  "physical_rules": [
+    {
+      "id": "ground_patch_flat",
+      "scene_class": "ground_flat",
+      "support_shape": "rectangular_slab",
+      "maximum_abs_slope_degrees": 0.0,
+      "allowed_structure_families": ["floor_patch"],
+      "allowed_kinematic_regimes": [
+        "supported_supported",
+        "airborne_supported",
+        "airborne_airborne"
+      ],
+      "allowed_interaction_classes": ["interacting", "independent"],
+      "allowed_camera_view_families": [
+        "side_left_mid",
+        "side_right_mid",
+        "front_left_low",
+        "front_right_low",
+        "rear_left_high",
+        "rear_right_high"
+      ],
+      "camera_view_family_overrides": {}
+    },
+    {
+      "id": "ground_long_flat",
+      "scene_class": "ground_flat",
+      "support_shape": "rectangular_slab",
+      "maximum_abs_slope_degrees": 0.0,
+      "allowed_structure_families": ["long_indoor_floor"],
+      "allowed_kinematic_regimes": [
+        "supported_supported",
+        "airborne_supported",
+        "airborne_airborne"
+      ],
+      "allowed_interaction_classes": ["interacting", "independent"],
+      "allowed_camera_view_families": [
+        "side_left_mid",
+        "side_right_mid",
+        "front_left_low",
+        "front_right_low",
+        "rear_left_high",
+        "rear_right_high"
+      ],
+      "camera_view_family_overrides": {}
+    },
+    {
+      "id": "ground_open_hardscape",
+      "scene_class": "ground_flat",
+      "support_shape": "rectangular_slab",
+      "maximum_abs_slope_degrees": 0.0,
+      "allowed_structure_families": ["open_hardscape"],
+      "allowed_kinematic_regimes": [
+        "supported_supported",
+        "airborne_supported",
+        "airborne_airborne"
+      ],
+      "allowed_interaction_classes": ["interacting", "independent"],
+      "allowed_camera_view_families": [
+        "side_left_mid",
+        "side_right_mid",
+        "front_left_low",
+        "front_right_low",
+        "rear_left_high",
+        "rear_right_high"
+      ],
+      "camera_view_family_overrides": {}
+    },
+    {
+      "id": "raised_wide_flat",
+      "scene_class": "raised_flat",
+      "support_shape": "rectangular_slab",
+      "maximum_abs_slope_degrees": 0.0,
+      "allowed_structure_families": ["standard_flat", "wide_flat"],
+      "allowed_kinematic_regimes": [
+        "supported_supported",
+        "airborne_supported",
+        "airborne_airborne"
+      ],
+      "allowed_interaction_classes": ["interacting", "independent"],
+      "allowed_camera_view_families": [
+        "side_left_mid",
+        "side_right_mid",
+        "front_left_low",
+        "front_right_low",
+        "rear_left_high",
+        "rear_right_high"
+      ],
+      "camera_view_family_overrides": {}
+    },
+    {
+      "id": "raised_long_flat",
+      "scene_class": "raised_flat",
+      "support_shape": "rectangular_slab",
+      "maximum_abs_slope_degrees": 0.0,
+      "allowed_structure_families": [
+        "long_lab_bench",
+        "long_kitchen_counter",
+        "long_wood_table"
+      ],
+      "allowed_kinematic_regimes": [
+        "supported_supported",
+        "airborne_supported",
+        "airborne_airborne"
+      ],
+      "allowed_interaction_classes": ["interacting", "independent"],
+      "allowed_camera_view_families": [
+        "side_left_mid",
+        "side_right_mid",
+        "front_left_low",
+        "front_right_low",
+        "rear_left_high",
+        "rear_right_high"
+      ],
+      "camera_view_family_overrides": {}
+    },
+    {
+      "id": "inclined_flat_slab",
+      "scene_class": "ground_feature",
+      "support_shape": "inclined_ramp",
+      "maximum_abs_slope_degrees": 15.0,
+      "allowed_structure_families": [
+        "straight_long_shallow",
+        "straight_standard"
+      ],
+      "allowed_kinematic_regimes": ["supported_supported"],
+      "allowed_interaction_classes": ["interacting"],
+      "allowed_camera_view_families": [
+        "side_left_mid",
+        "side_right_mid",
+        "front_left_low",
+        "rear_right_high"
+      ],
+      "object_camera_plane_readability_by_view_family": {
+        "side_left_mid": {
+          "geometry_size_axes": [1, 2],
+          "minimum_extent_m": 0.195
+        },
+        "side_right_mid": {
+          "geometry_size_axes": [1, 2],
+          "minimum_extent_m": 0.195
+        },
+        "front_left_low": {
+          "geometry_size_axes": [0, 2],
+          "minimum_extent_m": 0.17
+        },
+        "rear_right_high": {
+          "geometry_size_axes": [0, 2],
+          "minimum_extent_m": 0.17
+        }
+      },
+      "pair_camera_geometry_view_families": [
+        "side_left_mid",
+        "side_right_mid",
+        "front_left_low",
+        "rear_right_high"
+      ],
+      "camera_view_family_overrides": {
+        "surface_hit_rest_2obj": ["side_left_mid", "side_right_mid"],
+        "surface_glancing_hit_rest_2obj": [],
+        "surface_head_on_2obj": ["side_left_mid", "side_right_mid"],
+        "surface_glancing_opposed_2obj": [],
+        "surface_crossing_2obj": ["front_left_low", "rear_right_high"],
+        "surface_catch_up_2obj": ["side_left_mid", "side_right_mid"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4464 @@
+{
+  "records": [
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_bathroom_modern_9ba7e0a0",
+      "asset_role": "static_environment",
+      "name": "Modern Bathroom",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_bathroom_modern_9ba7e0a0/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "home_office",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environment_additions/env_bathroom_modern_9ba7e0a0/model.glb",
+        "source_bbox_size": [
+          4.350654,
+          7.659174,
+          3.002345
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_cafe_cozy_fb7c75da",
+      "asset_role": "static_environment",
+      "name": "Cosy Coffee Interior - Warm & Stylized Scene",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_cafe_cozy_fb7c75da/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "cafe_cozy",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          90
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environments/env_cafe_cozy_fb7c75da/model.glb",
+        "source_bbox_size": [
+          4.853716,
+          4.816325,
+          3.609032
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_classroom_bright_f61f4b6a",
+      "asset_role": "static_environment",
+      "name": "classroom",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_classroom_bright_f61f4b6a/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "classroom",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environment_replacements/env_classroom_bright_f61f4b6a/model.glb",
+        "source_bbox_size": [
+          7.207788,
+          10.707614,
+          3.169499
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_dining_modern_df3f3c9f",
+      "asset_role": "static_environment",
+      "name": "Modern Dining Room",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_dining_modern_df3f3c9f/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "dining_room_modern",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environments/env_dining_modern_df3f3c9f/model.glb",
+        "source_bbox_size": [
+          6.981715,
+          8.052674,
+          4.684021
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_graffiti_lab_7e764b49",
+      "asset_role": "static_environment",
+      "name": "Moon Ape Lab St Scene",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_graffiti_lab_7e764b49/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "urban_graffiti_courtyard",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environments/env_graffiti_lab_7e764b49/model.glb",
+        "source_bbox_size": [
+          11.719662,
+          6.422316,
+          4.399041
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_kitchen_modern_9843a830",
+      "asset_role": "static_environment",
+      "name": "Modern Kitchen",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_kitchen_modern_9843a830/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "kitchen_modern_bright",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          90
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environments/env_kitchen_modern_9843a830/model.glb",
+        "source_bbox_size": [
+          22.588011,
+          12.893328,
+          7.674247
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_kitchen_small_2cc658a9",
+      "asset_role": "static_environment",
+      "name": "Small Modern Kitchen",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_kitchen_small_2cc658a9/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "kitchen",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environment_additions/env_kitchen_small_2cc658a9/model.glb",
+        "source_bbox_size": [
+          5.579949,
+          9.627437,
+          3.501226
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "env_office_small_393a8fec",
+      "asset_role": "static_environment",
+      "name": "Small Office",
+      "proxy": {
+        "kind": "static_environment_mesh",
+        "colliders": [
+          {
+            "id": "environment_mesh",
+            "shape": "static_concave_mesh",
+            "mesh_path": "assets/proxies/environment/env_office_small_393a8fec/collision.obj",
+            "world_pose": "frozen_per_scene_metadata"
+          }
+        ]
+      },
+      "semantic_category": "office_small_warm",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/visual_environments/env_office_small_393a8fec/model.glb",
+        "source_bbox_size": [
+          2.505156,
+          4.969319,
+          2.50285
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_046b94a7775e496aac26ad8c699496e6",
+      "asset_role": "dynamic_object",
+      "name": "Ceramic Bowl",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "foot",
+            "position_m": [
+              0,
+              0,
+              -0.027
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.095,
+              0.095,
+              0.028
+            ]
+          },
+          {
+            "id": "body",
+            "position_m": [
+              0,
+              0,
+              -0.008
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.13,
+              0.13,
+              0.05
+            ]
+          },
+          {
+            "id": "rim",
+            "position_m": [
+              0,
+              0,
+              0.024
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.158,
+              0.158,
+              0.032
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.2,
+          0.8
+        ],
+        "material": {
+          "density_hint": "medium_high",
+          "friction": 0.44,
+          "material_hint": "ceramic",
+          "restitution": 0.1
+        }
+      },
+      "semantic_category": "tabletop_container_bowl",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.16,
+          0.16,
+          0.081544
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_046b94a7775e496aac26ad8c699496e6/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          2.425348,
+          2.425349,
+          1.236079
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_1551616939cc4da7a9d731dfddd4090f",
+      "asset_role": "dynamic_object",
+      "name": "Plastic Cup",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "lower_body",
+            "position_m": [
+              0,
+              0,
+              -0.03
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.082,
+              0.082,
+              0.06
+            ]
+          },
+          {
+            "id": "upper_body",
+            "position_m": [
+              0,
+              0,
+              0.0225
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.106,
+              0.106,
+              0.075
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.02,
+          0.25
+        ],
+        "material": {
+          "density_hint": "low",
+          "friction": 0.32,
+          "material_hint": "plastic",
+          "restitution": 0.15
+        }
+      },
+      "semantic_category": "tabletop_container_cup",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.108195,
+          0.10854,
+          0.12
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_1551616939cc4da7a9d731dfddd4090f/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          1.803254,
+          1.808993,
+          2.000001
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_3be00aa2664f4bc0b5be8b8630c2d540",
+      "asset_role": "dynamic_object",
+      "name": "Gas Cylinder",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "tank_body",
+            "position_m": [
+              0,
+              0,
+              -0.035
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.17,
+              0.17,
+              0.17
+            ]
+          },
+          {
+            "id": "tank_shoulder",
+            "position_m": [
+              0,
+              0,
+              0.035
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.18,
+              0.18,
+              0.06
+            ]
+          },
+          {
+            "id": "top_guard",
+            "position_m": [
+              0,
+              0,
+              0.075
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.12,
+              0.12,
+              0.1
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          1.5,
+          8.0
+        ],
+        "material": {
+          "density_hint": "high",
+          "friction": 0.42,
+          "material_hint": "metal",
+          "restitution": 0.08
+        }
+      },
+      "semantic_category": "primitive_cylinder",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.182578,
+          0.182578,
+          0.25
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_3be00aa2664f4bc0b5be8b8630c2d540/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          2.044522,
+          2.044523,
+          2.799516
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_4ae035ea89ea40bbaa82403b9c36afab",
+      "asset_role": "dynamic_object",
+      "name": "A Wooden Crate",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.42,
+              0.294843,
+              0.14441
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.15,
+          1.8
+        ],
+        "material": {
+          "density_hint": "medium",
+          "friction": 0.55,
+          "material_hint": "wood",
+          "restitution": 0.18
+        }
+      },
+      "semantic_category": "box_crate",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "canonical_extent_m": [
+          0.42,
+          0.294843,
+          0.14441
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_4ae035ea89ea40bbaa82403b9c36afab/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          37.460304,
+          53.361738,
+          18.347581
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_640b0c8287274629a7f4ff3ce74a5999",
+      "asset_role": "dynamic_object",
+      "name": "Tin Can",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.09326,
+              0.09326,
+              0.12
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.05,
+          0.65
+        ],
+        "material": {
+          "density_hint": "high",
+          "friction": 0.35,
+          "material_hint": "metal",
+          "restitution": 0.35
+        }
+      },
+      "semantic_category": "tabletop_container_can",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.09326,
+          0.09326,
+          0.12
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_640b0c8287274629a7f4ff3ce74a5999/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          0.126506,
+          0.126506,
+          0.162778
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_76a3f7bf75d049458dfaa48aa342e0b8",
+      "asset_role": "dynamic_object",
+      "name": "Baluster vase, from a five-piece garniture",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "vase_body",
+            "position_m": [
+              0,
+              0,
+              -0.05
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.12,
+              0.12,
+              0.19
+            ]
+          },
+          {
+            "id": "vase_shoulder",
+            "position_m": [
+              0,
+              0,
+              0.025
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.126,
+              0.126,
+              0.065
+            ]
+          },
+          {
+            "id": "vase_neck",
+            "position_m": [
+              0,
+              0,
+              0.085
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.06,
+              0.06,
+              0.085
+            ]
+          },
+          {
+            "id": "vase_lip",
+            "position_m": [
+              0,
+              0,
+              0.135
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.072,
+              0.072,
+              0.03
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.3,
+          2.0
+        ],
+        "material": {
+          "density_hint": "medium_high",
+          "friction": 0.44,
+          "material_hint": "ceramic",
+          "restitution": 0.08
+        }
+      },
+      "semantic_category": "tabletop_decor_vase",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.126463,
+          0.127206,
+          0.3
+        ],
+        "license": "CC0 Public Domain",
+        "path": "assets/library/sketchfab/foreground/sketchfab_76a3f7bf75d049458dfaa48aa342e0b8/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          0.170849,
+          0.171853,
+          0.405293
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_76fa80950b1f48a8ad6a8441fe443241",
+      "asset_role": "dynamic_object",
+      "name": "Cardboard box",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.42,
+              0.347399,
+              0.213304
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.15,
+          1.8
+        ],
+        "material": {
+          "density_hint": "low",
+          "friction": 0.62,
+          "material_hint": "cardboard",
+          "restitution": 0.1
+        }
+      },
+      "semantic_category": "box_cardboard",
+      "visual": {
+        "alignment_euler_degrees": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.42,
+          0.347399,
+          0.213304
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_76fa80950b1f48a8ad6a8441fe443241/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          0.773568,
+          0.39287,
+          0.639849
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_81578532781542c590668ab67d1121e9",
+      "asset_role": "dynamic_object",
+      "name": "Tools / 4 Way Lug Wrench",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "wrench_x",
+            "position_m": [
+              0,
+              0,
+              0
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.42,
+              0.05,
+              0.049
+            ]
+          },
+          {
+            "id": "wrench_y",
+            "position_m": [
+              0,
+              0,
+              0
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.05,
+              0.42,
+              0.049
+            ]
+          },
+          {
+            "id": "socket_x_pos",
+            "position_m": [
+              0.185,
+              0,
+              0
+            ],
+            "rotation_euler_degrees": [
+              0,
+              90,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.074,
+              0.074,
+              0.07
+            ]
+          },
+          {
+            "id": "socket_x_neg",
+            "position_m": [
+              -0.185,
+              0,
+              0
+            ],
+            "rotation_euler_degrees": [
+              0,
+              90,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.074,
+              0.074,
+              0.07
+            ]
+          },
+          {
+            "id": "socket_y_pos",
+            "position_m": [
+              0,
+              0.185,
+              0
+            ],
+            "rotation_euler_degrees": [
+              90,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.074,
+              0.074,
+              0.07
+            ]
+          },
+          {
+            "id": "socket_y_neg",
+            "position_m": [
+              0,
+              -0.185,
+              0
+            ],
+            "rotation_euler_degrees": [
+              90,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.074,
+              0.074,
+              0.07
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.8,
+          2.5
+        ],
+        "material": {
+          "density_hint": "high",
+          "friction": 0.35,
+          "material_hint": "metal",
+          "restitution": 0.08
+        }
+      },
+      "semantic_category": "hand_tool_wrench",
+      "visual": {
+        "alignment_euler_degrees": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.42,
+          0.42,
+          0.048995
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_81578532781542c590668ab67d1121e9/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          0.441332,
+          0.051484,
+          0.441332
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_b0902ff83cf946c984f9f7e0197ddb7f",
+      "asset_role": "dynamic_object",
+      "name": "Remote Control",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.2,
+              0.053081,
+              0.025348
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.03,
+          0.35
+        ],
+        "material": {
+          "density_hint": "low_medium",
+          "friction": 0.38,
+          "material_hint": "plastic",
+          "restitution": 0.3
+        }
+      },
+      "semantic_category": "electronics_remote",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "canonical_extent_m": [
+          0.2,
+          0.053081,
+          0.025348
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_b0902ff83cf946c984f9f7e0197ddb7f/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          1.285561,
+          4.84378,
+          0.613903
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_beb69bc08a8f487ab8c5207fb155cbf2",
+      "asset_role": "dynamic_object",
+      "name": "Glass Bottle",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "bottle_body",
+            "position_m": [
+              0,
+              0,
+              -0.05
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.073,
+              0.073,
+              0.2
+            ]
+          },
+          {
+            "id": "bottle_shoulder",
+            "position_m": [
+              0,
+              0,
+              0.045
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.07,
+              0.07,
+              0.05
+            ]
+          },
+          {
+            "id": "bottle_neck",
+            "position_m": [
+              0,
+              0,
+              0.105
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.03,
+              0.03,
+              0.09
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.25,
+          1.2
+        ],
+        "material": {
+          "density_hint": "medium",
+          "friction": 0.3,
+          "material_hint": "glass",
+          "restitution": 0.12
+        }
+      },
+      "semantic_category": "tabletop_container_bottle",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.075347,
+          0.075496,
+          0.3
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_beb69bc08a8f487ab8c5207fb155cbf2/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          2.588181,
+          2.5933,
+          10.305
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_0dc1c7d6cbab4d74bef7c4f82abf2caf",
+      "asset_role": "interactive_support",
+      "name": "Wooden Table",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0,
+              0,
+              0.745
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.0,
+              1.0,
+              0.07
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              1.84,
+              0.84
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_table_wood",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_0dc1c7d6cbab4d74bef7c4f82abf2caf/model.glb",
+        "source_bbox_size": [
+          2.00381708,
+          1.00000119,
+          0.81932068
+        ],
+        "source_support_bounds_xy": [
+          -1.184056,
+          0.798038,
+          -0.496058,
+          0.496058
+        ],
+        "source_support_plane_z_from_bottom": 0.81373415,
+        "target_support_size_xy_m": [
+          2.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_0f2ae181a2dd4b00a6ec25073692037f",
+      "asset_role": "interactive_support",
+      "name": "Pool Table (Animation)",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "bed",
+            "position_m": [
+              0,
+              0,
+              0.75
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.2,
+              1.14,
+              0.06
+            ]
+          },
+          {
+            "id": "rail_front",
+            "position_m": [
+              0,
+              -0.5975,
+              0.825
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.34,
+              0.055,
+              0.09
+            ]
+          },
+          {
+            "id": "rail_back",
+            "position_m": [
+              0,
+              0.5975,
+              0.825
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.34,
+              0.055,
+              0.09
+            ]
+          },
+          {
+            "id": "rail_left",
+            "position_m": [
+              -1.1725,
+              0,
+              0.825
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.055,
+              1.14,
+              0.09
+            ]
+          },
+          {
+            "id": "rail_right",
+            "position_m": [
+              1.1725,
+              0,
+              0.825
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.055,
+              1.14,
+              0.09
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "semantic_limitations": [
+          "pocket_sink_not_supported"
+        ],
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "id": "playing_bed",
+            "size_xy_m": [
+              2.04,
+              0.98
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_game_table",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "include_object_names": [
+          "Pool Table_02 - Default_0",
+          "Pool Table_03 - Default_0",
+          "Pool Table_07 - Default_0",
+          "Pool Table_08 - Default_0"
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_0f2ae181a2dd4b00a6ec25073692037f/model.glb",
+        "source_bbox_size": [
+          2043.39428711,
+          929.28363037,
+          962.25830078
+        ],
+        "source_support_bounds_xy": [
+          -598.949585,
+          601.745728,
+          -310.929657,
+          310.825714
+        ],
+        "source_support_plane_z_from_bottom": 463.95544414,
+        "target_support_size_xy_m": [
+          2.2,
+          1.14
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_2039a113435b47d585b2c51e4f3a096d",
+      "asset_role": "interactive_support",
+      "name": "Office Desk - 18MB",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "desktop",
+            "position_m": [
+              0,
+              0,
+              0.7475
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.2,
+              1.0,
+              0.065
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "id": "desktop",
+            "size_xy_m": [
+              2.02,
+              0.82
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_office_desk",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_2039a113435b47d585b2c51e4f3a096d/model.glb",
+        "source_bbox_size": [
+          2.2734406,
+          1.06680679,
+          0.80707902
+        ],
+        "source_support_bounds_xy": [
+          -1.104699,
+          1.104699,
+          -0.493958,
+          0.49259
+        ],
+        "source_support_plane_z_from_bottom": 0.80707902,
+        "target_support_size_xy_m": [
+          2.2,
+          1.0
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_28c97506d4fd475ab017c102b670ba12",
+      "asset_role": "static_prop",
+      "name": "Wooden tray",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "bottom",
+            "position_m": [
+              0,
+              0,
+              0.006
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.42,
+              0.27,
+              0.012
+            ]
+          },
+          {
+            "id": "rail_front",
+            "position_m": [
+              0,
+              -0.141,
+              0.024
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.45,
+              0.018,
+              0.034
+            ]
+          },
+          {
+            "id": "rail_back",
+            "position_m": [
+              0,
+              0.141,
+              0.024
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.45,
+              0.018,
+              0.034
+            ]
+          },
+          {
+            "id": "rail_left",
+            "position_m": [
+              -0.216,
+              0,
+              0.024
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.018,
+              0.264,
+              0.034
+            ]
+          },
+          {
+            "id": "rail_right",
+            "position_m": [
+              0.216,
+              0,
+              0.024
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.018,
+              0.264,
+              0.034
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_tray",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.45,
+          0.3,
+          0.0455
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_28c97506d4fd475ab017c102b670ba12/model.glb",
+        "source_bbox_size": [
+          45.0,
+          30.000004,
+          4.550526
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_459ebb7c75a14feb8ad690d00a085b9f",
+      "asset_role": "interactive_support",
+      "name": "Office Desk _ 6MB",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "desktop",
+            "position_m": [
+              0,
+              0,
+              0.7475
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.2,
+              0.9,
+              0.065
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "id": "desktop",
+            "size_xy_m": [
+              2.02,
+              0.74
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_office_desk",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_459ebb7c75a14feb8ad690d00a085b9f/model.glb",
+        "source_bbox_size": [
+          5.49000359,
+          2.24591112,
+          1.89005899
+        ],
+        "source_support_bounds_xy": [
+          -2.814232,
+          2.672852,
+          -2.883082,
+          -0.640091
+        ],
+        "source_support_plane_z_from_bottom": 1.89005858,
+        "target_support_size_xy_m": [
+          2.2,
+          0.9
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_561787127c7f4f31a553171a48be87d9",
+      "asset_role": "static_prop",
+      "name": "wooden tray",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "bottom",
+            "position_m": [
+              0,
+              0,
+              0.007
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.35,
+              0.35,
+              0.014
+            ]
+          },
+          {
+            "id": "rail_0",
+            "position_m": [
+              0.175,
+              0,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              45
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          },
+          {
+            "id": "rail_1",
+            "position_m": [
+              0.1237,
+              0.1237,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              90
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          },
+          {
+            "id": "rail_2",
+            "position_m": [
+              0,
+              0.175,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              135
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          },
+          {
+            "id": "rail_3",
+            "position_m": [
+              -0.1237,
+              0.1237,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              180
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          },
+          {
+            "id": "rail_4",
+            "position_m": [
+              -0.175,
+              0,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              225
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          },
+          {
+            "id": "rail_5",
+            "position_m": [
+              -0.1237,
+              -0.1237,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              270
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          },
+          {
+            "id": "rail_6",
+            "position_m": [
+              0,
+              -0.175,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              315
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          },
+          {
+            "id": "rail_7",
+            "position_m": [
+              0.1237,
+              -0.1237,
+              0.0275
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.145,
+              0.02,
+              0.041
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_tray",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.4,
+          0.4,
+          0.0553
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_561787127c7f4f31a553171a48be87d9/model.glb",
+        "source_bbox_size": [
+          2.0,
+          2.0,
+          0.276296
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_5f00c9981f6a4de99f91b0a34bf88fcb",
+      "asset_role": "static_prop",
+      "name": "Wooden_Tray",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "bottom",
+            "position_m": [
+              0,
+              0,
+              0.008
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.33,
+              0.33,
+              0.016
+            ]
+          },
+          {
+            "id": "rail_0",
+            "position_m": [
+              0.165,
+              0,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              45
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          },
+          {
+            "id": "rail_1",
+            "position_m": [
+              0.1167,
+              0.1167,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              90
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          },
+          {
+            "id": "rail_2",
+            "position_m": [
+              0,
+              0.165,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              135
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          },
+          {
+            "id": "rail_3",
+            "position_m": [
+              -0.1167,
+              0.1167,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              180
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          },
+          {
+            "id": "rail_4",
+            "position_m": [
+              -0.165,
+              0,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              225
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          },
+          {
+            "id": "rail_5",
+            "position_m": [
+              -0.1167,
+              -0.1167,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              270
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          },
+          {
+            "id": "rail_6",
+            "position_m": [
+              0,
+              -0.165,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              315
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          },
+          {
+            "id": "rail_7",
+            "position_m": [
+              0.1167,
+              -0.1167,
+              0.0445
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.137,
+              0.022,
+              0.057
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_tray",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.38,
+          0.38,
+          0.0731
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_5f00c9981f6a4de99f91b0a34bf88fcb/model.glb",
+        "source_bbox_size": [
+          0.675288,
+          0.675288,
+          0.129854
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_693529b6817a4632bc812394a48f06b0",
+      "asset_role": "static_prop",
+      "name": "Old Desk Lamp",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "base",
+            "position_m": [
+              0,
+              0,
+              0.035
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.36,
+              0.36,
+              0.07
+            ]
+          },
+          {
+            "id": "stem",
+            "position_m": [
+              0,
+              0,
+              0.22
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.035,
+              0.035,
+              0.32
+            ]
+          },
+          {
+            "id": "shade",
+            "position_m": [
+              0,
+              0,
+              0.475
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.4,
+              0.4,
+              0.09
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_lamp",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.4089,
+          0.313,
+          0.52
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_693529b6817a4632bc812394a48f06b0/model.glb",
+        "source_bbox_size": [
+          1.572646,
+          1.203972,
+          2.0
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_6d059ad35b194bc589223d7c172666ed",
+      "asset_role": "static_prop",
+      "name": "Ceramic Plate Set",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "plate_0",
+            "position_m": [
+              -0.165,
+              0,
+              0.006
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.105,
+              0.105,
+              0.012
+            ]
+          },
+          {
+            "id": "plate_1",
+            "position_m": [
+              -0.055,
+              0,
+              0.006
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.105,
+              0.105,
+              0.012
+            ]
+          },
+          {
+            "id": "plate_2",
+            "position_m": [
+              0.055,
+              0,
+              0.006
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.105,
+              0.105,
+              0.012
+            ]
+          },
+          {
+            "id": "plate_3",
+            "position_m": [
+              0.165,
+              0,
+              0.006
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.105,
+              0.105,
+              0.012
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_tableware",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.45,
+          0.1388,
+          0.0085
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_6d059ad35b194bc589223d7c172666ed/model.glb",
+        "source_bbox_size": [
+          0.884191,
+          0.272782,
+          0.016726
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_7377ec591df04445a1aae370017aaa13",
+      "asset_role": "static_prop",
+      "name": "Desk lamp",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "base",
+            "position_m": [
+              0,
+              0,
+              0.015
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.15,
+              0.15,
+              0.03
+            ]
+          },
+          {
+            "id": "arm",
+            "position_m": [
+              -0.03,
+              0,
+              0.205
+            ],
+            "rotation_euler_degrees": [
+              0,
+              -18,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.035,
+              0.035,
+              0.34
+            ]
+          },
+          {
+            "id": "shade",
+            "position_m": [
+              0.11,
+              0,
+              0.45
+            ],
+            "rotation_euler_degrees": [
+              0,
+              70,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.16,
+              0.16,
+              0.12
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_lamp",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.436,
+          0.187,
+          0.52
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_7377ec591df04445a1aae370017aaa13/model.glb",
+        "source_bbox_size": [
+          2.175723,
+          0.932872,
+          2.594491
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_8a5b41d6445c4f1fbefb2e4abfeebb0d",
+      "asset_role": "interactive_support",
+      "name": "Wooden Table",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0,
+              0,
+              0.745
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.2,
+              0.95,
+              0.07
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              2.02,
+              0.79
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_table_wood",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          90
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_8a5b41d6445c4f1fbefb2e4abfeebb0d/model.glb",
+        "source_bbox_size": [
+          198.87774658,
+          469.86602783,
+          226.0559082
+        ],
+        "source_support_bounds_xy": [
+          -100.897621,
+          95.434639,
+          -232.979584,
+          235.147018
+        ],
+        "source_support_plane_z_from_bottom": 226.05588188,
+        "target_support_size_xy_m": [
+          2.2,
+          0.95
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_93bf119e2bb443b49006c6b12efe06ae",
+      "asset_role": "interactive_support",
+      "name": "Workbench",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "worktop_left",
+            "position_m": [
+              -0.165,
+              0,
+              0.865
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.37,
+              1.3,
+              0.07
+            ]
+          },
+          {
+            "id": "worktop_right_low",
+            "position_m": [
+              0.185,
+              -0.465,
+              0.865
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.33,
+              0.37,
+              0.07
+            ]
+          },
+          {
+            "id": "worktop_right_high",
+            "position_m": [
+              0.185,
+              0.465,
+              0.865
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.33,
+              0.37,
+              0.07
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "semantic_limitations": [
+          "concave_worktop_requires_specialized_motion_profiles",
+          "tools_and_chair_excluded"
+        ],
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              -0.165,
+              0
+            ],
+            "id": "worktop_safe_strip",
+            "size_xy_m": [
+              0.28,
+              1.18
+            ],
+            "z_m": 0.9
+          }
+        ]
+      },
+      "semantic_category": "support_workbench",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "include_object_names": [
+          "Table_Table1_0"
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_93bf119e2bb443b49006c6b12efe06ae/model.glb",
+        "source_bbox_size": [
+          1.38790739,
+          1.37772512,
+          1.10976088
+        ],
+        "source_support_bounds_xy_aligned_relative": [
+          -0.3969693,
+          0.3308112,
+          -0.6576286,
+          0.6877878
+        ],
+        "source_support_plane_z_from_bottom": 0.9875355,
+        "target_support_size_xy_m": [
+          0.7,
+          1.3
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_975887dad9a2474bacb9fec3850c48c5",
+      "asset_role": "static_prop",
+      "name": "Stack of Books 3D scan",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "book_stack",
+            "position_m": [
+              0,
+              0,
+              0.041
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.31,
+              0.23,
+              0.082
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_books",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.32,
+          0.2401,
+          0.0851
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_975887dad9a2474bacb9fec3850c48c5/model.glb",
+        "source_bbox_size": [
+          0.374683,
+          0.281082,
+          0.099667
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_a776babee9144e71ba90b473a4a5cfaa",
+      "asset_role": "interactive_support",
+      "name": "Wooden Table_8MB",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0,
+              0,
+              0.7475
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              1.8,
+              0.9,
+              0.065
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              1.48,
+              0.66
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_table_wood",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_a776babee9144e71ba90b473a4a5cfaa/model.glb",
+        "source_bbox_size": [
+          0.94481301,
+          0.47218907,
+          0.82832533
+        ],
+        "source_support_bounds_xy": [
+          -0.471568,
+          0.471568,
+          -0.47135,
+          -0.000813
+        ],
+        "source_support_plane_z_from_bottom": 0.82832084,
+        "target_support_size_xy_m": [
+          1.8,
+          0.9
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_b9458e04d30e4b6284d46d35880a9b95",
+      "asset_role": "static_prop",
+      "name": "Desk lamp",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "base",
+            "position_m": [
+              0,
+              0,
+              0.0225
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.2,
+              0.2,
+              0.045
+            ]
+          },
+          {
+            "id": "stem",
+            "position_m": [
+              0,
+              0,
+              0.19
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.025,
+              0.025,
+              0.29
+            ]
+          },
+          {
+            "id": "shade",
+            "position_m": [
+              -0.06,
+              0,
+              0.45
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.34,
+              0.17,
+              0.1
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_lamp",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.3617,
+          0.4812,
+          0.52
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_b9458e04d30e4b6284d46d35880a9b95/model.glb",
+        "source_bbox_size": [
+          1.562501,
+          2.078568,
+          2.246176
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_bb73599044cf49e186b75842d63a280e",
+      "asset_role": "interactive_support",
+      "name": "Bench Table Kit",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "benchtop",
+            "position_m": [
+              0,
+              0,
+              0.785
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.2,
+              0.995,
+              0.07
+            ]
+          }
+        ],
+        "interaction_policy": {
+          "clear_exit_directions_xy": [
+            [
+              0.0,
+              -1.0
+            ]
+          ],
+          "edge_exit_lateral_center_fraction": 0.0
+        },
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "id": "benchtop",
+            "size_xy_m": [
+              2.02,
+              0.82
+            ],
+            "z_m": 0.82
+          }
+        ]
+      },
+      "semantic_category": "support_lab_bench",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          90
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_bb73599044cf49e186b75842d63a280e/model.glb",
+        "source_bbox_size": [
+          0.90411019,
+          2.00000024,
+          0.95965576
+        ],
+        "source_support_bounds_xy": [
+          -0.452055,
+          0.452055,
+          -1.0,
+          1.0
+        ],
+        "source_support_plane_z_from_bottom": 0.9546881,
+        "target_support_size_xy_m": [
+          2.2,
+          0.995
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_c6ca6667fd7d4381bd184874dcf44075",
+      "asset_role": "static_prop",
+      "name": "Stack Of Old Books",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "book_stack",
+            "position_m": [
+              0,
+              0,
+              0.05
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.33,
+              0.2,
+              0.1
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_books",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.34,
+          0.21,
+          0.104
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_c6ca6667fd7d4381bd184874dcf44075/model.glb",
+        "source_bbox_size": [
+          2.0,
+          1.235372,
+          0.611826
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": false
+      },
+      "asset_id": "sketchfab_bg_e46deaab889548948a31e4264de61e5a",
+      "asset_role": "render_only_context",
+      "name": "Kitchen Counter",
+      "proxy": {
+        "colliders": [],
+        "kind": "none"
+      },
+      "semantic_category": "support_kitchen_counter",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          90
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_e46deaab889548948a31e4264de61e5a/model.glb",
+        "source_bbox_size": [
+          2.3752718,
+          6.82000113,
+          4.19815207
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_bg_ec2aafa153214d2aa59d5860caeb8942",
+      "asset_role": "static_prop",
+      "name": "Ceramic Plate",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "plate",
+            "position_m": [
+              0,
+              0,
+              0.015
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.21,
+              0.21,
+              0.03
+            ]
+          }
+        ],
+        "kind": "static_compound"
+      },
+      "semantic_category": "prop_tableware",
+      "visual": {
+        "alignment_euler_degrees": [
+          0,
+          0,
+          0
+        ],
+        "canonical_extent_m": [
+          0.22,
+          0.22,
+          0.036
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/background/sketchfab_bg_ec2aafa153214d2aa59d5860caeb8942/model.glb",
+        "source_bbox_size": [
+          0.125804,
+          0.019769,
+          0.003251
+        ],
+        "variant_object_names": [
+          "Plate_aiStandardSurface1_0",
+          "Plate1_aiStandardSurface1_0",
+          "Plate2_aiStandardSurface1_0",
+          "Plate3_aiStandardSurface1_0",
+          "Plate4_aiStandardSurface1_0"
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_cb444316e5cd4b9498c98804e6daaafc",
+      "asset_role": "dynamic_object",
+      "name": "Toy car",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "lower_body",
+            "position_m": [
+              0,
+              0,
+              -0.005
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.27,
+              0.078,
+              0.055
+            ]
+          },
+          {
+            "id": "upper_body",
+            "position_m": [
+              0.015,
+              0,
+              0.04
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.15,
+              0.076,
+              0.06
+            ]
+          },
+          {
+            "id": "wheel_front_left",
+            "position_m": [
+              0.095,
+              0.041,
+              -0.033
+            ],
+            "rotation_euler_degrees": [
+              90,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.054,
+              0.054,
+              0.022
+            ]
+          },
+          {
+            "id": "wheel_front_right",
+            "position_m": [
+              0.095,
+              -0.041,
+              -0.033
+            ],
+            "rotation_euler_degrees": [
+              90,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.054,
+              0.054,
+              0.022
+            ]
+          },
+          {
+            "id": "wheel_rear_left",
+            "position_m": [
+              -0.095,
+              0.041,
+              -0.033
+            ],
+            "rotation_euler_degrees": [
+              90,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.054,
+              0.054,
+              0.022
+            ]
+          },
+          {
+            "id": "wheel_rear_right",
+            "position_m": [
+              -0.095,
+              -0.041,
+              -0.033
+            ],
+            "rotation_euler_degrees": [
+              90,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.054,
+              0.054,
+              0.022
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.15,
+          1.2
+        ],
+        "material": {
+          "density_hint": "low_medium",
+          "friction": 0.2,
+          "material_hint": "wood",
+          "restitution": 0.12
+        }
+      },
+      "semantic_category": "toy_vehicle",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.3,
+          0.103914,
+          0.119808
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_cb444316e5cd4b9498c98804e6daaafc/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          19.502745,
+          6.75535,
+          7.788637
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_d1e446a8f9df4df3923cf230bceef54f",
+      "asset_role": "dynamic_object",
+      "name": "Ceramic Mug",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "cup_body",
+            "position_m": [
+              0,
+              0.018,
+              0
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.096,
+              0.096,
+              0.084
+            ]
+          },
+          {
+            "id": "handle_upper",
+            "position_m": [
+              0,
+              -0.03,
+              0.026
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.018,
+              0.05,
+              0.016
+            ]
+          },
+          {
+            "id": "handle_lower",
+            "position_m": [
+              0,
+              -0.03,
+              -0.026
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.018,
+              0.05,
+              0.016
+            ]
+          },
+          {
+            "id": "handle_outer",
+            "position_m": [
+              0,
+              -0.058,
+              0
+            ],
+            "rotation_euler_degrees": [
+              0,
+              0,
+              0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.018,
+              0.018,
+              0.05
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.2,
+          0.65
+        ],
+        "material": {
+          "density_hint": "medium_high",
+          "friction": 0.44,
+          "material_hint": "ceramic",
+          "restitution": 0.1
+        }
+      },
+      "semantic_category": "tabletop_container_mug",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.09676,
+          0.14,
+          0.084811
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_d1e446a8f9df4df3923cf230bceef54f/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          2.509988,
+          3.631652,
+          2.200016
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_dae37cc4869a4155b6999efe26df710c",
+      "asset_role": "dynamic_object",
+      "name": "Closed Magazine",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.28,
+              0.162074,
+              0.008282
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.03,
+          0.35
+        ],
+        "material": {
+          "density_hint": "low",
+          "friction": 0.6,
+          "material_hint": "paper",
+          "restitution": 0.08
+        }
+      },
+      "semantic_category": "office_book",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "canonical_extent_m": [
+          0.28,
+          0.162074,
+          0.008282
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_dae37cc4869a4155b6999efe26df710c/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          13.746312,
+          23.74826,
+          0.702425
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_ebb7c4102dc94ef7ba14d9c5df43c448",
+      "asset_role": "dynamic_object",
+      "name": "Decorated Dinner Plate",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.28,
+              0.28,
+              0.018179
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.03,
+          0.35
+        ],
+        "material": {
+          "density_hint": "medium_high",
+          "friction": 0.44,
+          "material_hint": "ceramic",
+          "restitution": 0.18
+        }
+      },
+      "semantic_category": "tabletop_plate",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.28,
+          0.28,
+          0.018179
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_ebb7c4102dc94ef7ba14d9c5df43c448/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          23.938675,
+          23.938681,
+          1.554227
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_f33ed1f09bef4d9bb757c25c1304ec96",
+      "asset_role": "dynamic_object",
+      "name": "Rubber Band Ball",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "sphere",
+            "size_m": [
+              0.16,
+              0.16,
+              0.16
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.04,
+          0.45
+        ],
+        "material": {
+          "density_hint": "low_medium",
+          "friction": 0.78,
+          "material_hint": "rubber",
+          "restitution": 0.55
+        }
+      },
+      "semantic_category": "ball_generic",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "canonical_extent_m": [
+          0.157868,
+          0.15576,
+          0.16
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_f33ed1f09bef4d9bb757c25c1304ec96/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          68.608015,
+          67.691986,
+          69.534756
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "sketchfab_f4d11e48cc52479c802ec2cf0d629f68",
+      "asset_role": "dynamic_object",
+      "name": "Modern Generic Smartphone",
+      "proxy": {
+        "body_type": "dynamic",
+        "colliders": [
+          {
+            "id": "body",
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.16,
+              0.078929,
+              0.009826
+            ]
+          }
+        ],
+        "kind": "dynamic_rigid",
+        "mass_range_kg": [
+          0.03,
+          0.35
+        ],
+        "material": {
+          "density_hint": "medium",
+          "friction": 0.34,
+          "material_hint": "plastic_glass",
+          "restitution": 0.22
+        }
+      },
+      "semantic_category": "electronics_phone_like",
+      "visual": {
+        "alignment_euler_degrees": [
+          90.0,
+          0.0,
+          90.0
+        ],
+        "canonical_extent_m": [
+          0.16,
+          0.078929,
+          0.009826
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/foreground/sketchfab_f4d11e48cc52479c802ec2cf0d629f68/model.glb",
+        "scale_policy": "uniform_preserve_aspect",
+        "source_bbox_size": [
+          0.077724,
+          0.009676,
+          0.157557
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_concrete_desk_ce2eb8c2",
+      "asset_role": "interactive_support",
+      "name": "Industrial Concrete and Metal Desk",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.7849999999999999
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              1.5,
+              0.75,
+              0.07
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              1.17,
+              0.54
+            ],
+            "z_m": 0.82
+          }
+        ]
+      },
+      "semantic_category": "support_desk_concrete_metal",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_concrete_desk_ce2eb8c2/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          472.65264893,
+          246.13894653,
+          216.32220459
+        ],
+        "source_support_bounds_xy": [
+          -200.720871,
+          199.753632,
+          -99.454514,
+          99.454514
+        ],
+        "source_support_plane_z_from_bottom": 216.3221693,
+        "target_support_size_xy_m": [
+          1.5,
+          0.75
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_dining_table_ed94c79a",
+      "asset_role": "interactive_support",
+      "name": "Large Dining Table",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.7275
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              2.0,
+              0.9,
+              0.065
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              1.68,
+              0.7020000000000001
+            ],
+            "z_m": 0.76
+          }
+        ]
+      },
+      "semantic_category": "support_dining_table_ornate",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_dining_table_ed94c79a/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          8.14709282,
+          3.51628566,
+          1.64602375
+        ],
+        "source_support_bounds_xy": [
+          -4.039367,
+          4.039367,
+          -1.723963,
+          1.723964
+        ],
+        "source_support_plane_z_from_bottom": 1.64599667,
+        "target_support_size_xy_m": [
+          2.0,
+          0.9
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_old_table_e53a5ef2",
+      "asset_role": "interactive_support",
+      "name": "Old Wooden Table",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.7275
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.9,
+              1.7,
+              0.065
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.7020000000000001,
+              1.326
+            ],
+            "z_m": 0.76
+          }
+        ]
+      },
+      "semantic_category": "support_table_wood_rustic",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_old_table_e53a5ef2/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          3.19903469,
+          5.91706324,
+          3.23827314
+        ],
+        "source_support_bounds_xy": [
+          -1.599517,
+          1.599517,
+          -2.958532,
+          2.958532
+        ],
+        "source_support_plane_z_from_bottom": 3.23807211,
+        "target_support_size_xy_m": [
+          0.9,
+          1.7
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_pub_table_9e540ae2",
+      "asset_role": "interactive_support",
+      "name": "Tall Pub Table",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              1.0225
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.65,
+              0.65,
+              0.055
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.44200000000000006,
+              0.44200000000000006
+            ],
+            "z_m": 1.05
+          }
+        ]
+      },
+      "semantic_category": "support_pub_table_tall",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_pub_table_9e540ae2/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          0.60000002,
+          0.60000014,
+          1.07000029
+        ],
+        "source_support_bounds_xy": [
+          -0.28125,
+          0.28125,
+          -0.28125,
+          0.28125
+        ],
+        "source_support_plane_z_from_bottom": 1.07000029,
+        "target_support_size_xy_m": [
+          0.65,
+          0.65
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_rattan_coffee_c434f22e",
+      "asset_role": "interactive_support",
+      "name": "Coffee Tables Three Legs with Rattan I Low-Poly",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.4275
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.9839999999999999,
+              0.45499999999999996,
+              0.045
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.768,
+              0.338
+            ],
+            "z_m": 0.45
+          }
+        ]
+      },
+      "semantic_category": "support_coffee_table_round",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_rattan_coffee_c434f22e/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          2.00176883,
+          1.10388184,
+          0.64810133
+        ],
+        "source_support_bounds_xy": [
+          -0.990161,
+          0.988531,
+          -0.652483,
+          0.443662
+        ],
+        "source_support_plane_z_from_bottom": 0.64487666,
+        "target_support_size_xy_m": [
+          1.2,
+          0.65
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_school_desk_4044a253",
+      "asset_role": "interactive_support",
+      "name": "School desk",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.7225
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              1.0,
+              0.7,
+              0.055
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.72,
+              0.48999999999999994
+            ],
+            "z_m": 0.75
+          }
+        ]
+      },
+      "semantic_category": "support_school_desk",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_school_desk_4044a253/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          2.0,
+          2.00000024,
+          1.39885867
+        ],
+        "source_support_bounds_xy": [
+          -1.0,
+          1.0,
+          -1.0,
+          1.0
+        ],
+        "source_support_plane_z_from_bottom": 1.39885831,
+        "target_support_size_xy_m": [
+          1.0,
+          0.7
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_school_picnic_8e2a51a4",
+      "asset_role": "interactive_support",
+      "name": "School Picnic Table | Game Ready | 4K",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.6925
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.75,
+              1.8,
+              0.055
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.54,
+              1.476
+            ],
+            "z_m": 0.72
+          }
+        ]
+      },
+      "semantic_category": "support_picnic_table_school",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_school_picnic_8e2a51a4/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          2.2584002,
+          3.00000048,
+          0.66526347
+        ],
+        "source_support_bounds_xy": [
+          -0.615,
+          0.615,
+          -1.495,
+          1.495
+        ],
+        "source_support_plane_z_from_bottom": 0.66526348,
+        "target_support_size_xy_m": [
+          0.75,
+          1.8
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_weathered_round_6cd4d250",
+      "asset_role": "interactive_support",
+      "name": "Weathered Round Table  Metal Top & Wooden Legs",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.6749999999999999
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "cylinder",
+            "size_m": [
+              0.75,
+              0.75,
+              0.05
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.51,
+              0.51
+            ],
+            "z_m": 0.7
+          }
+        ]
+      },
+      "semantic_category": "support_side_table_weathered",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_weathered_round_6cd4d250/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          0.80648923,
+          0.80646515,
+          0.69462645
+        ],
+        "source_support_bounds_xy": [
+          -0.3968,
+          0.3968,
+          -0.396788,
+          0.396788
+        ],
+        "source_support_plane_z_from_bottom": 0.69462636,
+        "target_support_size_xy_m": [
+          0.75,
+          0.75
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_wood_table_4618e562",
+      "asset_role": "interactive_support",
+      "name": "Wooden Table (game ready asset)",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.75
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.9,
+              1.8,
+              0.06
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.7020000000000001,
+              1.476
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_table_wood_industrial",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_wood_table_4618e562/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          0.77078712,
+          1.96104908,
+          0.73707134
+        ],
+        "source_support_bounds_xy": [
+          -0.384602,
+          0.375714,
+          -0.950947,
+          0.949618
+        ],
+        "source_support_plane_z_from_bottom": 0.73581707,
+        "target_support_size_xy_m": [
+          0.9,
+          1.8
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_work_table_239b18eb",
+      "asset_role": "interactive_support",
+      "name": "Work Table",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.755
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              1.2,
+              0.7,
+              0.05
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.96,
+              0.5249999999999999
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_work_table_minimal",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_work_table_239b18eb/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          0.9000001,
+          0.50002027,
+          0.75001019
+        ],
+        "source_support_bounds_xy": [
+          -0.449392,
+          0.449392,
+          -0.249392,
+          0.249392
+        ],
+        "source_support_plane_z_from_bottom": 0.75001006,
+        "target_support_size_xy_m": [
+          1.2,
+          0.7
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_workbench_01c0b599",
+      "asset_role": "interactive_support",
+      "name": "Workbench Low-poly",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.7725000000000001
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              0.8,
+              1.6,
+              0.055
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              0.6240000000000001,
+              1.312
+            ],
+            "z_m": 0.8
+          }
+        ]
+      },
+      "semantic_category": "support_workbench_metal",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_workbench_01c0b599/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          0.68287331,
+          1.39583731,
+          0.51215589
+        ],
+        "source_support_bounds_xy": [
+          -0.341437,
+          0.341437,
+          -0.697919,
+          0.697919
+        ],
+        "source_support_plane_z_from_bottom": 0.51215541,
+        "target_support_size_xy_m": [
+          0.8,
+          1.6
+        ]
+      }
+    },
+    {
+      "admission": {
+        "sampling_enabled": true
+      },
+      "asset_id": "support_writing_desk_f411b33b",
+      "asset_role": "interactive_support",
+      "name": "Writing Desk",
+      "proxy": {
+        "body_type": "static",
+        "colliders": [
+          {
+            "id": "tabletop",
+            "position_m": [
+              0.0,
+              0.0,
+              0.75
+            ],
+            "rotation_euler_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": "box",
+            "size_m": [
+              1.5,
+              0.8,
+              0.06
+            ]
+          }
+        ],
+        "kind": "support_compound",
+        "usable_surfaces": [
+          {
+            "center_xy_m": [
+              0.0,
+              0.0
+            ],
+            "id": "tabletop",
+            "size_xy_m": [
+              1.17,
+              0.576
+            ],
+            "z_m": 0.78
+          }
+        ]
+      },
+      "semantic_category": "support_writing_desk",
+      "visual": {
+        "alignment_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "license": "CC Attribution",
+        "path": "assets/library/sketchfab/support_surfaces/support_writing_desk_f411b33b/model.glb",
+        "scale_policy": "support_surface_frame_nonuniform",
+        "source_bbox_size": [
+          4.39051151,
+          2.36946249,
+          2.5616281
+        ],
+        "source_support_bounds_xy": [
+          -1.885626,
+          1.885626,
+          -1.184731,
+          1.184731
+        ],
+        "source_support_plane_z_from_bottom": 2.56162784,
+        "target_support_size_xy_m": [
+          1.5,
+          0.8
+        ]
+      }
+    }
+  ],
+  "version": "scenario_asset_proxy_registry"
+}

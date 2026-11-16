@@ -1,0 +1,52 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+/.venv/
+/cache/
+
+# Blender and downloaded models
+/runtime
+/external
+
+# Generated datasets, renders, and logs
+/datasets/
+/outputs/
+*.log
+*.pid
+
+# Downloaded asset libraries
+/assets/library
+/assets/proxies/**
+!assets/proxies/README.md
+!assets/proxies/catalog.json
+!assets/proxies/objects/
+assets/proxies/objects/**
+!assets/proxies/objects/records.jsonl
+/assets/source_pool/
+
+# Editor and Blender scratch files
+.DS_Store
+Thumbs.db
+*.blend1
+*.blend2
+*.tmp
+*.bak
+
+# Secrets and machine-local configuration
+.env
+.env.*
+*.pem
+*.key
+*_ssh
+id_rsa*
+id_ed25519*
+
+# Packaging and coverage output
+/build/
+/dist/
+*.egg-info/
+.coverage
+htmlcov/

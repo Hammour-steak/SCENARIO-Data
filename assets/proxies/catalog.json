@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "active_matrix_selected": 131,
+    "by_collection": {
+      "physassets": 84,
+      "sketchfab": 47
+    },
+    "by_representation": {
+      "analytic_compound": 110,
+      "static_concave_mesh": 21
+    },
+    "by_role": {
+      "dynamic_object": 100,
+      "interactive_support": 21,
+      "static_prop": 10
+    },
+    "sampling_ready": 131,
+    "total": 131
+  },
+  "records_path": "assets/proxies/objects/records.jsonl",
+  "version": "scenario_physical_proxy_catalog"
+}

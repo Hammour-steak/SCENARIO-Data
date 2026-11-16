@@ -1,0 +1,4480 @@
+{
+  "version": "scenario_physassets_core_object_profiles",
+  "visual_sampling": {
+    "target_mesh_fraction": 1.0
+  },
+  "profiles": [
+    {
+      "id": "physassets_1439_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_1439",
+          "type": "mesh",
+          "asset_id": "physassets_1439",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-007/ef7be8efe82947c29290a18ef94a8c35.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.11945267928741324,
+            0.11945265544554338,
+            0.20000014769795638
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Sci-Fi Barrel Unit1234",
+            "author": "Tyler_Short",
+            "source": "https://sketchfab.com/3d-models/sci-fi-barrel-unit1234-ef7be8efe82947c29290a18ef94a8c35"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.11945267928741324,
+          0.11945267928741324,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_16906_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_16906",
+          "type": "mesh",
+          "asset_id": "physassets_16906",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-125/f184d645df9f428b9fe8aa8e74262b4f.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.15001100549352547,
+            0.1500109456661904,
+            0.20000010512880995
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Oil Barrel",
+            "author": "Daniyal Malik",
+            "source": "https://sketchfab.com/3d-models/oil-barrel-f184d645df9f428b9fe8aa8e74262b4f"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.15001100549352547,
+          0.15001100549352547,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_14797_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_14797",
+          "type": "mesh",
+          "asset_id": "physassets_14797",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-109/44962bf5f51242a790551dc6ba423ef1.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1259005800989956,
+            0.12590070457026475,
+            0.2000000546036861
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Metal Oil Barrel",
+            "author": "sallaazar",
+            "source": "https://sketchfab.com/3d-models/metal-oil-barrel-44962bf5f51242a790551dc6ba423ef1"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.12590070457026475,
+          0.12590070457026475,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_9463_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_9463",
+          "type": "mesh",
+          "asset_id": "physassets_9463",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-068/a02a7d2d428849a08becd358a5687613.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.13355484628632425,
+            0.13355478875720866,
+            0.20000009410366681
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Red Barrel",
+            "author": "Sean Thomas",
+            "source": "https://sketchfab.com/3d-models/red-barrel-a02a7d2d428849a08becd358a5687613"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.13355484628632425,
+          0.13355484628632425,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_17826_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_17826",
+          "type": "mesh",
+          "asset_id": "physassets_17826",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-132/98f275039abc41d885068838df78e74f.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.13956573187898222,
+            0.13956567311610646,
+            0.2
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Low Poly Barrel 13",
+            "author": "Arthur.Zim",
+            "source": "https://sketchfab.com/3d-models/low-poly-barrel-13-98f275039abc41d885068838df78e74f"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.13956571801471992,
+          0.13956571801471992,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_8294_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_8294",
+          "type": "mesh",
+          "asset_id": "physassets_8294",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-060/2f2aaa1420ac435ba7c2b9bcd658beb8.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.13956573187898222,
+            0.13956567311610646,
+            0.2
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Low Poly Barrel 21",
+            "author": "Arthur.Zim",
+            "source": "https://sketchfab.com/3d-models/low-poly-barrel-21-2f2aaa1420ac435ba7c2b9bcd658beb8"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.13956571801471992,
+          0.13956571801471992,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_16089_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_16089",
+          "type": "mesh",
+          "asset_id": "physassets_16089",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-119/6b80d946a3024479aaeb6d0e41e534b4.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.13002260519405304,
+            0.13202844466347333,
+            0.20000005980642035
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Rusty Barrel",
+            "author": "Niffin",
+            "source": "https://sketchfab.com/3d-models/rusty-barrel-6b80d946a3024479aaeb6d0e41e534b4"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.13202844466347333,
+          0.13202844466347333,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_14083_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_14083",
+          "type": "mesh",
+          "asset_id": "physassets_14083",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-103/e526e7e23e7d43b5bff5b579ad939e5d.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.15695633980612594,
+            0.15695619790346332,
+            0.2
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Barrel",
+            "author": "James.Moore",
+            "source": "https://sketchfab.com/3d-models/barrel-e526e7e23e7d43b5bff5b579ad939e5d"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.15695630099271798,
+          0.15695630099271798,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_8777_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_8777",
+          "type": "mesh",
+          "asset_id": "physassets_8777",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-063/8e53d633dc1d459e94c7d041d5f05223.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.18085912856711378,
+            0.18026823404903786,
+            0.20168364549051584
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Barrel",
+            "author": "Jar3D",
+            "source": "https://sketchfab.com/3d-models/barrel-8e53d633dc1d459e94c7d041d5f05223"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.18085912856711378,
+          0.18085912856711378,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_12670_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_12670",
+          "type": "mesh",
+          "asset_id": "physassets_12670",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-093/4cd2aeb3ebd747a4aa33c2782510e15d.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.14935348138558469,
+            0.1493534226504035,
+            0.2000000871582155
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Sci-Fi Barrel",
+            "author": "Monkey.Jones",
+            "source": "https://sketchfab.com/3d-models/sci-fi-barrel-4cd2aeb3ebd747a4aa33c2782510e15d"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.14935348138558469,
+          0.14935348138558469,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_12411_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_12411",
+          "type": "mesh",
+          "asset_id": "physassets_12411",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-091/7e8d8f533dc944c6a212d5f20997c69b.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1520290933022974,
+            0.15306795455232414,
+            0.20000016450916394
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Whiskey barrel",
+            "author": "szymon.burek",
+            "source": "https://sketchfab.com/3d-models/whiskey-barrel-7e8d8f533dc944c6a212d5f20997c69b"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.15306795455232414,
+          0.15306795455232414,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_16047_barrel",
+      "semantic_category": "physassets_barrel",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_16047",
+          "type": "mesh",
+          "asset_id": "physassets_16047",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-119/15d280f41a034434bf01d6955ff093a7.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20000056558817692,
+            0.2000006028604747,
+            0.16627827403689396
+          ],
+          "material_hint": "barrel",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Barrel  - Low Poly",
+            "author": "Badders",
+            "source": "https://sketchfab.com/3d-models/barrel-low-poly-15d280f41a034434bf01d6955ff093a7"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.2000006028604747,
+          0.2000006028604747,
+          0.16627776032886998
+        ]
+      },
+      "physics": {
+        "friction": 0.55,
+        "restitution": 0.16,
+        "mass_range_kg": [
+          2.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "id": "physassets_14593_die",
+      "semantic_category": "physassets_block_die",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_14593",
+          "type": "mesh",
+          "asset_id": "physassets_14593",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-107/b669de5025d84c8ba920c34e2f8691c2.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19999990365669637,
+            0.1999997866685238,
+            0.19999925678091884
+          ],
+          "material_hint": "block_die",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Dado Gioco A001",
+            "author": "Francesco Coldesina",
+            "source": "https://sketchfab.com/3d-models/dado-gioco-a001-b669de5025d84c8ba920c34e2f8691c2"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.1999997866685238,
+          0.19999925678066355
+        ]
+      },
+      "physics": {
+        "friction": 0.52,
+        "restitution": 0.2,
+        "mass_range_kg": [
+          0.08,
+          0.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_6527_block",
+      "semantic_category": "physassets_block_die",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_6527",
+          "type": "mesh",
+          "asset_id": "physassets_6527",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-047/38347ea815fc4cb4a88ae3d0a3225efa.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.11999997711182078,
+            0.12000004148482485,
+            0.2
+          ],
+          "material_hint": "block_die",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Week6b",
+            "author": "Jack Efe Ozalp",
+            "source": "https://sketchfab.com/3d-models/week6b-38347ea815fc4cb4a88ae3d0a3225efa"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.12,
+          0.12000000476837162,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.52,
+        "restitution": 0.2,
+        "mass_range_kg": [
+          0.08,
+          0.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_18691_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_18691",
+          "type": "mesh",
+          "asset_id": "physassets_18691",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-138/f4f7e42405274eaab3f65a0e342940cd.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19999995527208164,
+            0.13683293696189583,
+            0.02767343287864153
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "High poly book with hard cover",
+            "author": "RubaQewar",
+            "source": "https://sketchfab.com/3d-models/high-poly-book-with-hard-cover-f4f7e42405274eaab3f65a0e342940cd"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.13683293696189583,
+          0.027673431417200883
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_1619_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_1619",
+          "type": "mesh",
+          "asset_id": "physassets_1619",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-009/54d77ed2b16e48848425a9f36b69bb8a.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.13821796075677273,
+            0.032143528780378995,
+            0.2
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Stolas Grimoire",
+            "author": "Frostywuff",
+            "source": "https://sketchfab.com/3d-models/stolas-grimoire-54d77ed2b16e48848425a9f36b69bb8a"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1382179563745704,
+          0.03214355993871024,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_16210_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_16210",
+          "type": "mesh",
+          "asset_id": "physassets_16210",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-120/5109d5c4fab04719bfcf37ae153e14e8.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.16119018288907735,
+            0.2,
+            0.05543672817347629
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Book Texture Practice",
+            "author": "Alexander Walker",
+            "source": "https://sketchfab.com/3d-models/book-texture-practice-5109d5c4fab04719bfcf37ae153e14e8"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1611902165209974,
+          0.2,
+          0.05543672643871333
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_11905_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_11905",
+          "type": "mesh",
+          "asset_id": "physassets_11905",
+          "path": "assets/library/physassets/curated_visuals/11905/visual.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.16119018288907735,
+            0.2,
+            0.05543672817347629
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Bound Books",
+            "author": "kaleah",
+            "source": "https://sketchfab.com/3d-models/bound-books-4d8dd06b107841f685a1f345dc385170"
+          },
+          "source_visual": {
+            "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-087/4d8dd06b107841f685a1f345dc385170.glb"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1611902165209974,
+          0.2,
+          0.05543672643871333
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_13740_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_13740",
+          "type": "mesh",
+          "asset_id": "physassets_13740",
+          "path": "assets/library/physassets/curated_visuals/13740/visual.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.16119018288907735,
+            0.2,
+            0.05543672817347629
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Bound Books",
+            "author": "hrjtz",
+            "source": "https://sketchfab.com/3d-models/bound-books-4705d3b006694c2da3a6662f34060bfe"
+          },
+          "source_visual": {
+            "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-101/4705d3b006694c2da3a6662f34060bfe.glb"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1611902165209974,
+          0.2,
+          0.05543672643871333
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_38_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_38",
+          "type": "mesh",
+          "asset_id": "physassets_38",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-000/00642d469eaa4b8f9a86abd68e1cc769.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19999995881140525,
+            0.14201698690760695,
+            0.020753544831783627
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Sketchbook",
+            "author": "lirend",
+            "source": "https://sketchfab.com/3d-models/sketchbook-00642d469eaa4b8f9a86abd68e1cc769"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.142016985761786,
+          0.020753544831783627
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_16599_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_16599",
+          "type": "mesh",
+          "asset_id": "physassets_16599",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-123/55c4bc9678da4f7e817e9b10220715ec.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.16119018288907735,
+            0.2,
+            0.05543672817347629
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Bound Books Substance Painter Practice",
+            "author": "SophdogUVU",
+            "source": "https://sketchfab.com/3d-models/bound-books-substance-painter-practice-55c4bc9678da4f7e817e9b10220715ec"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1611902165209974,
+          0.2,
+          0.05543672643871333
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_19683_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_19683",
+          "type": "mesh",
+          "asset_id": "physassets_19683",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-146/bb15db3af44f49108442bd6af9954822.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.16119018288907735,
+            0.2,
+            0.05543672817347629
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Textured Books",
+            "author": "sydniekay",
+            "source": "https://sketchfab.com/3d-models/textured-books-bb15db3af44f49108442bd6af9954822"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1611902165209974,
+          0.2,
+          0.05543672643871333
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_13383_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_13383",
+          "type": "mesh",
+          "asset_id": "physassets_13383",
+          "path": "assets/library/physassets/curated_visuals/13383/visual.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.16119018288907735,
+            0.2,
+            0.05543672817347629
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "books",
+            "author": "edenpage",
+            "source": "https://sketchfab.com/3d-models/books-5b46a4763f88446b98b43f63549f8e8d"
+          },
+          "source_visual": {
+            "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-098/5b46a4763f88446b98b43f63549f8e8d.glb"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1611902165209974,
+          0.2,
+          0.05543672643871333
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_11709_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_11709",
+          "type": "mesh",
+          "asset_id": "physassets_11709",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-085/d84e5a3e4d9a48d8aaed93b7183235e2.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.15000381456745923,
+            0.20000003062026944,
+            0.05433072527978035
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Cartoon Book",
+            "author": "Pelin",
+            "source": "https://sketchfab.com/3d-models/cartoon-book-d84e5a3e4d9a48d8aaed93b7183235e2"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.15000382899216774,
+          0.2,
+          0.05433072527978035
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_3431_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_3431",
+          "type": "mesh",
+          "asset_id": "physassets_3431",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-023/691a48c370b2415fbe4fcaadd2a17c32.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.15,
+            0.2,
+            0.030633916407805186
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Book",
+            "author": "jwclark",
+            "source": "https://sketchfab.com/3d-models/book-691a48c370b2415fbe4fcaadd2a17c32"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.15000001321213122,
+          0.2,
+          0.030633902752696448
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_961_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_961",
+          "type": "mesh",
+          "asset_id": "physassets_961",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-003/c594cb43f36140c8a422b069d6d9714d.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19999996331819464,
+            0.14632007232419847,
+            0.029564671124832808
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Techniques d’Optimisation des Réseaux d’Anten...",
+            "author": "zaki_reg",
+            "source": "https://sketchfab.com/3d-models/techniques-doptimisation-des-reseaux-danten-c594cb43f36140c8a422b069d6d9714d"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.14632007161547467,
+          0.02956467112483281
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_2592_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_2592",
+          "type": "mesh",
+          "asset_id": "physassets_2592",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-017/097842d4ae11445f872d883cafa46b7a.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.06219586922341724,
+            0.09992256810947524,
+            0.2
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "200ML Cocktail",
+            "author": "eyes360vr",
+            "source": "https://sketchfab.com/3d-models/200ml-cocktail-097842d4ae11445f872d883cafa46b7a"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.06219589739590126,
+          0.09992254923616736,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_15389_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_15389",
+          "type": "mesh",
+          "asset_id": "physassets_15389",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-113/e1eae1ee03a146abb703fffd3c2cf4ec.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.06219586922341724,
+            0.09992256810947524,
+            0.2
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "200ML Orange",
+            "author": "eyes360vr",
+            "source": "https://sketchfab.com/3d-models/200ml-orange-e1eae1ee03a146abb703fffd3c2cf4ec"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.06219589739590126,
+          0.09992254923616736,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_16301_drink_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_16301",
+          "type": "mesh",
+          "asset_id": "physassets_16301",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-120/f5b6d7e24df74963ac0af09c1f435143.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.06219586922341724,
+            0.09992256810947524,
+            0.2
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "200ML Pineapple",
+            "author": "eyes360vr",
+            "source": "https://sketchfab.com/3d-models/200ml-pineapple-f5b6d7e24df74963ac0af09c1f435143"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.06219589739590126,
+          0.09992254923616736,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_14934_carton",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_14934",
+          "type": "mesh",
+          "asset_id": "physassets_14934",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-110/52b792f591ce418a9ac2685329f4bc4a.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.06212877831673201,
+            0.09981477348381401,
+            0.19999999999999998
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Chocolate  Milk 200 ml_Faragello",
+            "author": "eyes360vr",
+            "source": "https://sketchfab.com/3d-models/chocolate-milk-200-ml-faragello-52b792f591ce418a9ac2685329f4bc4a"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.0621287843735435,
+          0.0998147190088787,
+          0.19999999999999998
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_17617_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_17617",
+          "type": "mesh",
+          "asset_id": "physassets_17617",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-130/dfbb335a32c74d9e979a868baeda2ef4.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1999999499524305,
+            0.03919363739439285,
+            0.15753304984803615
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "ESCAL Aperitif Italienne",
+            "author": "François Signoret",
+            "source": "https://sketchfab.com/3d-models/escal-aperitif-italienne-dfbb335a32c74d9e979a868baeda2ef4"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.039193637338487505,
+          0.15753304984803615
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_8032_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_8032",
+          "type": "mesh",
+          "asset_id": "physassets_8032",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-058/6494e79c39554da1a4ed68d5e1d10cb5.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.09909260511527047,
+            0.061679339193999545,
+            0.19999999178201075
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "1L Orange",
+            "author": "eyes360vr",
+            "source": "https://sketchfab.com/3d-models/1l-orange-6494e79c39554da1a4ed68d5e1d10cb5"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.09909260511527047,
+          0.061679306098118905,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_20426_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_20426",
+          "type": "mesh",
+          "asset_id": "physassets_20426",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-152/31aaafe7d95e4b548bb86a9445754192.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.09939159075749684,
+            0.062170021086381096,
+            0.1999812246035793
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "1L orange",
+            "author": "eyes360vr",
+            "source": "https://sketchfab.com/3d-models/1l-orange-31aaafe7d95e4b548bb86a9445754192"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.0991695730976463,
+          0.062170021086381096,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_7009_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_7009",
+          "type": "mesh",
+          "asset_id": "physassets_7009",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-050/b8cba8b5a69543ce9875c40028261490.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19999995388190756,
+            0.13513148929891117,
+            0.10893646780909778
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Tepak Sirih (EMP TKN (PRK) 1B)",
+            "author": "eeelabvisual",
+            "source": "https://sketchfab.com/3d-models/tepak-sirih-emp-tkn-prk-1b-b8cba8b5a69543ce9875c40028261490"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.13513148277247589,
+          0.10893646780909778
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_1559_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_1559",
+          "type": "mesh",
+          "asset_id": "physassets_1559",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-008/dd7183e276b3406c930e18e79a7b8c6c.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.10061283199507351,
+            0.06205472147477332,
+            0.2
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Easy Mouzooo TPK 200ml Pineapple",
+            "author": "eyes360vr",
+            "source": "https://sketchfab.com/3d-models/easy-mouzooo-tpk-200ml-pineapple-dd7183e276b3406c930e18e79a7b8c6c"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.09971051387435821,
+          0.06206559399100735,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_13094_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_13094",
+          "type": "mesh",
+          "asset_id": "physassets_13094",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-096/58b83bbd84e14b6aaba941a00ac76413.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19999997674066536,
+            0.15555558750341472,
+            0.12222221610264002
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "SupBro Box",
+            "author": "psychrome",
+            "source": "https://sketchfab.com/3d-models/supbro-box-58b83bbd84e14b6aaba941a00ac76413"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.1555555585582332,
+          0.12222221610264002
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_13291_cigar_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_13291",
+          "type": "mesh",
+          "asset_id": "physassets_13291",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-097/bf5152c1f1fc44f4a81dbca1d502304c.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19820227879126562,
+            0.12791043589215084,
+            0.06332296110825565
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Red Dot Cigar Box",
+            "author": "Connections XR",
+            "source": "https://sketchfab.com/3d-models/red-dot-cigar-box-bf5152c1f1fc44f4a81dbca1d502304c"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.12791043589215084,
+          0.06127888370728345
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_10348_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_10348",
+          "type": "mesh",
+          "asset_id": "physassets_10348",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-075/55c427ab7c554a13bf17f26dba37d439.glb",
+          "alignment_euler_degrees": [
+            90.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1999999366196439,
+            0.08897095013455947,
+            0.12066685642168312
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Simple casket.",
+            "author": "Nik Vega",
+            "source": "https://sketchfab.com/3d-models/simple-casket-55c427ab7c554a13bf17f26dba37d439"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.08883705757488634,
+          0.12066685642168312
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_12633_first_aid_kit",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_12633",
+          "type": "mesh",
+          "asset_id": "physassets_12633",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-093/11672af57b8c4aaf9f49193a6134dc52.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            180.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1461537935154274,
+            0.20000004466809812,
+            0.038461607114698516
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Medikit",
+            "author": "KaitlinKelly",
+            "source": "https://sketchfab.com/3d-models/medikit-11672af57b8c4aaf9f49193a6134dc52"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.14615379554714666,
+          0.2,
+          0.038461607114698516
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_3415_milk_carton",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_3415",
+          "type": "mesh",
+          "asset_id": "physassets_3415",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-023/43b88b2c6fa6462aa4c9d2d3c5e062a0.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.09211484476702626,
+            0.05746457344768688,
+            0.2
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Пакет молока \"Савушкин продукт\"",
+            "author": "Yury Misiyuk",
+            "source": "https://sketchfab.com/3d-models/43b88b2c6fa6462aa4c9d2d3c5e062a0"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.0921148778676903,
+          0.057464520942914585,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_7218_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_7218",
+          "type": "mesh",
+          "asset_id": "physassets_7218",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-052/677ac24bd6ef43029856711f76122375.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1999999728459404,
+            0.10269480741482055,
+            0.06109160547510464
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "WoodCrate",
+            "author": "William Chang",
+            "source": "https://sketchfab.com/3d-models/woodcrate-677ac24bd6ef43029856711f76122375"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.10269479751586906,
+          0.06109160547510464
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_3013_milk_carton",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_3013",
+          "type": "mesh",
+          "asset_id": "physassets_3013",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-020/52ecfc53e47541dabf49cac11b6e04bc.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.07279549205715169,
+            0.07279555280244393,
+            0.2
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Empaque De Leche Final",
+            "author": "yulean.alvarez",
+            "source": "https://sketchfab.com/3d-models/empaque-de-leche-final-52ecfc53e47541dabf49cac11b6e04bc"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.07279550311211197,
+          0.072795503112112,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_20799_wallet",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_20799",
+          "type": "mesh",
+          "asset_id": "physassets_20799",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-155/12129ccec914482dad760607dfb8583a.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.007536911093187326,
+            0.20000001279982102,
+            0.12333322357949879
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Card Holder",
+            "author": "eeelabvisual",
+            "source": "https://sketchfab.com/3d-models/card-holder-12129ccec914482dad760607dfb8583a"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.007536913160435713,
+          0.2,
+          0.12333322357949879
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_15897_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_15897",
+          "type": "mesh",
+          "asset_id": "physassets_15897",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-118/05ada823740f461c94456a68f1146ee2.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1999999626966868,
+            0.12780820990154512,
+            0.08276240788274038
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "aruni0-0",
+            "author": "taigas0048",
+            "source": "https://sketchfab.com/3d-models/aruni0-0-05ada823740f461c94456a68f1146ee2"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.2,
+          0.12780820493067835,
+          0.08276240788274038
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_5429_soda_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_5429",
+          "type": "mesh",
+          "asset_id": "physassets_5429",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-039/25b65c5b7abd4cf78e58dff08fe58602.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.10383698864451597,
+            0.10383692787932008,
+            0.2000002019902709
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Soda",
+            "author": "NoblecatSoft",
+            "source": "https://sketchfab.com/3d-models/soda-25b65c5b7abd4cf78e58dff08fe58602"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.10383698864451597,
+          0.10383698864451597,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_18020_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_18020",
+          "type": "mesh",
+          "asset_id": "physassets_18020",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-134/30bfa06a68a94728ba17ca3f9c99dea8.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.11141026438891034,
+            0.1114097807243625,
+            0.19421114534241235
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Cola",
+            "author": "moddlabs",
+            "source": "https://sketchfab.com/3d-models/cola-30bfa06a68a94728ba17ca3f9c99dea8"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.1114097807243625,
+          0.1114097807243625,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_487_soda_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_487",
+          "type": "mesh",
+          "asset_id": "physassets_487",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-000/4ace4fbc91124683976db7e9530f98ae.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.10707129172873102,
+            0.10707121848927215,
+            0.2
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "(High Poly) Soda Can",
+            "author": "Saif El-Deen",
+            "source": "https://sketchfab.com/3d-models/high-poly-soda-can-4ace4fbc91124683976db7e9530f98ae"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.10707127282514595,
+          0.10707127282514595,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_3756_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_3756",
+          "type": "mesh",
+          "asset_id": "physassets_3756",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-025/e73064e272d6432cb6f1101de7f03b79.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.10448714332439545,
+            0.104487084670162,
+            0.20000000000000004
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Soda Can",
+            "author": "sunich",
+            "source": "https://sketchfab.com/3d-models/soda-can-e73064e272d6432cb6f1101de7f03b79"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.10448712001844523,
+          0.10448712001844523,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_13102_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_13102",
+          "type": "mesh",
+          "asset_id": "physassets_13102",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-096/663b5edc92a543668c1b602981e724a4.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.13009697296847547,
+            0.13009687607846906,
+            0.2
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Canned Fecies (Poo Tin)",
+            "author": "unfa",
+            "source": "https://sketchfab.com/3d-models/canned-fecies-poo-tin-663b5edc92a543668c1b602981e724a4"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.13009694650316012,
+          0.13009694650316012,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_15118_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_15118",
+          "type": "mesh",
+          "asset_id": "physassets_15118",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-111/d0be4f93e59e4d4c970c9f4e37c03fd0.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.11776507087036851,
+            0.11776506427450661,
+            0.2000000715750273
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Can - canette",
+            "author": "ImaGeniusMan",
+            "source": "https://sketchfab.com/3d-models/can-canette-d0be4f93e59e4d4c970c9f4e37c03fd0"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.11776507087036851,
+          0.11776507087036851,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_13207_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_13207",
+          "type": "mesh",
+          "asset_id": "physassets_13207",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-097/32c47e171fc54617aef4c5696f27a7a5.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.14010766595713114,
+            0.1401076388429586,
+            0.2000000045282085
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Cola Can",
+            "author": "klaxoneer",
+            "source": "https://sketchfab.com/3d-models/cola-can-32c47e171fc54617aef4c5696f27a7a5"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.14010766595713114,
+          0.14010766595713114,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_7249_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_7249",
+          "type": "mesh",
+          "asset_id": "physassets_7249",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-052/990c08d7445743d8897841f82466e80a.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.10402823913055889,
+            0.10402820146847368,
+            0.2000077516995341
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Coca Cola Can",
+            "author": "Mihai",
+            "source": "https://sketchfab.com/3d-models/coca-cola-can-990c08d7445743d8897841f82466e80a"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.10402823913055889,
+          0.10402823913055889,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_2026_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_2026",
+          "type": "mesh",
+          "asset_id": "physassets_2026",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-012/79bc3c7436214c39ad32e03e1b164738.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.11103590392667087,
+            0.11103584154819716,
+            0.2
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Cola can",
+            "author": "Batuhan13",
+            "source": "https://sketchfab.com/3d-models/cola-can-79bc3c7436214c39ad32e03e1b164738"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.11103589116714253,
+          0.11103589116714253,
+          0.19999999999999998
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_13003_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_13003",
+          "type": "mesh",
+          "asset_id": "physassets_13003",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-095/b621c64d0ed74283873c8c2b9a949bd3.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1434532236283245,
+            0.14345109014120552,
+            0.2000879660308999
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Canned fish 2-Freepoly.org",
+            "author": "blackrray",
+            "source": "https://sketchfab.com/3d-models/canned-fish-2-freepolyorg-b621c64d0ed74283873c8c2b9a949bd3"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.1434532236283245,
+          0.1434532236283245,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_8079_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_8079",
+          "type": "mesh",
+          "asset_id": "physassets_8079",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-058/b668d4e063fa4ca8831297fb8a31c811.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.10516331111383061,
+            0.10516325016241114,
+            0.20000155730714675
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Shocka_Cola",
+            "author": "supersuffer1",
+            "source": "https://sketchfab.com/3d-models/shocka-cola-b668d4e063fa4ca8831297fb8a31c811"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.10516331111383061,
+          0.10516331111383061,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_10754_trash_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_10754",
+          "type": "mesh",
+          "asset_id": "physassets_10754",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-078/78627050a0e54896b6e37285951de3fc.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.12074757922194294,
+            0.12074749219211943,
+            0.19999999999999998
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "HD CJ_BIN1 (Garbage Bin)",
+            "author": "Zeneric",
+            "source": "https://sketchfab.com/3d-models/hd-cj-bin1-garbage-bin-78627050a0e54896b6e37285951de3fc"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.12074755519616667,
+          0.12074755519616667,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_19920_remote",
+      "semantic_category": "physassets_other",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_19920",
+          "type": "mesh",
+          "asset_id": "physassets_19920",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-148/9338612e9fb54a79a42f9561fc22b697.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.09721090264573796,
+            0.2,
+            0.03140550881373613
+          ],
+          "material_hint": "other",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Тифлофлешплеер портативный Smart Bee",
+            "author": "rirportal",
+            "source": "https://sketchfab.com/3d-models/smart-bee-9338612e9fb54a79a42f9561fc22b697"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.09721091447280554,
+          0.2,
+          0.03140546347415178
+        ]
+      },
+      "physics": {
+        "friction": 0.5,
+        "restitution": 0.12,
+        "mass_range_kg": [
+          0.05,
+          0.6
+        ]
+      }
+    },
+    {
+      "id": "physassets_12676_flashlight",
+      "semantic_category": "physassets_rod",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_12676",
+          "type": "mesh",
+          "asset_id": "physassets_12676",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-093/576daeaa281840cfb3ece4850cc42469.glb",
+          "alignment_euler_degrees": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.04988987659121684,
+            0.049889972061944406,
+            0.19999999999999998
+          ],
+          "material_hint": "rod",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Old Flashlight",
+            "author": "Blender3D",
+            "source": "https://sketchfab.com/3d-models/old-flashlight-576daeaa281840cfb3ece4850cc42469"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.0498899139401885,
+          0.0498899139401885,
+          0.19999999999999998
+        ]
+      },
+      "physics": {
+        "friction": 0.48,
+        "restitution": 0.12,
+        "mass_range_kg": [
+          0.08,
+          0.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_15157_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_15157",
+          "type": "mesh",
+          "asset_id": "physassets_15157",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-112/160d712e0098495086b6d798ceaeb24e.glb",
+          "alignment_euler_degrees": [
+            90.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1996056593888229,
+            0.2000002026233427,
+            0.2000002093968497
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basket Ball",
+            "author": "oscarherry3d",
+            "source": "https://sketchfab.com/3d-models/basket-ball-160d712e0098495086b6d798ceaeb24e"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.2000002026233427,
+          0.2000002026233427,
+          0.2000002026233427
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_732_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_732",
+          "type": "mesh",
+          "asset_id": "physassets_732",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-001/ffcd5b21fb21411d828c4f8a09453c4f.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20076943163506872,
+            0.2007693691607852,
+            0.20076943163506866
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Leather01",
+            "author": "Publicdomaintextures",
+            "source": "https://sketchfab.com/3d-models/leather01-ffcd5b21fb21411d828c4f8a09453c4f"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20076943163506866,
+          0.20076943163506866,
+          0.20076943163506866
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_21246_soccer_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_21246",
+          "type": "mesh",
+          "asset_id": "physassets_21246",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-158/f8a64f4c4cdd46488e3beb823d0dce37.glb",
+          "alignment_euler_degrees": [
+            90.0,
+            270.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20004691192975568,
+            0.20000004084279052,
+            0.19998418558968645
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Balon Futbol Paises",
+            "author": "atukeproductions",
+            "source": "https://sketchfab.com/3d-models/balon-futbol-paises-f8a64f4c4cdd46488e3beb823d0dce37"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000004084279052,
+          0.20000004084279052,
+          0.20000004084279052
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_12070_soccer_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_12070",
+          "type": "mesh",
+          "asset_id": "physassets_12070",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-088/b5c5b759e12148e78ddbc9b014f07690.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20025237934690043,
+            0.20025226960648704,
+            0.2002523749572839
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Football Design Blue",
+            "author": "NAEEMSADIQ",
+            "source": "https://sketchfab.com/3d-models/football-design-blue-b5c5b759e12148e78ddbc9b014f07690"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20025237495728387,
+          0.20025237495728387,
+          0.20025237495728387
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_10282_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_10282",
+          "type": "mesh",
+          "asset_id": "physassets_10282",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-074/c94d08a3c24349bbbbd7213532cd05ee.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.2001195176627183,
+            0.20011947679144423,
+            0.19911259933187545
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basketball",
+            "author": "Arman.Abgaryan",
+            "source": "https://sketchfab.com/3d-models/basketball-c94d08a3c24349bbbbd7213532cd05ee"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20011947679144423,
+          0.20011947679144423,
+          0.20011947679144423
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_17381_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_17381",
+          "type": "mesh",
+          "asset_id": "physassets_17381",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-129/1e7d0d1fce524233aa01b5b5d879a6a1.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20011947847520647,
+            0.20011952728255566,
+            0.20011945407153184
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basketball",
+            "author": "Bepo",
+            "source": "https://sketchfab.com/3d-models/basketball-1e7d0d1fce524233aa01b5b5d879a6a1"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20011947847520647,
+          0.20011947847520647,
+          0.20011947847520647
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_5822_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_5822",
+          "type": "mesh",
+          "asset_id": "physassets_5822",
+          "path": "assets/library/physassets/curated_visuals/5822/visual.glb",
+          "alignment_euler_degrees": [
+            270.0,
+            270.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20751018079384126,
+            0.20327661690473045,
+            0.20327651882458958
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basketball low",
+            "author": "shmelevartem",
+            "source": "https://sketchfab.com/3d-models/basketball-low-f408ef68c38444ddb9dd2d3ba45e5227"
+          },
+          "source_visual": {
+            "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-041/f408ef68c38444ddb9dd2d3ba45e5227.glb"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20327661690473045,
+          0.20327661690473045,
+          0.20327661690473045
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_12656_soccer_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_12656",
+          "type": "mesh",
+          "asset_id": "physassets_12656",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-093/3967341c1c7e4c1b8bc9346553157a73.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20177915550732828,
+            0.20177912248452676,
+            0.20177904875920258
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "PELOTA AL PISO",
+            "author": "CanarioLaborde",
+            "source": "https://sketchfab.com/3d-models/pelota-al-piso-3967341c1c7e4c1b8bc9346553157a73"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20177912248452676,
+          0.20177912248452676,
+          0.20177912248452676
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_11899_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_11899",
+          "type": "mesh",
+          "asset_id": "physassets_11899",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-087/44e652f9f89e42b2b40fece12aefd303.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.2000000278153844,
+            0.19999986092249508,
+            0.20000002781538434
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "bouleBall",
+            "author": "DINmatin",
+            "source": "https://sketchfab.com/3d-models/bouleball-44e652f9f89e42b2b40fece12aefd303"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000002781538434,
+          0.20000002781538434,
+          0.20000002781538434
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_9549_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_9549",
+          "type": "mesh",
+          "asset_id": "physassets_9549",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-069/43d50116a2af46c9b391a8549212681a.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20076943163506872,
+            0.2007693691607852,
+            0.20076943163506866
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "wood07",
+            "author": "Publicdomaintextures",
+            "source": "https://sketchfab.com/3d-models/wood07-43d50116a2af46c9b391a8549212681a"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20076943163506866,
+          0.20076943163506866,
+          0.20076943163506866
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_1297_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_1297",
+          "type": "mesh",
+          "asset_id": "physassets_1297",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-006/d93b3a3bd05a4278a1c5e5d2ba9b70d9.glb",
+          "alignment_euler_degrees": [
+            270.0,
+            270.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20000019697995966,
+            0.19960565783238768,
+            0.2000001969799596
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Substance Designer practice - Checker Mosaic",
+            "author": "Nikita Mikhniuk",
+            "source": "https://sketchfab.com/3d-models/substance-designer-practice-checker-mosaic-d93b3a3bd05a4278a1c5e5d2ba9b70d9"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000019697995958,
+          0.20000019697995958,
+          0.20000019697995958
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_6107_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_6107",
+          "type": "mesh",
+          "asset_id": "physassets_6107",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-044/19f76a0df81747369acf46406b36afa6.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20011943311150548,
+            0.20011941784360088,
+            0.2001193567719826
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basketball",
+            "author": "Mateus Schwaab",
+            "source": "https://sketchfab.com/3d-models/basketball-19f76a0df81747369acf46406b36afa6"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20011941784360085,
+          0.20011941784360085,
+          0.20011941784360085
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_15974_soccer_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_15974",
+          "type": "mesh",
+          "asset_id": "physassets_15974",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-118/9085d6e964a64880a6af9c73af6d1777.glb",
+          "alignment_euler_degrees": [
+            90.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20000000000001872,
+            0.2000268329837127,
+            0.19997620635104726
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Football Ball",
+            "author": "MarioBarbosa",
+            "source": "https://sketchfab.com/3d-models/football-ball-9085d6e964a64880a6af9c73af6d1777"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000000000001875,
+          0.20000000000001875,
+          0.20000000000001875
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_9429_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_9429",
+          "type": "mesh",
+          "asset_id": "physassets_9429",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-068/61b41ccf0c514614a9aef40358bd50c6.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20005443900774214,
+            0.19973111694544277,
+            0.20012320820206425
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Terre 100-Fuseau Horaires v2",
+            "author": "sn.montesquieu",
+            "source": "https://sketchfab.com/3d-models/terre-100-fuseau-horaires-v2-61b41ccf0c514614a9aef40358bd50c6"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20005443900774214,
+          0.20005443900774214,
+          0.20005443900774214
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_10311_beach_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_10311",
+          "type": "mesh",
+          "asset_id": "physassets_10311",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-075/0c5a458e7b754fc88afdc93b79a43b96.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.2000005806430079,
+            0.20000052103820873,
+            0.20000058064300788
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "ONA Insights Beach Ball",
+            "author": "Ben Kreimer",
+            "source": "https://sketchfab.com/3d-models/ona-insights-beach-ball-0c5a458e7b754fc88afdc93b79a43b96"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000058064300785,
+          0.20000058064300785,
+          0.20000058064300785
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_873_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_873",
+          "type": "mesh",
+          "asset_id": "physassets_873",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-003/20d2cd4a0ec3455aa821aa2f76ddb521.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20000004722443337,
+            0.19999994041294583,
+            0.2000000090774735
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Oculus Gopher Ball",
+            "author": "tg",
+            "source": "https://sketchfab.com/3d-models/oculus-gopher-ball-20d2cd4a0ec3455aa821aa2f76ddb521"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.2000000090774735,
+          0.2000000090774735,
+          0.2000000090774735
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_4357_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_4357",
+          "type": "mesh",
+          "asset_id": "physassets_4357",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-030/80f10af6cb604d7cbbd141050d093b2b.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            270.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20067288965078353,
+            0.19930090505340603,
+            0.20007485076290626
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basketball",
+            "author": "FIELDFLY3R",
+            "source": "https://sketchfab.com/3d-models/basketball-80f10af6cb604d7cbbd141050d093b2b"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20007485076290626,
+          0.20007485076290626,
+          0.20007485076290626
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_8393_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_8393",
+          "type": "mesh",
+          "asset_id": "physassets_8393",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-060/ccfec74015ce407487891074e8d65a50.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20235952577081762,
+            0.20199645062052732,
+            0.2016092666177853
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basket Ball Smile Yellow",
+            "author": "ElOsitoAzul",
+            "source": "https://sketchfab.com/3d-models/basket-ball-smile-yellow-ccfec74015ce407487891074e8d65a50"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20199645062052732,
+          0.20199645062052732,
+          0.20199645062052732
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_10575_tennis_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_10575",
+          "type": "mesh",
+          "asset_id": "physassets_10575",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-077/05eb4a68e56249c5b3db4ea937a57b6e.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            90.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.2000828360522778,
+            0.20000018351919244,
+            0.19999683582093747
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Tennisball",
+            "author": "Rodrigo.Alarcao",
+            "source": "https://sketchfab.com/3d-models/tennisball-05eb4a68e56249c5b3db4ea937a57b6e"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000018351919244,
+          0.20000018351919244,
+          0.20000018351919244
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_2957_basketball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_2957",
+          "type": "mesh",
+          "asset_id": "physassets_2957",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-019/e3c719662981472f8479031a074bc727.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            270.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.199649531413562,
+            0.20116895643279945,
+            0.20000011261522604
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Basketball",
+            "author": "Scott VanArsdale",
+            "source": "https://sketchfab.com/3d-models/basketball-e3c719662981472f8479031a074bc727"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000011261522604,
+          0.20000011261522604,
+          0.20000011261522604
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_5837_book",
+      "semantic_category": "physassets_book",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_5837",
+          "type": "mesh",
+          "asset_id": "physassets_5837",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-042/10965a1ebcd64aa8b5dbafce0c7926a2.glb",
+          "alignment_euler_degrees": [
+            180.0,
+            0.0,
+            180.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1633128609867679,
+            0.19999990811077245,
+            0.08410097870931627
+          ],
+          "material_hint": "book",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Old Book (Game Ready / 2K PBR)",
+            "author": "Meerschaum Digital",
+            "source": "https://sketchfab.com/3d-models/old-book-game-ready-2k-pbr-10965a1ebcd64aa8b5dbafce0c7926a2"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.1633128609867679,
+          0.2,
+          0.08410096728743946
+        ]
+      },
+      "physics": {
+        "friction": 0.68,
+        "restitution": 0.06,
+        "mass_range_kg": [
+          0.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "physassets_15412_box",
+      "semantic_category": "physassets_box_package",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_15412",
+          "type": "mesh",
+          "asset_id": "physassets_15412",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-114/1ebaeb7bd3c84808b43d7f06c7570edf.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.059647808773144316,
+            0.08350700907658944,
+            0.2
+          ],
+          "material_hint": "box_package",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Stylized Can",
+            "author": "robinrebiere",
+            "source": "https://sketchfab.com/3d-models/stylized-can-1ebaeb7bd3c84808b43d7f06c7570edf"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cuboid",
+        "dimensions_m": [
+          0.059647817946629995,
+          0.08350698304399501,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.58,
+        "restitution": 0.08,
+        "mass_range_kg": [
+          0.1,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "physassets_18415_soda_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_18415",
+          "type": "mesh",
+          "asset_id": "physassets_18415",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-136/fdc6b2fd40974708a07f1717a433e7c1.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.11867666131311061,
+            0.11867660093465847,
+            0.2
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Diet Soda",
+            "author": "Blender3D",
+            "source": "https://sketchfab.com/3d-models/diet-soda-fdc6b2fd40974708a07f1717a433e7c1"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.11867664394165345,
+          0.11867664394165345,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_7375_can",
+      "semantic_category": "physassets_can",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_7375",
+          "type": "mesh",
+          "asset_id": "physassets_7375",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-053/8ff20045aea4402bbd864e75f4099cec.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            180.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.1896693755065643,
+            0.18966933080309015,
+            0.2000000056651607
+          ],
+          "material_hint": "can",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "10_3_PipeLine",
+            "author": "jk_dmitry",
+            "source": "https://sketchfab.com/3d-models/10-3-pipeline-8ff20045aea4402bbd864e75f4099cec"
+          }
+        }
+      ],
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.1896693755065643,
+          0.1896693755065643,
+          0.2
+        ]
+      },
+      "physics": {
+        "friction": 0.45,
+        "restitution": 0.22,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_8335_beach_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_8335",
+          "type": "mesh",
+          "asset_id": "physassets_8335",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-060/7079a5fc5bd74143b36d3f1a123a4f03.glb",
+          "alignment_euler_degrees": [
+            270.0,
+            90.0,
+            0.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.19999997211694942,
+            0.20000003793775673,
+            0.20000002477359524
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Beach Ball 01",
+            "author": "Misam Ali Rizvi",
+            "source": "https://sketchfab.com/3d-models/beach-ball-01-7079a5fc5bd74143b36d3f1a123a4f03"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.20000002477359524,
+          0.20000002477359524,
+          0.20000002477359524
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "physassets_8925_soccer_ball",
+      "semantic_category": "physassets_sports_ball",
+      "pose_profile": "support_normal",
+      "visual_variants": [
+        {
+          "id": "physassets_8925",
+          "type": "mesh",
+          "asset_id": "physassets_8925",
+          "path": "external/physassets/objaverse_meshes/hf-objaverse-v1/glbs/000-064/9a682652f7c848049e77a9d87c8dd999.glb",
+          "alignment_euler_degrees": [
+            0.0,
+            0.0,
+            270.0
+          ],
+          "alignment_coordinate_frame": "blender_imported_z_up",
+          "canonical_extent_m": [
+            0.20143015144809634,
+            0.20143003286395797,
+            0.2014301514480963
+          ],
+          "material_hint": "sports_ball",
+          "color": [
+            0.55,
+            0.55,
+            0.55,
+            1.0
+          ],
+          "license": {
+            "license": "CC-BY-4.0",
+            "title": "Game-ready shabby classic soccer ball",
+            "author": "Parik",
+            "source": "https://sketchfab.com/3d-models/game-ready-shabby-classic-soccer-ball-9a682652f7c848049e77a9d87c8dd999"
+          }
+        }
+      ],
+      "collision": {
+        "type": "sphere",
+        "dimensions_m": [
+          0.2014301514480963,
+          0.2014301514480963,
+          0.2014301514480963
+        ]
+      },
+      "physics": {
+        "friction": 0.72,
+        "restitution": 0.62,
+        "mass_range_kg": [
+          0.18,
+          0.75
+        ]
+      }
+    }
+  ],
+  "policy": {
+    "mesh_alignment_coordinate_frame": "blender_imported_z_up",
+    "collision_motion_exclusions": {
+      "sphere": [
+        "slide_push_1obj"
+      ]
+    }
+  }
+}

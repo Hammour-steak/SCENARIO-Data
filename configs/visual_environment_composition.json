@@ -1,0 +1,351 @@
+{
+  "schema_version": "scenario_visual_environment_composition",
+  "policy": {
+    "supported_modes": [
+      "integrated_ground"
+    ],
+    "integrated_environment_scene_classes": [
+      "ground_flat"
+    ],
+    "action_surface_frame": "normalized_visual_asset_local_bottom_center_z_up",
+    "visual_action_surface_owner": "source_environment",
+    "collision_action_surface_owner": "analytic_scene_kit",
+    "environment_proxy_must_exclude_action_surface": true,
+    "ground_flat_action_anchor_rule": "initial_object_xy",
+    "minimum_clearance_safety_margin_m": 0.12,
+    "procedural_floor_visual_policy": "hide_when_source_environment_owns_floor",
+    "portable_ground_feature_visual_policy": "forbid_in_integrated_environment",
+    "raised_support_policy": "not_supported_in",
+    "fallback_when_no_compatible_environment": "procedural_room"
+  },
+  "records": [
+    {
+      "profile_id": "mesh_env_dining_modern",
+      "asset_id": "env_dining_modern_df3f3c9f",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          -0.001026,
+          -2.088147,
+          0.599033
+        ],
+        "audited_clear_radius_m": 0.68,
+        "admitted_action_radius_m": 0.52
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": -90.0,
+        "maximum_local_azimuth_deviation_degrees": 8.0,
+        "preferred_elevation_degrees": 24.0,
+        "minimum_elevation_degrees": 20.0,
+        "maximum_elevation_degrees": 28.0,
+        "minimum_distance_m": 2.1,
+        "maximum_distance_m": 5.5,
+        "target_depth_offset_m": 0.65,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.2,
+        "focal_length_cap_mm": 40.0,
+        "front_view": "south"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "wood_floor"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        }
+      ]
+    },
+    {
+      "profile_id": "mesh_env_kitchen_modern",
+      "asset_id": "env_kitchen_modern_9843a830",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          -0.804596,
+          -1.335845,
+          0.064868
+        ],
+        "audited_clear_radius_m": 0.84,
+        "admitted_action_radius_m": 0.68
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": -90.0,
+        "maximum_local_azimuth_deviation_degrees": 8.0,
+        "preferred_elevation_degrees": 23.0,
+        "minimum_elevation_degrees": 20.0,
+        "maximum_elevation_degrees": 26.0,
+        "minimum_distance_m": 2.1,
+        "maximum_distance_m": 5.5,
+        "target_depth_offset_m": 0.7,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.2,
+        "focal_length_cap_mm": 40.0,
+        "front_view": "south"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "concrete_floor_mat"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        }
+      ]
+    },
+    {
+      "profile_id": "mesh_env_office_small",
+      "asset_id": "env_office_small_393a8fec",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          -0.239999,
+          -2.324,
+          0.0
+        ],
+        "audited_clear_radius_m": 1.88,
+        "admitted_action_radius_m": 1.72
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": -90.0,
+        "maximum_local_azimuth_deviation_degrees": 12.0,
+        "preferred_elevation_degrees": 24.0,
+        "minimum_elevation_degrees": 18.0,
+        "maximum_elevation_degrees": 26.0,
+        "minimum_distance_m": 2.0,
+        "maximum_distance_m": 5.0,
+        "target_depth_offset_m": 1.35,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.2,
+        "focal_length_cap_mm": 40.0,
+        "front_view": "south"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "wood_floor"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        },
+        {
+          "support_ids": [
+            "wood_floor"
+          ],
+          "motion_families": [
+            "slide_push_1obj",
+            "roll_or_slide_1obj"
+          ],
+          "trajectory_extents": [
+            "short"
+          ]
+        }
+      ]
+    },
+    {
+      "profile_id": "mesh_env_cafe_cozy",
+      "asset_id": "env_cafe_cozy_fb7c75da",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          0.10771,
+          0.680078,
+          0.197734
+        ],
+        "audited_clear_radius_m": 0.68,
+        "admitted_action_radius_m": 0.56
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": 0.0,
+        "maximum_local_azimuth_deviation_degrees": 8.0,
+        "preferred_elevation_degrees": 22.0,
+        "minimum_elevation_degrees": 20.0,
+        "maximum_elevation_degrees": 24.0,
+        "minimum_distance_m": 3.8,
+        "maximum_distance_m": 4.2,
+        "target_depth_offset_m": 0.0,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.05,
+        "focal_length_cap_mm": 40.0,
+        "front_view": "east"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "wood_floor"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        }
+      ]
+    },
+    {
+      "profile_id": "mesh_env_graffiti_courtyard",
+      "asset_id": "env_graffiti_lab_7e764b49",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          -0.667483,
+          -0.216277,
+          0.0
+        ],
+        "audited_clear_radius_m": 1.04,
+        "admitted_action_radius_m": 0.88
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": -90.0,
+        "maximum_local_azimuth_deviation_degrees": 12.0,
+        "preferred_elevation_degrees": 20.0,
+        "minimum_elevation_degrees": 16.0,
+        "maximum_elevation_degrees": 20.0,
+        "minimum_distance_m": 2.0,
+        "maximum_distance_m": 5.0,
+        "target_depth_offset_m": 0.45,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.3,
+        "focal_length_cap_mm": 40.0,
+        "front_view": "south"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "concrete_floor_mat"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        }
+      ]
+    },
+    {
+      "profile_id": "mesh_env_kitchen_small",
+      "asset_id": "env_kitchen_small_2cc658a9",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          0.579448,
+          -2.525942,
+          0.0
+        ],
+        "audited_clear_radius_m": 1.975854,
+        "admitted_action_radius_m": 1.8
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": -90.0,
+        "maximum_local_azimuth_deviation_degrees": 12.0,
+        "preferred_elevation_degrees": 24.0,
+        "minimum_elevation_degrees": 18.0,
+        "maximum_elevation_degrees": 30.0,
+        "minimum_distance_m": 2.0,
+        "maximum_distance_m": 5.0,
+        "target_depth_offset_m": 1.25,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.28,
+        "focal_length_cap_mm": 32.0,
+        "front_view": "south"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "concrete_floor_mat"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        },
+        {
+          "support_ids": [
+            "concrete_floor_mat"
+          ],
+          "motion_families": [
+            "slide_push_1obj",
+            "roll_or_slide_1obj"
+          ],
+          "trajectory_extents": [
+            "short"
+          ]
+        }
+      ]
+    },
+    {
+      "profile_id": "mesh_env_bathroom_modern",
+      "asset_id": "env_bathroom_modern_9ba7e0a0",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          0.148112,
+          -0.185115,
+          0.223827
+        ],
+        "audited_clear_radius_m": 1.531013,
+        "admitted_action_radius_m": 1.36
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": -90.0,
+        "maximum_local_azimuth_deviation_degrees": 12.0,
+        "preferred_elevation_degrees": 22.0,
+        "minimum_elevation_degrees": 16.0,
+        "maximum_elevation_degrees": 30.0,
+        "minimum_distance_m": 2.0,
+        "maximum_distance_m": 5.0,
+        "target_depth_offset_m": 0.45,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.35,
+        "focal_length_cap_mm": 36.0,
+        "front_view": "south"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "concrete_floor_mat"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        }
+      ]
+    },
+    {
+      "profile_id": "mesh_env_classroom_bright",
+      "asset_id": "env_classroom_bright_f61f4b6a",
+      "composition_mode": "integrated_ground",
+      "action_surface": {
+        "anchor_local_m": [
+          1.22,
+          -2.708129,
+          0.0
+        ],
+        "audited_clear_radius_m": 1.48,
+        "admitted_action_radius_m": 1.3
+      },
+      "camera": {
+        "preferred_local_azimuth_degrees": -90.0,
+        "maximum_local_azimuth_deviation_degrees": 8.0,
+        "preferred_elevation_degrees": 28.0,
+        "minimum_elevation_degrees": 20.0,
+        "maximum_elevation_degrees": 32.0,
+        "minimum_distance_m": 2.0,
+        "maximum_distance_m": 5.0,
+        "target_depth_offset_m": 1.05,
+        "target_lateral_offset_m": 0.0,
+        "target_z_offset_m": 0.32,
+        "focal_length_cap_mm": 34.0,
+        "front_view": "south"
+      },
+      "bindings": [
+        {
+          "support_ids": [
+            "concrete_floor_mat"
+          ],
+          "motion_families": [
+            "drop_fall_1obj"
+          ]
+        }
+      ]
+    }
+  ]
+}

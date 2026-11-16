@@ -1,0 +1,39 @@
+{
+  "schema_version": "scenario_three_object_sampling_matrix",
+  "motion_rules": "three_object_motion_diversity_initial_rules.json",
+  "scene_rules": "three_object_scene_rules.json",
+  "template_ids": [
+    "chain_transfer",
+    "successive_hits",
+    "converging_hits",
+    "pair_control"
+  ],
+  "seed_domains": [
+    "physics",
+    "appearance",
+    "camera"
+  ],
+  "maximum_source_attempts_per_candidate": 64,
+  "source": {
+    "generation_metadata_schemas": {
+      "generic": "scenario_pybullet_rigid_metadata",
+      "asset": "scenario_asset_proxy_scene"
+    },
+    "asset_eligibility": {
+      "body_model": "rigid_body",
+      "required_pose_profile": "support_normal",
+      "asset_proxy_maximum_aabb_center_offset_m": 0.001,
+      "asset_scale_bin_maximum_extent_m": {
+        "small": 0.18,
+        "medium": 0.23,
+        "large": null
+      }
+    }
+  },
+  "source_budgets": {
+    "maximum_object_uses": 32,
+    "maximum_host_uses": 16
+  },
+  "coverage_mode": "motion_diversity",
+  "geometry_scope": "motion_diversity"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "scenario_three_object_billiards_rules",
+  "family": "billiards",
+  "motion_rules": {
+    "path": "configs/three_object_motion_rules.json"
+  },
+  "scene_rules": {
+    "path": "configs/three_object_scene_rules.json"
+  },
+  "template_ids": [
+    "chain_transfer"
+  ],
+  "initial_limits": {
+    "speed_m_s": [
+      0.45,
+      0.55
+    ],
+    "PQ_surface_gap_m": [
+      0.11,
+      0.14
+    ],
+    "QR_surface_gap_m": [
+      0.09,
+      0.12
+    ],
+    "Q_reference_x_m": -0.2,
+    "lane_y_m": [
+      -0.04,
+      0.04
+    ],
+    "headings": [
+      1,
+      -1
+    ],
+    "angular_velocity_rad_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "support_edge_margin_m": 0.04
+  },
+  "visual_material_slots": [
+    "cue_ball",
+    "object_ball_1",
+    "object_ball_2"
+  ],
+  "media": {
+    "duration_s": 4.0,
+    "output_fps": 24,
+    "frame_count": 97,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "render_engine": "BLENDER_EEVEE",
+    "motion_blur": false,
+    "masks": false
+  }
+}

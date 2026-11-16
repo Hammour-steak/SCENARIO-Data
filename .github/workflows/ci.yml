@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.10"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Compile Python sources
+        run: python -m compileall -q pipeline tools tests benchmark
+      - name: Validate the fixed benchmark selection
+        run: python benchmark/validate.py
+      - name: Tests
+        run: python -m unittest discover -s tests -p "test_*.py"

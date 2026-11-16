@@ -1,0 +1,24 @@
+{
+  "schema_version": "scenario_three_object_sampling_matrix",
+  "motion_rules": "three_object_motion_rules.json",
+  "scene_rules": "three_object_scene_rules.json",
+  "template_ids": [
+    "chain_transfer",
+    "successive_hits",
+    "converging_hits",
+    "pair_control"
+  ],
+  "seed_domains": [
+    "physics",
+    "appearance",
+    "camera"
+  ],
+  "maximum_source_attempts_per_candidate": 64,
+  "source": {
+    "generation_metadata_schema": "scenario_pybullet_rigid_metadata"
+  },
+  "source_budgets": {
+    "maximum_object_uses": 120,
+    "maximum_host_uses": 120
+  }
+}
