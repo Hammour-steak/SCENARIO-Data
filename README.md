@@ -4,6 +4,8 @@
 
 **Data pipeline · Dataset · Benchmark**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.39719-B31B1B)](https://arxiv.org/abs/2611.39719)
+[![Project Page](https://img.shields.io/badge/Project-Page-0E9F8E)](https://scenario-video.github.io/)
 [![Method](https://img.shields.io/badge/Method-SCENARIO-2874A6)](https://github.com/Hammour-steak/SCENARIO)
 [![Pipeline](https://img.shields.io/badge/Component-Data%20Pipeline-6C3483)](pipeline)
 [![Dataset](https://img.shields.io/badge/Component-Dataset-C97A40)](dataset)
@@ -124,3 +126,15 @@ tests/        Unit tests
 The code is MIT licensed. Third-party models, textures and HDRIs keep their own
 licenses (CC BY 4.0 or CC0), listed with their authors in
 [THIRD_PARTY_ASSETS.json](assets/THIRD_PARTY_ASSETS.json).
+
+## Citation
+
+```bibtex
+@article{yue2026scenario,
+  title   = {SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance},
+  author  = {Yue, Conghan and Chen, Yuanjie and Fan, Songlin and Han, Yue and
+             Zhang, WeiYao and Luo, Chenchi and Chen, Zhineng},
+  journal = {arXiv preprint arXiv:2611.39719},
+  year    = {2026}
+}
+```
